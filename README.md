@@ -55,7 +55,7 @@ An end-to-end machine learning system that predicts FIFA World Cup outcomes — 
 
 ```bash
 # Clone the repository
-git clone <repo-url>
+git clone https://github.com/Nik-coder-10/fifa_wc_predictor/tree/main
 cd fifa-world-cup-predictor-ai
 
 # Create and activate a virtual environment
