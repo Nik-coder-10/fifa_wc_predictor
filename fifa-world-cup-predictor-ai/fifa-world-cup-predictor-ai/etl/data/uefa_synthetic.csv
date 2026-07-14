@@ -1,0 +1,51 @@
+match_id,season,stage,home_team_id,home_team_name,away_team_id,away_team_name,home_score,away_score,date,player_id,team_id,minutes_played,goals,assists,shots,shots_on_target,passes,pass_accuracy,tackles,fouls,yellow,red,rating
+1000,2024,Quarter-Final,BAY,Bayern Munich,RMA,Real Madrid,1,1,2024-10-24,53,BAY,60,0,0,6,5,24,0.61,3,1,0,0,6.3
+1001,2024,Round of 16,AJX,Ajax,ATM,Atletico Madrid,3,4,2024-11-26,446,AJX,90,0,0,6,2,63,0.71,3,2,0,0,6.94
+1002,2024,Semi-Final,LIV,Liverpool,BAR,Barcelona,4,0,2024-12-03,283,LIV,90,0,0,5,1,93,0.67,1,0,0,0,9.44
+1003,2024,Quarter-Final,BAY,Bayern Munich,ATM,Atletico Madrid,3,5,2024-11-06,190,BAY,90,0,0,1,0,97,0.84,8,5,0,0,6.58
+1004,2024,Round of 16,CHE,Chelsea,BAR,Barcelona,0,2,2024-12-09,34,CHE,90,0,0,5,4,47,0.85,6,5,0,0,6.49
+1005,2024,Final,AJX,Ajax,LIV,Liverpool,3,4,2024-12-12,113,AJX,90,0,0,0,0,34,0.66,2,5,0,0,7.03
+1006,2024,Final,POR,Porto,LIV,Liverpool,0,5,2024-09-22,454,POR,45,0,0,5,4,34,0.71,2,3,0,0,8.38
+1007,2024,Group Stage,MIL,AC Milan,AJX,Ajax,5,2,2024-10-05,192,MIL,75,0,2,8,4,20,0.83,7,0,0,0,9.44
+1008,2024,Round of 16,JUV,Juventus,BAR,Barcelona,4,0,2024-09-24,249,JUV,75,0,0,2,0,36,0.85,8,1,0,0,7.19
+1009,2024,Quarter-Final,AJX,Ajax,INT,Inter Milan,3,5,2024-11-15,461,AJX,45,0,0,1,0,63,0.61,8,1,0,0,8.33
+1010,2024,Group Stage,JUV,Juventus,MCI,Manchester City,2,0,2024-10-09,343,JUV,90,0,0,7,6,51,0.9,6,1,0,0,6.92
+1011,2024,Group Stage,NAP,Napoli,BAR,Barcelona,0,3,2024-11-26,442,NAP,90,0,0,7,1,37,0.76,4,3,0,0,7.27
+1012,2024,Group Stage,BAR,Barcelona,RMA,Real Madrid,1,1,2024-12-16,247,BAR,90,0,1,2,2,68,0.6,6,2,0,0,6.64
+1013,2024,Round of 16,AJX,Ajax,BEN,Benfica,1,2,2024-10-02,297,AJX,60,0,0,0,0,26,0.82,8,4,0,0,5.82
+1014,2024,Round of 16,MCI,Manchester City,BAY,Bayern Munich,3,0,2024-10-19,305,MCI,90,0,0,8,4,60,0.96,3,5,0,0,7.08
+1015,2024,Group Stage,NAP,Napoli,CHE,Chelsea,0,3,2024-09-03,276,NAP,90,0,0,5,4,28,0.93,5,2,0,0,8.31
+1016,2024,Final,POR,Porto,RMA,Real Madrid,2,5,2024-09-05,136,POR,90,0,0,2,2,54,0.71,3,5,0,0,8.91
+1017,2024,Group Stage,BEN,Benfica,LIV,Liverpool,0,5,2024-12-27,142,BEN,90,0,0,4,1,40,0.88,8,5,0,0,5.8
+1018,2024,Quarter-Final,AJX,Ajax,BAR,Barcelona,4,4,2024-10-14,66,AJX,90,0,1,0,0,65,0.68,3,5,0,0,9.04
+1019,2024,Round of 16,PSG,Paris Saint-Germain,LIV,Liverpool,1,3,2024-09-06,378,PSG,90,0,0,3,3,54,0.66,1,3,0,0,6.39
+1020,2024,Round of 16,DOR,Borussia Dortmund,ARS,Arsenal,1,0,2024-10-13,169,DOR,90,0,2,4,0,64,0.84,6,5,1,0,9.26
+1021,2024,Final,LIV,Liverpool,MIL,AC Milan,2,0,2024-09-20,223,LIV,90,0,0,8,8,34,0.75,3,2,0,0,7.58
+1022,2024,Semi-Final,INT,Inter Milan,TOT,Tottenham,0,5,2024-11-20,161,INT,60,0,0,4,3,84,0.72,6,2,0,0,6.01
+1023,2024,Final,TOT,Tottenham,MIL,AC Milan,4,2,2024-12-18,427,TOT,90,0,0,5,1,79,0.77,3,4,0,0,8.68
+1024,2024,Final,MCI,Manchester City,CHE,Chelsea,5,5,2024-11-03,420,MCI,75,0,0,3,1,38,0.61,3,3,0,0,7.32
+1025,2024,Semi-Final,TOT,Tottenham,POR,Porto,1,1,2024-09-25,441,TOT,75,0,0,3,3,42,0.91,8,3,0,0,8.89
+1026,2024,Final,PSG,Paris Saint-Germain,BEN,Benfica,4,4,2024-11-25,457,PSG,90,0,0,8,4,74,0.92,8,3,0,0,7.4
+1027,2024,Final,JUV,Juventus,ARS,Arsenal,3,5,2024-10-09,226,JUV,90,0,0,5,1,60,0.94,1,1,0,0,6.11
+1028,2024,Semi-Final,MCI,Manchester City,NAP,Napoli,2,4,2024-12-14,32,MCI,90,0,0,0,0,93,0.74,0,2,0,0,9.07
+1029,2024,Semi-Final,AJX,Ajax,JUV,Juventus,1,2,2024-12-16,15,AJX,90,0,0,6,5,41,0.92,2,4,0,0,7.87
+1030,2024,Semi-Final,RMA,Real Madrid,BAY,Bayern Munich,1,3,2024-10-02,134,RMA,90,0,0,5,0,68,0.71,6,2,0,0,8.5
+1031,2024,Group Stage,DOR,Borussia Dortmund,JUV,Juventus,5,0,2024-09-08,103,DOR,75,0,0,2,2,80,0.85,3,3,0,0,6.17
+1032,2024,Quarter-Final,BAY,Bayern Munich,INT,Inter Milan,0,4,2024-09-10,295,BAY,60,0,0,3,0,29,0.82,3,0,0,0,8.24
+1033,2024,Final,BAR,Barcelona,TOT,Tottenham,3,5,2024-11-03,260,BAR,60,0,0,7,2,33,0.76,5,5,0,0,6.11
+1034,2024,Final,POR,Porto,LIV,Liverpool,4,3,2024-12-14,423,POR,60,0,0,3,2,31,0.71,7,1,0,0,8.17
+1035,2024,Quarter-Final,RMA,Real Madrid,POR,Porto,1,3,2024-10-12,409,RMA,90,0,1,4,1,91,0.6,3,0,0,0,7.72
+1036,2024,Semi-Final,BEN,Benfica,POR,Porto,0,0,2024-11-08,208,BEN,60,0,0,5,3,80,0.81,5,3,1,0,6.91
+1037,2024,Quarter-Final,LIV,Liverpool,CHE,Chelsea,1,0,2024-10-11,62,LIV,60,0,0,2,1,44,0.68,7,2,0,0,7.6
+1038,2024,Quarter-Final,BAY,Bayern Munich,JUV,Juventus,1,2,2024-10-10,8,BAY,60,0,0,0,0,90,0.71,2,5,0,0,8.99
+1039,2024,Semi-Final,BEN,Benfica,POR,Porto,2,1,2024-09-09,482,BEN,75,0,0,6,1,82,0.63,0,1,0,0,6.72
+1040,2024,Final,BAY,Bayern Munich,NAP,Napoli,4,4,2024-10-25,268,BAY,90,0,0,6,5,59,0.82,0,4,1,0,8.55
+1041,2024,Group Stage,INT,Inter Milan,ARS,Arsenal,1,1,2024-10-18,39,INT,90,0,0,7,3,57,0.61,4,5,0,0,5.78
+1042,2024,Semi-Final,LIV,Liverpool,INT,Inter Milan,0,4,2024-10-21,77,LIV,90,0,0,2,1,59,0.83,4,3,0,0,8.3
+1043,2024,Semi-Final,POR,Porto,BEN,Benfica,0,4,2024-09-14,377,POR,90,0,0,3,1,93,0.82,0,5,0,0,8.55
+1044,2024,Semi-Final,BEN,Benfica,AJX,Ajax,2,1,2024-12-21,417,BEN,90,1,0,6,3,62,0.72,1,1,0,0,6.65
+1045,2024,Semi-Final,AJX,Ajax,BAR,Barcelona,0,2,2024-11-11,60,AJX,75,0,0,0,0,89,0.78,0,1,0,0,7.49
+1046,2024,Quarter-Final,BAR,Barcelona,JUV,Juventus,4,1,2024-11-15,451,BAR,60,0,0,3,0,40,0.72,0,4,0,0,8.87
+1047,2024,Round of 16,NAP,Napoli,BAY,Bayern Munich,3,5,2024-11-17,362,NAP,90,0,0,7,2,51,0.77,2,3,0,0,8.49
+1048,2024,Semi-Final,MCI,Manchester City,ARS,Arsenal,2,4,2024-11-27,2,MCI,90,0,0,7,5,39,0.77,7,2,0,0,7.01
+1049,2024,Final,INT,Inter Milan,LIV,Liverpool,3,1,2024-12-02,163,INT,60,0,1,6,2,69,0.98,2,3,1,0,9.36

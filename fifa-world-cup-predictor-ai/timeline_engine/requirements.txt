@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+redis
+celery[redis]
+scikit-learn
+xgboost
+lightgbm
+torch

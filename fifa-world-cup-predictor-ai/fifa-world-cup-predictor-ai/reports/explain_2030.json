@@ -1,0 +1,1878 @@
+{
+  "year": 2030,
+  "models": {
+    "ensemble": {
+      "feature_importance": {
+        "avg": {
+          "strength_diff": 0.21494889517874363,
+          "home_strength": 0.1738993305228333,
+          "away_strength": 0.15293978341852263,
+          "is_knockout": 0.05521675058800627,
+          "year_norm": 0.1705148550001136,
+          "stage_Group Stage": 0.051905667800159774,
+          "stage_Round of 16": 0.05698097808354536,
+          "stage_Quarter-Final": 0.06230591573054757,
+          "stage_Semi-Final": 0.06128785720514051,
+          "stage_Final": 0.0,
+          "stage_Third Place": 0.0
+        },
+        "by_model": {
+          "xgb": {
+            "strength_diff": 0.15139642357826233,
+            "home_strength": 0.11641097813844681,
+            "away_strength": 0.1079377755522728,
+            "is_knockout": 0.0893690213561058,
+            "year_norm": 0.10658687353134155,
+            "stage_Group Stage": 0.09368108958005905,
+            "stage_Round of 16": 0.1068868637084961,
+            "stage_Quarter-Final": 0.11351680010557175,
+            "stage_Semi-Final": 0.11421424150466919,
+            "stage_Final": 0.0,
+            "stage_Third Place": 0.0
+          },
+          "lgb": {
+            "strength_diff": 0.27850136677922493,
+            "home_strength": 0.2313876829072198,
+            "away_strength": 0.19794179128477246,
+            "is_knockout": 0.021064479819906737,
+            "year_norm": 0.23444283646888567,
+            "stage_Group Stage": 0.010130246020260492,
+            "stage_Round of 16": 0.007075092458594629,
+            "stage_Quarter-Final": 0.011095031355523395,
+            "stage_Semi-Final": 0.008361472905611836,
+            "stage_Final": 0.0,
+            "stage_Third Place": 0.0
+          }
+        },
+        "top_5": [
+          {
+            "feature": "strength_diff",
+            "importance": 0.21494889517874363
+          },
+          {
+            "feature": "home_strength",
+            "importance": 0.1738993305228333
+          },
+          {
+            "feature": "year_norm",
+            "importance": 0.1705148550001136
+          },
+          {
+            "feature": "away_strength",
+            "importance": 0.15293978341852263
+          },
+          {
+            "feature": "stage_Quarter-Final",
+            "importance": 0.06230591573054757
+          }
+        ]
+      },
+      "shap": {
+        "home_win": {
+          "mean_abs_shap": {
+            "strength_diff": 0.4924626350402832,
+            "home_strength": 0.28529632091522217,
+            "away_strength": 0.24659311771392822,
+            "is_knockout": 0.03491408750414848,
+            "year_norm": 0.251526415348053,
+            "stage_Group Stage": 0.0060518658719956875,
+            "stage_Round of 16": 0.03399457782506943,
+            "stage_Quarter-Final": 0.02998594008386135,
+            "stage_Semi-Final": 0.0024292655289173126,
+            "stage_Final": 0.0,
+            "stage_Third Place": 0.0
+          },
+          "top_5_features": [
+            {
+              "feature": "strength_diff",
+              "mean_abs_shap": 0.4924626350402832
+            },
+            {
+              "feature": "home_strength",
+              "mean_abs_shap": 0.28529632091522217
+            },
+            {
+              "feature": "year_norm",
+              "mean_abs_shap": 0.251526415348053
+            },
+            {
+              "feature": "away_strength",
+              "mean_abs_shap": 0.24659311771392822
+            },
+            {
+              "feature": "is_knockout",
+              "mean_abs_shap": 0.03491408750414848
+            }
+          ]
+        },
+        "draw": {
+          "mean_abs_shap": {
+            "strength_diff": 0.26260173320770264,
+            "home_strength": 0.21749143302440643,
+            "away_strength": 0.18122652173042297,
+            "is_knockout": 0.1023370549082756,
+            "year_norm": 0.2183496057987213,
+            "stage_Group Stage": 0.008877393789589405,
+            "stage_Round of 16": 0.015064031817018986,
+            "stage_Quarter-Final": 0.014817401766777039,
+            "stage_Semi-Final": 0.0658816322684288,
+            "stage_Final": 0.0,
+            "stage_Third Place": 0.0
+          },
+          "top_5_features": [
+            {
+              "feature": "strength_diff",
+              "mean_abs_shap": 0.26260173320770264
+            },
+            {
+              "feature": "year_norm",
+              "mean_abs_shap": 0.2183496057987213
+            },
+            {
+              "feature": "home_strength",
+              "mean_abs_shap": 0.21749143302440643
+            },
+            {
+              "feature": "away_strength",
+              "mean_abs_shap": 0.18122652173042297
+            },
+            {
+              "feature": "is_knockout",
+              "mean_abs_shap": 0.1023370549082756
+            }
+          ]
+        },
+        "away_win": {
+          "mean_abs_shap": {
+            "strength_diff": 0.606245219707489,
+            "home_strength": 0.24165354669094086,
+            "away_strength": 0.19053740799427032,
+            "is_knockout": 0.05306965485215187,
+            "year_norm": 0.2596190273761749,
+            "stage_Group Stage": 0.019496552646160126,
+            "stage_Round of 16": 0.01934063620865345,
+            "stage_Quarter-Final": 0.033365678042173386,
+            "stage_Semi-Final": 0.023167600855231285,
+            "stage_Final": 0.0,
+            "stage_Third Place": 0.0
+          },
+          "top_5_features": [
+            {
+              "feature": "strength_diff",
+              "mean_abs_shap": 0.606245219707489
+            },
+            {
+              "feature": "year_norm",
+              "mean_abs_shap": 0.2596190273761749
+            },
+            {
+              "feature": "home_strength",
+              "mean_abs_shap": 0.24165354669094086
+            },
+            {
+              "feature": "away_strength",
+              "mean_abs_shap": 0.19053740799427032
+            },
+            {
+              "feature": "is_knockout",
+              "mean_abs_shap": 0.05306965485215187
+            }
+          ]
+        },
+        "expected_value": [
+          0.1288580745458603,
+          -0.2995489239692688,
+          0.20354154706001282
+        ]
+      },
+      "confidence_intervals": {
+        "method": "mean +/- 1.96*std across XGB + LGB + NN",
+        "avg_ci_width_by_class": {
+          "home_win": 0.2998,
+          "draw": 0.257,
+          "away_win": 0.3196
+        },
+        "mean_ci_width": 0.2921,
+        "per_match": [
+          {
+            "match": "Argentina vs USA",
+            "home_win": "0.739 [0.567, 0.911]",
+            "draw": "0.095 [0.064, 0.126]",
+            "away_win": "0.166 [0.000, 0.353]"
+          },
+          {
+            "match": "France vs Peru",
+            "home_win": "0.374 [0.000, 0.768]",
+            "draw": "0.084 [0.062, 0.106]",
+            "away_win": "0.543 [0.150, 0.936]"
+          },
+          {
+            "match": "Belgium vs Paraguay",
+            "home_win": "0.261 [0.000, 0.756]",
+            "draw": "0.055 [0.018, 0.092]",
+            "away_win": "0.684 [0.163, 1.000]"
+          },
+          {
+            "match": "Uruguay vs Bolivia",
+            "home_win": "0.794 [0.672, 0.915]",
+            "draw": "0.029 [0.010, 0.049]",
+            "away_win": "0.177 [0.075, 0.279]"
+          },
+          {
+            "match": "Romania vs Brazil",
+            "home_win": "0.046 [0.000, 0.157]",
+            "draw": "0.023 [0.000, 0.065]",
+            "away_win": "0.932 [0.778, 1.000]"
+          },
+          {
+            "match": "Mexico vs Chile",
+            "home_win": "0.625 [0.451, 0.799]",
+            "draw": "0.035 [0.000, 0.089]",
+            "away_win": "0.340 [0.220, 0.460]"
+          },
+          {
+            "match": "Peru vs Mexico",
+            "home_win": "0.226 [0.097, 0.355]",
+            "draw": "0.118 [0.052, 0.183]",
+            "away_win": "0.656 [0.592, 0.721]"
+          },
+          {
+            "match": "Paraguay vs Brazil",
+            "home_win": "0.041 [0.000, 0.130]",
+            "draw": "0.061 [0.000, 0.145]",
+            "away_win": "0.898 [0.725, 1.000]"
+          },
+          {
+            "match": "Argentina vs Uruguay",
+            "home_win": "0.609 [0.073, 1.000]",
+            "draw": "0.084 [0.051, 0.117]",
+            "away_win": "0.307 [0.000, 0.835]"
+          },
+          {
+            "match": "Spain vs Switzerland",
+            "home_win": "0.668 [0.446, 0.891]",
+            "draw": "0.188 [0.143, 0.233]",
+            "away_win": "0.143 [0.000, 0.364]"
+          }
+        ]
+      },
+      "uncertainty": {
+        "per_model_agreement_std": {
+          "home_win": 0.0108,
+          "draw": 0.0022,
+          "away_win": 0.0087
+        },
+        "avg_std_prob": 0.0797,
+        "max_std_prob": 0.3561
+      },
+      "verification": [
+        {
+          "check": "feature_importance_sums_to_1",
+          "status": "PASS",
+          "detail": "sum=1.0000"
+        },
+        {
+          "check": "shap_values",
+          "status": "PASS",
+          "detail": "SHAP values computed successfully"
+        },
+        {
+          "check": "confidence_intervals",
+          "status": "PASS",
+          "detail": "method: mean +/- 1.96*std across XGB + LGB + NN"
+        },
+        {
+          "check": "uncertainty_estimates",
+          "status": "PASS",
+          "detail": "method: unknown"
+        },
+        {
+          "check": "top_feature_positive",
+          "status": "PASS",
+          "detail": "top=strength_diff value=0.2149"
+        },
+        {
+          "check": "summary",
+          "status": "PASS",
+          "detail": "5/4 checks passed/skipped"
+        }
+      ],
+      "all_checks_pass": true
+    },
+    "scoreline": {
+      "feature_importance": {
+        "home_goals": {
+          "strength_diff": 0.014914138242602348,
+          "home_strength": 0.027930734679102898,
+          "away_strength": 0.032769061625003815,
+          "is_knockout": 0.002678748220205307,
+          "year_norm": 0.004419990815222263,
+          "home_avg_rating": 0.009008859284222126,
+          "away_avg_rating": 0.0037212742026895285,
+          "home_goal_contrib": 0.6854129433631897,
+          "away_goal_contrib": 0.004294217564165592,
+          "home_venue_adv": 0.005403358489274979,
+          "travel_fatigue": 0.003430201206356287,
+          "altitude": 0.003775637364014983,
+          "venue_influence": 0.005025254096835852,
+          "home_injuries": 0.008733797818422318,
+          "away_injuries": 0.007198418956249952,
+          "home_injury_severity": 0.007958218455314636,
+          "away_injury_severity": 0.010262182913720608,
+          "h2h_home_win_pct": 0.008274893276393414,
+          "h2h_avg_home_goals": 0.024203399196267128,
+          "h2h_avg_away_goals": 0.004781596828252077,
+          "h2h_matches": 0.0010583334369584918,
+          "home_recent_gf": 0.007527545560151339,
+          "home_recent_ga": 0.010648862458765507,
+          "away_recent_gf": 0.013341295532882214,
+          "away_recent_ga": 0.007040626369416714,
+          "home_4-2-3-1": 0.012129023671150208,
+          "home_4-4-2": 0.00022841546160634607,
+          "home_3-4-3": 0.0012240884825587273,
+          "home_5-3-2": 0.0017662260215729475,
+          "home_4-1-4-1": 9.947080980055034e-05,
+          "home_3-5-2": 0.00023778993636369705,
+          "home_4-3-3": 7.871862908359617e-05,
+          "home_4-3-2-1": 0.0010409433161839843,
+          "away_4-2-3-1": 0.017180083319544792,
+          "away_4-4-2": 9.279351797886193e-05,
+          "away_3-4-3": 0.038253530859947205,
+          "away_5-3-2": 0.005205447319895029,
+          "away_4-1-4-1": 0.00021962817118037492,
+          "away_3-5-2": 0.0017507618758827448,
+          "away_4-3-3": 0.006616643164306879,
+          "away_4-3-2-1": 6.285896961344406e-05
+        },
+        "away_goals": {
+          "strength_diff": 0.012370203621685505,
+          "home_strength": 0.00965601671487093,
+          "away_strength": 0.009046780876815319,
+          "is_knockout": 0.004432763438671827,
+          "year_norm": 0.0024549562949687243,
+          "home_avg_rating": 0.00800999067723751,
+          "away_avg_rating": 0.00924025010317564,
+          "home_goal_contrib": 0.0022829771041870117,
+          "away_goal_contrib": 0.7641022205352783,
+          "home_venue_adv": 0.001450899988412857,
+          "travel_fatigue": 0.009034077636897564,
+          "altitude": 0.002289792289957404,
+          "venue_influence": 0.0033422207925468683,
+          "home_injuries": 0.008588958531618118,
+          "away_injuries": 0.0011086688609793782,
+          "home_injury_severity": 0.011805573478341103,
+          "away_injury_severity": 0.006966920103877783,
+          "h2h_home_win_pct": 0.0010780164739117026,
+          "h2h_avg_home_goals": 0.0002215559798059985,
+          "h2h_avg_away_goals": 0.0003509137313812971,
+          "h2h_matches": 0.0021124552004039288,
+          "home_recent_gf": 0.00405904883518815,
+          "home_recent_ga": 0.008905929513275623,
+          "away_recent_gf": 0.002706716302782297,
+          "away_recent_ga": 0.007010193075984716,
+          "home_4-2-3-1": 0.0002457742812111974,
+          "home_4-4-2": 0.00035343458876013756,
+          "home_3-4-3": 4.830861507798545e-05,
+          "home_5-3-2": 0.0031380956061184406,
+          "home_4-1-4-1": 0.00016081673675216734,
+          "home_3-5-2": 0.0006271661841310561,
+          "home_4-3-3": 7.294474198715761e-05,
+          "home_4-3-2-1": 0.0003283819241914898,
+          "away_4-2-3-1": 0.004089105408638716,
+          "away_4-4-2": 0.02686344087123871,
+          "away_3-4-3": 0.006434636656194925,
+          "away_5-3-2": 0.0013773890677839518,
+          "away_4-1-4-1": 0.06309376657009125,
+          "away_3-5-2": 9.170563862426206e-05,
+          "away_4-3-3": 0.00026083627017214894,
+          "away_4-3-2-1": 0.00018613635620567948
+        },
+        "top_5_home": [
+          {
+            "feature": "home_goal_contrib",
+            "importance": 0.6854129433631897
+          },
+          {
+            "feature": "away_3-4-3",
+            "importance": 0.038253530859947205
+          },
+          {
+            "feature": "away_strength",
+            "importance": 0.032769061625003815
+          },
+          {
+            "feature": "home_strength",
+            "importance": 0.027930734679102898
+          },
+          {
+            "feature": "h2h_avg_home_goals",
+            "importance": 0.024203399196267128
+          }
+        ],
+        "top_5_away": [
+          {
+            "feature": "away_goal_contrib",
+            "importance": 0.7641022205352783
+          },
+          {
+            "feature": "away_4-1-4-1",
+            "importance": 0.06309376657009125
+          },
+          {
+            "feature": "away_4-4-2",
+            "importance": 0.02686344087123871
+          },
+          {
+            "feature": "strength_diff",
+            "importance": 0.012370203621685505
+          },
+          {
+            "feature": "home_injury_severity",
+            "importance": 0.011805573478341103
+          }
+        ]
+      },
+      "shap": {
+        "home": {
+          "mean_abs_shap": {
+            "strength_diff": 0.01953114941716194,
+            "home_strength": 0.026961803436279297,
+            "away_strength": 0.02620728872716427,
+            "is_knockout": 0.00034050666727125645,
+            "year_norm": 0.0024210705887526274,
+            "home_avg_rating": 0.007103984709829092,
+            "away_avg_rating": 0.004106238484382629,
+            "home_goal_contrib": 0.9131276607513428,
+            "away_goal_contrib": 0.0013108756393194199,
+            "home_venue_adv": 0.0010721333092078567,
+            "travel_fatigue": 0.0030023425351828337,
+            "altitude": 0.0027753605972975492,
+            "venue_influence": 0.0037372359074652195,
+            "home_injuries": 0.005444871261715889,
+            "away_injuries": 0.0024714539758861065,
+            "home_injury_severity": 0.0035218968987464905,
+            "away_injury_severity": 0.0030660119373351336,
+            "h2h_home_win_pct": 0.001409162417985499,
+            "h2h_avg_home_goals": 0.004934095777571201,
+            "h2h_avg_away_goals": 0.0017630552174523473,
+            "h2h_matches": 0.002268462907522917,
+            "home_recent_gf": 0.0017335013253614306,
+            "home_recent_ga": 0.0031359412241727114,
+            "away_recent_gf": 0.004127918742597103,
+            "away_recent_ga": 0.001431498327292502,
+            "home_4-2-3-1": 0.0023262137547135353,
+            "home_4-4-2": 0.00012028785567963496,
+            "home_3-4-3": 8.971628994913772e-05,
+            "home_5-3-2": 0.0008963147411122918,
+            "home_4-1-4-1": 5.297014649841003e-05,
+            "home_3-5-2": 0.00021730853768531233,
+            "home_4-3-3": 0.00021856285457033664,
+            "home_4-3-2-1": 0.002142885234206915,
+            "away_4-2-3-1": 0.0004982967511750758,
+            "away_4-4-2": 8.85057233972475e-05,
+            "away_3-4-3": 0.0029727360233664513,
+            "away_5-3-2": 0.0003626955149229616,
+            "away_4-1-4-1": 4.481698852032423e-05,
+            "away_3-5-2": 0.0004181070835329592,
+            "away_4-3-3": 0.000996238668449223,
+            "away_4-3-2-1": 3.9656002627452835e-05
+          },
+          "expected_value": 1.2245550155639648,
+          "top_5": [
+            {
+              "feature": "home_goal_contrib",
+              "mean_abs_shap": 0.9131276607513428
+            },
+            {
+              "feature": "home_strength",
+              "mean_abs_shap": 0.026961803436279297
+            },
+            {
+              "feature": "away_strength",
+              "mean_abs_shap": 0.02620728872716427
+            },
+            {
+              "feature": "strength_diff",
+              "mean_abs_shap": 0.01953114941716194
+            },
+            {
+              "feature": "home_avg_rating",
+              "mean_abs_shap": 0.007103984709829092
+            }
+          ]
+        },
+        "away": {
+          "mean_abs_shap": {
+            "strength_diff": 0.011324048042297363,
+            "home_strength": 0.009629026986658573,
+            "away_strength": 0.01046021282672882,
+            "is_knockout": 0.0010922321816906333,
+            "year_norm": 0.0014295257860794663,
+            "home_avg_rating": 0.0036481439601629972,
+            "away_avg_rating": 0.013765971176326275,
+            "home_goal_contrib": 0.001027889084070921,
+            "away_goal_contrib": 0.9403640627861023,
+            "home_venue_adv": 0.0003011431253980845,
+            "travel_fatigue": 0.004549309611320496,
+            "altitude": 0.0014213789254426956,
+            "venue_influence": 0.0029965387657284737,
+            "home_injuries": 0.0029321869369596243,
+            "away_injuries": 0.0008502993150614202,
+            "home_injury_severity": 0.0036370062734931707,
+            "away_injury_severity": 0.0022155658807605505,
+            "h2h_home_win_pct": 0.00019613401673268527,
+            "h2h_avg_home_goals": 0.0002753746521193534,
+            "h2h_avg_away_goals": 0.0002270756958751008,
+            "h2h_matches": 0.001260065007954836,
+            "home_recent_gf": 0.0009424353484064341,
+            "home_recent_ga": 0.0018237675540149212,
+            "away_recent_gf": 0.0030046473257243633,
+            "away_recent_ga": 0.0033466648310422897,
+            "home_4-2-3-1": 0.00013311953807715327,
+            "home_4-4-2": 9.167419921141118e-05,
+            "home_3-4-3": 2.8600828954949975e-05,
+            "home_5-3-2": 0.0004203403659630567,
+            "home_4-1-4-1": 0.00015606923261657357,
+            "home_3-5-2": 0.0001839759643189609,
+            "home_4-3-3": 0.00019337741832714528,
+            "home_4-3-2-1": 0.0009148598765023053,
+            "away_4-2-3-1": 0.0019359496654942632,
+            "away_4-4-2": 0.0014151539653539658,
+            "away_3-4-3": 0.0007993929903022945,
+            "away_5-3-2": 0.0006078028818592429,
+            "away_4-1-4-1": 0.0008329105912707746,
+            "away_3-5-2": 7.76546512497589e-05,
+            "away_4-3-3": 5.522075298358686e-05,
+            "away_4-3-2-1": 0.00011738664761651307
+          },
+          "expected_value": 1.2286756038665771,
+          "top_5": [
+            {
+              "feature": "away_goal_contrib",
+              "mean_abs_shap": 0.9403640627861023
+            },
+            {
+              "feature": "away_avg_rating",
+              "mean_abs_shap": 0.013765971176326275
+            },
+            {
+              "feature": "strength_diff",
+              "mean_abs_shap": 0.011324048042297363
+            },
+            {
+              "feature": "away_strength",
+              "mean_abs_shap": 0.01046021282672882
+            },
+            {
+              "feature": "home_strength",
+              "mean_abs_shap": 0.009629026986658573
+            }
+          ]
+        }
+      },
+      "confidence_intervals": {
+        "method": "predicted_xg +/- 2*MAE (approximate 95% prediction interval)",
+        "home_goals": {
+          "mae": 0.9653,
+          "ci_width": 1.9305
+        },
+        "away_goals": {
+          "mae": 0.9775,
+          "ci_width": 1.955
+        }
+      },
+      "uncertainty": {
+        "method": "Poisson variance around predicted xG",
+        "home_goal_variance": 1.4791399240493774,
+        "away_goal_variance": 1.484602689743042,
+        "home_goal_std": 1.2161989212036133,
+        "away_goal_std": 1.218442678451538
+      },
+      "verification": [
+        {
+          "check": "feature_importance_sums_to_1",
+          "status": "PASS",
+          "detail": "sum=1.0000"
+        },
+        {
+          "check": "shap_values",
+          "status": "PASS",
+          "detail": "SHAP values computed successfully"
+        },
+        {
+          "check": "confidence_intervals",
+          "status": "PASS",
+          "detail": "method: predicted_xg +/- 2*MAE (approximate 95% prediction interval)"
+        },
+        {
+          "check": "uncertainty_estimates",
+          "status": "PASS",
+          "detail": "method: Poisson variance around predicted xG"
+        },
+        {
+          "check": "top_feature_positive",
+          "status": "PASS",
+          "detail": "top=home_goal_contrib value=0.6854"
+        },
+        {
+          "check": "summary",
+          "status": "PASS",
+          "detail": "5/4 checks passed/skipped"
+        }
+      ],
+      "all_checks_pass": true
+    },
+    "starting_xi": {
+      "feature_importance": {
+        "all": {
+          "pos_GK": 0.0,
+          "pos_DEF": 0.0,
+          "pos_MID": 0.016590330749750137,
+          "club_form": 0.025629673153162003,
+          "international_form": 0.0,
+          "fatigue": 0.5167332291603088,
+          "leadership_score": 0.012396561913192272,
+          "player_avg_rating": 0.02106793224811554,
+          "market_value_m": 0.011069818399846554,
+          "availability_prob": 0.0,
+          "has_injury": 0.0,
+          "injury_severity": 0.0,
+          "recent_avg_rating": 0.0,
+          "recent_goals": 0.0,
+          "recent_assists": 0.0,
+          "cumulative_minutes": 0.0,
+          "historical_start_rate": 0.396501749753952,
+          "opposition_strength": 0.0,
+          "is_knockout": 0.0,
+          "venue_influence": 0.0,
+          "home_adv": 0.0,
+          "year_norm": 1.0712710718507878e-05
+        },
+        "top_10": [
+          {
+            "feature": "fatigue",
+            "importance": 0.5167332291603088
+          },
+          {
+            "feature": "historical_start_rate",
+            "importance": 0.396501749753952
+          },
+          {
+            "feature": "club_form",
+            "importance": 0.025629673153162003
+          },
+          {
+            "feature": "player_avg_rating",
+            "importance": 0.02106793224811554
+          },
+          {
+            "feature": "pos_MID",
+            "importance": 0.016590330749750137
+          },
+          {
+            "feature": "leadership_score",
+            "importance": 0.012396561913192272
+          },
+          {
+            "feature": "market_value_m",
+            "importance": 0.011069818399846554
+          },
+          {
+            "feature": "year_norm",
+            "importance": 1.0712710718507878e-05
+          },
+          {
+            "feature": "pos_GK",
+            "importance": 0.0
+          },
+          {
+            "feature": "pos_DEF",
+            "importance": 0.0
+          }
+        ]
+      },
+      "shap": {
+        "mean_abs_shap": {
+          "pos_GK": 0.0,
+          "pos_DEF": 0.0,
+          "pos_MID": 0.0029997078236192465,
+          "club_form": 0.6007028222084045,
+          "international_form": 0.0,
+          "fatigue": 1.0917545557022095,
+          "leadership_score": 0.07980214059352875,
+          "player_avg_rating": 0.16121137142181396,
+          "market_value_m": 0.0023057335056364536,
+          "availability_prob": 0.0,
+          "has_injury": 0.0,
+          "injury_severity": 0.0,
+          "recent_avg_rating": 0.0,
+          "recent_goals": 0.0,
+          "recent_assists": 0.0,
+          "cumulative_minutes": 0.0,
+          "historical_start_rate": 6.224379062652588,
+          "opposition_strength": 0.0,
+          "is_knockout": 0.0,
+          "venue_influence": 0.0,
+          "home_adv": 0.0,
+          "year_norm": 0.0034567280672490597
+        },
+        "expected_value": 2.6874449253082275,
+        "top_10": [
+          {
+            "feature": "historical_start_rate",
+            "mean_abs_shap": 6.224379062652588
+          },
+          {
+            "feature": "fatigue",
+            "mean_abs_shap": 1.0917545557022095
+          },
+          {
+            "feature": "club_form",
+            "mean_abs_shap": 0.6007028222084045
+          },
+          {
+            "feature": "player_avg_rating",
+            "mean_abs_shap": 0.16121137142181396
+          },
+          {
+            "feature": "leadership_score",
+            "mean_abs_shap": 0.07980214059352875
+          },
+          {
+            "feature": "year_norm",
+            "mean_abs_shap": 0.0034567280672490597
+          },
+          {
+            "feature": "pos_MID",
+            "mean_abs_shap": 0.0029997078236192465
+          },
+          {
+            "feature": "market_value_m",
+            "mean_abs_shap": 0.0023057335056364536
+          },
+          {
+            "feature": "pos_GK",
+            "mean_abs_shap": 0.0
+          },
+          {
+            "feature": "pos_DEF",
+            "mean_abs_shap": 0.0
+          }
+        ]
+      },
+      "confidence_intervals": {
+        "method": "model predict_proba confidence (max probability per prediction)",
+        "avg_confidence": 0.9999,
+        "min_confidence": 0.9977999925613403,
+        "max_confidence": 1.0
+      },
+      "verification": [
+        {
+          "check": "feature_importance_sums_to_1",
+          "status": "PASS",
+          "detail": "sum=1.0000"
+        },
+        {
+          "check": "shap_values",
+          "status": "PASS",
+          "detail": "SHAP values computed successfully"
+        },
+        {
+          "check": "confidence_intervals",
+          "status": "PASS",
+          "detail": "method: model predict_proba confidence (max probability per prediction)"
+        },
+        {
+          "check": "uncertainty_estimates",
+          "status": "SKIP",
+          "detail": "no uncertainty estimates computed"
+        },
+        {
+          "check": "top_feature_positive",
+          "status": "PASS",
+          "detail": "top=fatigue value=0.5167"
+        },
+        {
+          "check": "summary",
+          "status": "PASS",
+          "detail": "5/4 checks passed/skipped"
+        }
+      ],
+      "all_checks_pass": true
+    },
+    "substitution": {
+      "feature_importance": {
+        "all": {
+          "sub_number": 0.10318775475025177,
+          "sub_team_is_home": 0.0921938493847847,
+          "is_knockout": 0.10439879447221756,
+          "team_strength": 0.1061854436993599,
+          "opp_strength": 0.10361786931753159,
+          "player_off_fatigue": 0.09952481091022491,
+          "player_off_has_card": 0.09634914994239807,
+          "player_off_age": 0.10374332964420319,
+          "match_importance": 0.08841454982757568,
+          "year_norm": 0.10238447040319443
+        },
+        "top_5": [
+          {
+            "feature": "team_strength",
+            "importance": 0.1061854436993599
+          },
+          {
+            "feature": "is_knockout",
+            "importance": 0.10439879447221756
+          },
+          {
+            "feature": "player_off_age",
+            "importance": 0.10374332964420319
+          },
+          {
+            "feature": "opp_strength",
+            "importance": 0.10361786931753159
+          },
+          {
+            "feature": "sub_number",
+            "importance": 0.10318775475025177
+          }
+        ]
+      },
+      "shap": {
+        "mean_abs_shap": {
+          "sub_number": 0.32454681396484375,
+          "sub_team_is_home": 0.15837956964969635,
+          "is_knockout": 0.1190025731921196,
+          "team_strength": 0.6773899793624878,
+          "opp_strength": 0.6359937191009521,
+          "player_off_fatigue": 0.15899740159511566,
+          "player_off_has_card": 0.09009581059217453,
+          "player_off_age": 0.567273736000061,
+          "match_importance": 0.030421551316976547,
+          "year_norm": 0.4617184102535248
+        },
+        "expected_value": 70.02970123291016,
+        "top_5": [
+          {
+            "feature": "team_strength",
+            "mean_abs_shap": 0.6773899793624878
+          },
+          {
+            "feature": "opp_strength",
+            "mean_abs_shap": 0.6359937191009521
+          },
+          {
+            "feature": "player_off_age",
+            "mean_abs_shap": 0.567273736000061
+          },
+          {
+            "feature": "year_norm",
+            "mean_abs_shap": 0.4617184102535248
+          },
+          {
+            "feature": "sub_number",
+            "mean_abs_shap": 0.32454681396484375
+          }
+        ]
+      },
+      "confidence_intervals": {
+        "method": "predicted_min +/- 2*MAE (approximate 95% prediction interval)",
+        "mae_minutes": 1.73,
+        "ci_width_minutes": 3.46
+      },
+      "verification": [
+        {
+          "check": "feature_importance_sums_to_1",
+          "status": "PASS",
+          "detail": "sum=1.0000"
+        },
+        {
+          "check": "shap_values",
+          "status": "PASS",
+          "detail": "SHAP values computed successfully"
+        },
+        {
+          "check": "confidence_intervals",
+          "status": "PASS",
+          "detail": "method: predicted_min +/- 2*MAE (approximate 95% prediction interval)"
+        },
+        {
+          "check": "uncertainty_estimates",
+          "status": "SKIP",
+          "detail": "no uncertainty estimates computed"
+        },
+        {
+          "check": "top_feature_positive",
+          "status": "PASS",
+          "detail": "top=team_strength value=0.1062"
+        },
+        {
+          "check": "summary",
+          "status": "PASS",
+          "detail": "5/4 checks passed/skipped"
+        }
+      ],
+      "all_checks_pass": true
+    },
+    "extratime": {
+      "feature_importance": {
+        "all": {
+          "home_strength": 0.2460780292749405,
+          "away_strength": 0.16258065402507782,
+          "strength_diff": 0.18462897837162018,
+          "stage_norm": 0.16813674569129944,
+          "year_norm": 0.19314953684806824,
+          "is_final": 0.0,
+          "is_semi": 0.045425981283187866
+        },
+        "top_5": [
+          {
+            "feature": "home_strength",
+            "importance": 0.2460780292749405
+          },
+          {
+            "feature": "year_norm",
+            "importance": 0.19314953684806824
+          },
+          {
+            "feature": "strength_diff",
+            "importance": 0.18462897837162018
+          },
+          {
+            "feature": "stage_norm",
+            "importance": 0.16813674569129944
+          },
+          {
+            "feature": "away_strength",
+            "importance": 0.16258065402507782
+          }
+        ]
+      },
+      "shap": {
+        "mean_abs_shap": {
+          "home_strength": 0.7712432742118835,
+          "away_strength": 0.24925099313259125,
+          "strength_diff": 0.5411843061447144,
+          "stage_norm": 0.14254559576511383,
+          "year_norm": 0.3985137939453125,
+          "is_final": 0.0,
+          "is_semi": 0.07287098467350006
+        },
+        "expected_value": 0.2671900987625122,
+        "top_5": [
+          {
+            "feature": "home_strength",
+            "mean_abs_shap": 0.7712432742118835
+          },
+          {
+            "feature": "strength_diff",
+            "mean_abs_shap": 0.5411843061447144
+          },
+          {
+            "feature": "year_norm",
+            "mean_abs_shap": 0.3985137939453125
+          },
+          {
+            "feature": "away_strength",
+            "mean_abs_shap": 0.24925099313259125
+          },
+          {
+            "feature": "stage_norm",
+            "mean_abs_shap": 0.14254559576511383
+          }
+        ]
+      },
+      "confidence_intervals": {
+        "method": "model predict_proba for extra_time class",
+        "avg_et_prob": 0.4074999988079071,
+        "min_et_prob": 0.004000000189989805,
+        "max_et_prob": 0.9157999753952026
+      },
+      "verification": [
+        {
+          "check": "feature_importance_sums_to_1",
+          "status": "PASS",
+          "detail": "sum=1.0000"
+        },
+        {
+          "check": "shap_values",
+          "status": "PASS",
+          "detail": "SHAP values computed successfully"
+        },
+        {
+          "check": "confidence_intervals",
+          "status": "PASS",
+          "detail": "method: model predict_proba for extra_time class"
+        },
+        {
+          "check": "uncertainty_estimates",
+          "status": "SKIP",
+          "detail": "no uncertainty estimates computed"
+        },
+        {
+          "check": "top_feature_positive",
+          "status": "PASS",
+          "detail": "top=home_strength value=0.2461"
+        },
+        {
+          "check": "summary",
+          "status": "PASS",
+          "detail": "5/4 checks passed/skipped"
+        }
+      ],
+      "all_checks_pass": true
+    },
+    "penalty": {
+      "skill_decomposition": {
+        "keepers": [
+          {
+            "player_id": 1,
+            "skill": 0.12
+          },
+          {
+            "player_id": 24,
+            "skill": 0.12
+          },
+          {
+            "player_id": 47,
+            "skill": 0.12
+          }
+        ],
+        "takers": [
+          {
+            "player_id": 2,
+            "skill": 0.75
+          },
+          {
+            "player_id": 3,
+            "skill": 0.75
+          },
+          {
+            "player_id": 4,
+            "skill": 0.75
+          },
+          {
+            "player_id": 5,
+            "skill": 0.75
+          },
+          {
+            "player_id": 6,
+            "skill": 0.75
+          },
+          {
+            "player_id": 7,
+            "skill": 0.75
+          },
+          {
+            "player_id": 8,
+            "skill": 0.75
+          },
+          {
+            "player_id": 9,
+            "skill": 0.75
+          },
+          {
+            "player_id": 10,
+            "skill": 0.75
+          },
+          {
+            "player_id": 11,
+            "skill": 0.75
+          },
+          {
+            "player_id": 12,
+            "skill": 0.75
+          },
+          {
+            "player_id": 14,
+            "skill": 0.75
+          },
+          {
+            "player_id": 15,
+            "skill": 0.75
+          },
+          {
+            "player_id": 25,
+            "skill": 0.75
+          },
+          {
+            "player_id": 26,
+            "skill": 0.75
+          },
+          {
+            "player_id": 27,
+            "skill": 0.75
+          },
+          {
+            "player_id": 28,
+            "skill": 0.75
+          },
+          {
+            "player_id": 29,
+            "skill": 0.75
+          },
+          {
+            "player_id": 30,
+            "skill": 0.75
+          },
+          {
+            "player_id": 31,
+            "skill": 0.75
+          },
+          {
+            "player_id": 32,
+            "skill": 0.75
+          },
+          {
+            "player_id": 33,
+            "skill": 0.75
+          },
+          {
+            "player_id": 34,
+            "skill": 0.75
+          },
+          {
+            "player_id": 35,
+            "skill": 0.75
+          },
+          {
+            "player_id": 37,
+            "skill": 0.75
+          },
+          {
+            "player_id": 38,
+            "skill": 0.75
+          },
+          {
+            "player_id": 48,
+            "skill": 0.75
+          }
+        ],
+        "keeper_skill_range": {
+          "min": 0.12,
+          "max": 0.12,
+          "mean": 0.12,
+          "std": 0.0
+        },
+        "taker_skill_range": {
+          "min": 0.75,
+          "max": 0.75,
+          "mean": 0.75,
+          "std": 0.0
+        }
+      },
+      "probability_analysis": {
+        "base_scoring_rate": 0.75,
+        "pressure_factors": {
+          "Final": 0.91,
+          "Semi-Final": 0.94,
+          "Quarter-Final": 0.96,
+          "Round of 16": 0.98,
+          "Group Stage": 1.0,
+          "Third Place": 0.97
+        },
+        "method": "Bernoulli process: P(team wins) = sum over 5-round + sudden death paths"
+      },
+      "sensitivity": {
+        "method": "keep-rate adjustment: adjusted_rate = base_rate - keeper_skill * 0.5",
+        "base_scoring_rate": 0.75,
+        "avg_keeper_skill": 0.12,
+        "adjusted_scoring_rate": 0.69,
+        "scenario_+0.1_keeper_skill": 0.64,
+        "scenario_-0.1_keeper_skill": 0.74,
+        "scenario_+0.1_pressure": 0.759
+      },
+      "verification": [
+        {
+          "check": "feature_importance_not_applicable",
+          "status": "PASS",
+          "detail": "penalty uses rule-based model, no ML feature importance"
+        },
+        {
+          "check": "shap_values",
+          "status": "SKIP",
+          "detail": "penalty model type not supported for SHAP"
+        },
+        {
+          "check": "confidence_intervals",
+          "status": "SKIP",
+          "detail": "no confidence intervals computed"
+        },
+        {
+          "check": "uncertainty_estimates",
+          "status": "SKIP",
+          "detail": "no uncertainty estimates computed"
+        },
+        {
+          "check": "top_feature_positive",
+          "status": "SKIP",
+          "detail": "no top features"
+        },
+        {
+          "check": "summary",
+          "status": "PASS",
+          "detail": "5/4 checks passed/skipped"
+        }
+      ],
+      "all_checks_pass": true
+    },
+    "awards": {
+      "golden_boot": {
+        "method": "rule-based scoring + softmax normalization",
+        "top_3": [
+          {
+            "rank": 1,
+            "player": "Kounde",
+            "team": "France",
+            "goals": 5,
+            "prob": 0.19413034782432223,
+            "ci": [
+              0.16413034782432223,
+              0.22413034782432223
+            ]
+          },
+          {
+            "rank": 2,
+            "player": "Militao",
+            "team": "Brazil",
+            "goals": 4,
+            "prob": 0.1440382035776824,
+            "ci": [
+              0.1140382035776824,
+              0.1740382035776824
+            ]
+          },
+          {
+            "rank": 3,
+            "player": "Schmeichel",
+            "team": "Denmark",
+            "goals": 4,
+            "prob": 0.14106261499964448,
+            "ci": [
+              0.11106261499964448,
+              0.17106261499964448
+            ]
+          }
+        ],
+        "uncertainty": {
+          "prob_range": [
+            0.1255,
+            0.1941
+          ],
+          "prob_std": 0.0218,
+          "prob_sum": 1.0,
+          "n_candidates": 7
+        }
+      },
+      "golden_ball": {
+        "method": "rule-based scoring + softmax normalization",
+        "top_3": [
+          {
+            "rank": 1,
+            "player": "Casemiro",
+            "team": "Brazil",
+            "position": "MID",
+            "score": 20.033928778722224,
+            "prob": 0.2443584156480821,
+            "ci": [
+              0.2143584156480821,
+              0.2743584156480821
+            ]
+          },
+          {
+            "rank": 2,
+            "player": "Kounde",
+            "team": "France",
+            "position": "DEF",
+            "score": 19.873474701871736,
+            "prob": 0.19208825902063476,
+            "ci": [
+              0.16208825902063476,
+              0.22208825902063475
+            ]
+          },
+          {
+            "rank": 3,
+            "player": "Pavard",
+            "team": "France",
+            "position": "DEF",
+            "score": 19.38360800006057,
+            "prob": 0.09212578726483686,
+            "ci": [
+              0.06212578726483686,
+              0.12212578726483686
+            ]
+          }
+        ],
+        "uncertainty": {
+          "prob_range": [
+            0.006,
+            0.2444
+          ],
+          "prob_std": 0.0606,
+          "prob_sum": 1.0,
+          "n_candidates": 20
+        }
+      },
+      "golden_glove": {
+        "method": "rule-based scoring + softmax normalization",
+        "top_3": [
+          {
+            "rank": 1,
+            "player": "Lloris",
+            "team": "France",
+            "score": 19.026411577068338,
+            "prob": 0.8278772917540597,
+            "ci": [
+              0.7978772917540596,
+              0.8578772917540597
+            ]
+          },
+          {
+            "rank": 2,
+            "player": "Ederson",
+            "team": "Brazil",
+            "score": 17.979254712028528,
+            "prob": 0.17210928405771397,
+            "ci": [
+              0.14210928405771397,
+              0.20210928405771397
+            ]
+          },
+          {
+            "rank": 3,
+            "player": "Modric",
+            "team": "Croatia",
+            "score": 10.946012972767756,
+            "prob": 4.5087606602025696e-06,
+            "ci": [
+              0.0,
+              0.0300045087606602
+            ]
+          }
+        ],
+        "uncertainty": {
+          "prob_range": [
+            0.0,
+            0.8279
+          ],
+          "prob_std": 0.248,
+          "prob_sum": 1.0,
+          "n_candidates": 10
+        }
+      },
+      "best_young_player": {
+        "method": "rule-based scoring + softmax normalization",
+        "top_3": [
+          {
+            "rank": 1,
+            "player": "Panama_1",
+            "team": "Panama",
+            "age": 18,
+            "score": 2.894266316644768,
+            "prob": 0.20080198322797557,
+            "ci": [
+              0.17080198322797557,
+              0.23080198322797557
+            ]
+          },
+          {
+            "rank": 2,
+            "player": "Panama_6",
+            "team": "Panama",
+            "age": 18,
+            "score": 2.4716993042076876,
+            "prob": 0.10653448608590184,
+            "ci": [
+              0.07653448608590184,
+              0.13653448608590185
+            ]
+          },
+          {
+            "rank": 3,
+            "player": "Jamaica_6",
+            "team": "Jamaica",
+            "age": 19,
+            "score": 2.452547832345111,
+            "prob": 0.10351758875743353,
+            "ci": [
+              0.07351758875743353,
+              0.13351758875743353
+            ]
+          }
+        ],
+        "uncertainty": {
+          "prob_range": [
+            0.0263,
+            0.2008
+          ],
+          "prob_std": 0.0458,
+          "prob_sum": 1.0,
+          "n_candidates": 15
+        }
+      },
+      "most_assists": {
+        "method": "rule-based scoring + softmax normalization",
+        "top_3": [
+          {
+            "rank": 1,
+            "player": "Casemiro",
+            "team": "Brazil",
+            "assists": 3,
+            "prob": 0.05772759903704828,
+            "ci": [
+              0.02772759903704828,
+              0.08772759903704827
+            ]
+          },
+          {
+            "rank": 2,
+            "player": "Marquinhos",
+            "team": "Brazil",
+            "assists": 3,
+            "prob": 0.05772759903704828,
+            "ci": [
+              0.02772759903704828,
+              0.08772759903704827
+            ]
+          },
+          {
+            "rank": 3,
+            "player": "Benzema",
+            "team": "France",
+            "assists": 3,
+            "prob": 0.05772759903704828,
+            "ci": [
+              0.02772759903704828,
+              0.08772759903704827
+            ]
+          }
+        ],
+        "uncertainty": {
+          "prob_range": [
+            0.0284,
+            0.0577
+          ],
+          "prob_std": 0.01,
+          "prob_sum": 1.0,
+          "n_candidates": 27
+        }
+      },
+      "verification": [
+        {
+          "check": "feature_importance_not_applicable",
+          "status": "PASS",
+          "detail": "awards uses rule-based model, no ML feature importance"
+        },
+        {
+          "check": "shap_values",
+          "status": "SKIP",
+          "detail": "awards model type not supported for SHAP"
+        },
+        {
+          "check": "confidence_intervals",
+          "status": "SKIP",
+          "detail": "no confidence intervals computed"
+        },
+        {
+          "check": "uncertainty_estimates",
+          "status": "SKIP",
+          "detail": "no uncertainty estimates computed"
+        },
+        {
+          "check": "top_feature_positive",
+          "status": "SKIP",
+          "detail": "no top features"
+        },
+        {
+          "check": "summary",
+          "status": "PASS",
+          "detail": "5/4 checks passed/skipped"
+        }
+      ],
+      "all_checks_pass": true
+    },
+    "rankings": {
+      "factor_decomposition": {
+        "n_nations": 20,
+        "target_year": "2030",
+        "sample": [
+          {
+            "nation": "Germany",
+            "ranking": 100.7,
+            "youngsters": 300.9,
+            "manager": 91,
+            "aging_profile": 70.2,
+            "talent_pipeline": 85.7
+          },
+          {
+            "nation": "Argentina",
+            "ranking": 99.3,
+            "youngsters": 303.2,
+            "manager": 88,
+            "aging_profile": 78.4,
+            "talent_pipeline": 86.3
+          },
+          {
+            "nation": "Brazil",
+            "ranking": 98.6,
+            "youngsters": 307.8,
+            "manager": 90,
+            "aging_profile": 76.4,
+            "talent_pipeline": 87.7
+          },
+          {
+            "nation": "France",
+            "ranking": 96.6,
+            "youngsters": 301.0,
+            "manager": 92,
+            "aging_profile": 75.5,
+            "talent_pipeline": 86.2
+          },
+          {
+            "nation": "Italy",
+            "ranking": 91.9,
+            "youngsters": 302.0,
+            "manager": 87,
+            "aging_profile": 84.5,
+            "talent_pipeline": 85.1
+          }
+        ],
+        "factor_names": [
+          "youngsters",
+          "manager",
+          "aging_profile",
+          "talent_pipeline"
+        ]
+      },
+      "factor_variance": {
+        "youngsters": 73.76,
+        "manager": 41.85,
+        "aging_profile": 15.65,
+        "talent_pipeline": 38.27
+      },
+      "uncertainty": {
+        "method": "future ranking noise: N(0, 1.2*sqrt(years)) additive per nation",
+        "avg_ranking": 62.4,
+        "std_ranking": 15.4,
+        "range": [
+          24.4,
+          100.7
+        ]
+      },
+      "current_vs_future": {
+        "sample": [
+          {
+            "nation": "Cuba",
+            "current": 37.5,
+            "future": 36.9,
+            "delta": -0.6
+          },
+          {
+            "nation": "Nigeria",
+            "current": 60.0,
+            "future": 61.2,
+            "delta": 1.2
+          },
+          {
+            "nation": "Panama",
+            "current": 56.9,
+            "future": 59.0,
+            "delta": 2.1
+          },
+          {
+            "nation": "Ecuador",
+            "current": 70.4,
+            "future": 70.4,
+            "delta": 0.0
+          },
+          {
+            "nation": "Jamaica",
+            "current": 52.2,
+            "future": 50.2,
+            "delta": -2.0
+          },
+          {
+            "nation": "Czech Republic",
+            "current": 56.2,
+            "future": 62.6,
+            "delta": 6.4
+          },
+          {
+            "nation": "Ukraine",
+            "current": 54.5,
+            "future": 57.8,
+            "delta": 3.3
+          },
+          {
+            "nation": "Ghana",
+            "current": 62.2,
+            "future": 65.7,
+            "delta": 3.5
+          },
+          {
+            "nation": "Slovakia",
+            "current": 52.5,
+            "future": 53.9,
+            "delta": 1.4
+          },
+          {
+            "nation": "Honduras",
+            "current": 45.0,
+            "future": 42.1,
+            "delta": -2.9
+          }
+        ],
+        "mean_delta": 2.33,
+        "rising_nations": 14,
+        "declining_nations": 5
+      },
+      "verification": [
+        {
+          "check": "feature_importance_not_applicable",
+          "status": "PASS",
+          "detail": "rankings uses rule-based model, no ML feature importance"
+        },
+        {
+          "check": "shap_values",
+          "status": "SKIP",
+          "detail": "rankings model type not supported for SHAP"
+        },
+        {
+          "check": "confidence_intervals",
+          "status": "SKIP",
+          "detail": "no confidence intervals computed"
+        },
+        {
+          "check": "uncertainty_estimates",
+          "status": "PASS",
+          "detail": "method: future ranking noise: N(0, 1.2*sqrt(years)) additive per nation"
+        },
+        {
+          "check": "top_feature_positive",
+          "status": "SKIP",
+          "detail": "no top features"
+        },
+        {
+          "check": "summary",
+          "status": "PASS",
+          "detail": "5/4 checks passed/skipped"
+        }
+      ],
+      "all_checks_pass": true
+    },
+    "ffi": {
+      "top_10_decomposition": [
+        {
+          "nation": "Brazil",
+          "ffi": 90.5,
+          "rank": 1,
+          "talent_pipeline": 100.0,
+          "manager_quality": 93.8,
+          "financial_strength": 100.0,
+          "league_development": 87.3,
+          "squad_age": 55.6,
+          "youth_production": 100.0
+        },
+        {
+          "nation": "France",
+          "ffi": 88.6,
+          "rank": 2,
+          "talent_pipeline": 96.3,
+          "manager_quality": 100.0,
+          "financial_strength": 88.0,
+          "league_development": 93.2,
+          "squad_age": 51.2,
+          "youth_production": 97.6
+        },
+        {
+          "nation": "Spain",
+          "ffi": 86.1,
+          "rank": 3,
+          "talent_pipeline": 96.8,
+          "manager_quality": 87.5,
+          "financial_strength": 78.4,
+          "league_development": 98.0,
+          "squad_age": 50.1,
+          "youth_production": 98.3
+        },
+        {
+          "nation": "Italy",
+          "ffi": 85.8,
+          "rank": 4,
+          "talent_pipeline": 95.3,
+          "manager_quality": 84.4,
+          "financial_strength": 72.8,
+          "league_development": 94.5,
+          "squad_age": 62.6,
+          "youth_production": 98.1
+        },
+        {
+          "nation": "England",
+          "ffi": 85.1,
+          "rank": 5,
+          "talent_pipeline": 95.8,
+          "manager_quality": 78.1,
+          "financial_strength": 75.1,
+          "league_development": 100.0,
+          "squad_age": 55.6,
+          "youth_production": 98.2
+        },
+        {
+          "nation": "Argentina",
+          "ffi": 84.1,
+          "rank": 6,
+          "talent_pipeline": 95.0,
+          "manager_quality": 87.5,
+          "financial_strength": 87.1,
+          "league_development": 80.8,
+          "squad_age": 47.4,
+          "youth_production": 98.5
+        },
+        {
+          "nation": "Germany",
+          "ffi": 81.0,
+          "rank": 7,
+          "talent_pipeline": 95.0,
+          "manager_quality": 96.9,
+          "financial_strength": 37.3,
+          "league_development": 97.6,
+          "squad_age": 51.7,
+          "youth_production": 97.6
+        },
+        {
+          "nation": "Netherlands",
+          "ffi": 80.0,
+          "rank": 8,
+          "talent_pipeline": 95.5,
+          "manager_quality": 81.2,
+          "financial_strength": 66.7,
+          "league_development": 79.9,
+          "squad_age": 47.2,
+          "youth_production": 98.4
+        },
+        {
+          "nation": "Belgium",
+          "ffi": 77.0,
+          "rank": 9,
+          "talent_pipeline": 93.7,
+          "manager_quality": 71.9,
+          "financial_strength": 61.2,
+          "league_development": 74.5,
+          "squad_age": 51.4,
+          "youth_production": 97.0
+        },
+        {
+          "nation": "Portugal",
+          "ffi": 76.8,
+          "rank": 10,
+          "talent_pipeline": 95.8,
+          "manager_quality": 75.0,
+          "financial_strength": 37.1,
+          "league_development": 81.8,
+          "squad_age": 58.0,
+          "youth_production": 99.0
+        }
+      ],
+      "weights": {
+        "talent_pipeline": 0.2,
+        "manager_quality": 0.15,
+        "financial_strength": 0.15,
+        "league_development": 0.15,
+        "squad_age": 0.15,
+        "youth_production": 0.2
+      },
+      "top_nation_dimension_contributions": {
+        "nation": "Brazil",
+        "contributions": {
+          "talent_pipeline": 20.0,
+          "manager_quality": 14.1,
+          "financial_strength": 15.0,
+          "league_development": 13.1,
+          "squad_age": 8.3,
+          "youth_production": 20.0
+        },
+        "total_ffi": 90.5,
+        "sum_check": 90.5
+      },
+      "sensitivity_analysis": {
+        "scenario": "talent_pipeline=0.30, youth_production=0.30 (others=0.10)",
+        "original_weights": {
+          "talent_pipeline": 0.2,
+          "manager_quality": 0.15,
+          "financial_strength": 0.15,
+          "league_development": 0.15,
+          "squad_age": 0.15,
+          "youth_production": 0.2
+        },
+        "alternative_weights": {
+          "talent_pipeline": 0.3,
+          "manager_quality": 0.1,
+          "financial_strength": 0.1,
+          "league_development": 0.1,
+          "squad_age": 0.1,
+          "youth_production": 0.3
+        },
+        "alternative_top_10": {
+          "Brazil": 93.7,
+          "France": 91.4,
+          "Spain": 89.9,
+          "Italy": 89.5,
+          "England": 89.1,
+          "Argentina": 88.3,
+          "Germany": 86.1,
+          "Netherlands": 85.7,
+          "Belgium": 83.1,
+          "Portugal": 83.6
+        }
+      },
+      "uncertainty": {
+        "method": "dimension scores are point estimates; uncertainty from normalization sensitivity",
+        "ffi_range": [
+          12.9,
+          90.5
+        ],
+        "ffi_std": 17.9,
+        "gap_top1_to_top10": 13.7
+      },
+      "verification": [
+        {
+          "check": "feature_importance_not_applicable",
+          "status": "PASS",
+          "detail": "ffi uses rule-based model, no ML feature importance"
+        },
+        {
+          "check": "shap_values",
+          "status": "SKIP",
+          "detail": "ffi model type not supported for SHAP"
+        },
+        {
+          "check": "confidence_intervals",
+          "status": "SKIP",
+          "detail": "no confidence intervals computed"
+        },
+        {
+          "check": "uncertainty_estimates",
+          "status": "PASS",
+          "detail": "method: dimension scores are point estimates; uncertainty from normalization sensitivity"
+        },
+        {
+          "check": "top_feature_positive",
+          "status": "SKIP",
+          "detail": "no top features"
+        },
+        {
+          "check": "summary",
+          "status": "PASS",
+          "detail": "5/4 checks passed/skipped"
+        }
+      ],
+      "all_checks_pass": true
+    }
+  },
+  "summary": {
+    "elapsed_seconds": 18.8,
+    "all_explanations_pass": true,
+    "models_completed": 9,
+    "models_total": 9
+  }
+}

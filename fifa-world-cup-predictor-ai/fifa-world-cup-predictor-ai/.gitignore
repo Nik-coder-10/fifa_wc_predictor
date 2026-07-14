@@ -1,0 +1,49 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+*.coverage.*
+
+# ── Virtual environment ──
+.venv/
+venv/
+env/
+
+# ── IDE / Editor ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── ML Models (serialized) ──
+*.joblib
+*.pkl
+*.pickle
+
+# ── Project-specific generated outputs ──
+# Uncomment these to ignore regenerated outputs:
+# dashboard.html
+# reports/
+# data/worldcup/2026/
+# data/worldcup/2030/
+# data/worldcup/venue_features.csv
+# data/worldcup/player_features.csv
+# data/worldcup/injury_events.csv
+# data/worldcup/injury_features.csv
+# data/worldcup/training_*.csv
+# data/worldcup/youth_*.csv
+# data/worldcup/future_*.csv
+# data/worldcup/replacement_generation.csv
+# data/worldcup/age_curves.json

@@ -1,0 +1,213 @@
+{
+  "tournament": "FIFA World Cup 2030",
+  "year": 2030,
+  "champion": "Brazil",
+  "total_matches": 104,
+  "teams": 48,
+  "groups": {
+    "A": {
+      "teams": [
+        "Morocco",
+        "Honduras",
+        "Canada",
+        "Mexico"
+      ]
+    },
+    "B": {
+      "teams": [
+        "Saudi Arabia",
+        "Panama",
+        "Jamaica",
+        "Iran"
+      ]
+    },
+    "C": {
+      "teams": [
+        "Colombia",
+        "Belgium",
+        "Ivory Coast",
+        "Trinidad & Tobago"
+      ]
+    },
+    "D": {
+      "teams": [
+        "Italy",
+        "Brazil",
+        "Austria",
+        "Norway"
+      ]
+    },
+    "E": {
+      "teams": [
+        "Germany",
+        "Japan",
+        "Australia",
+        "Uruguay"
+      ]
+    },
+    "F": {
+      "teams": [
+        "Senegal",
+        "Spain",
+        "Egypt",
+        "Qatar"
+      ]
+    },
+    "G": {
+      "teams": [
+        "Serbia",
+        "Costa Rica",
+        "Netherlands",
+        "Croatia"
+      ]
+    },
+    "H": {
+      "teams": [
+        "Denmark",
+        "South Korea",
+        "Sweden",
+        "Uzbekistan"
+      ]
+    },
+    "I": {
+      "teams": [
+        "Switzerland",
+        "Algeria",
+        "France",
+        "Iraq"
+      ]
+    },
+    "J": {
+      "teams": [
+        "England",
+        "Argentina",
+        "Portugal",
+        "El Salvador"
+      ]
+    },
+    "K": {
+      "teams": [
+        "Nigeria",
+        "Ghana",
+        "Cameroon",
+        "USA"
+      ]
+    },
+    "L": {
+      "teams": [
+        "Tunisia",
+        "Ecuador",
+        "Chile",
+        "Poland"
+      ]
+    }
+  },
+  "group_standings": {
+    "A": [
+      "Morocco",
+      "Honduras",
+      "Mexico",
+      "Canada"
+    ],
+    "B": [
+      "Panama",
+      "Jamaica",
+      "Iran",
+      "Saudi Arabia"
+    ],
+    "C": [
+      "Belgium",
+      "Colombia",
+      "Ivory Coast",
+      "Trinidad & Tobago"
+    ],
+    "D": [
+      "Italy",
+      "Brazil",
+      "Austria",
+      "Norway"
+    ],
+    "E": [
+      "Uruguay",
+      "Germany",
+      "Japan",
+      "Australia"
+    ],
+    "F": [
+      "Spain",
+      "Senegal",
+      "Egypt",
+      "Qatar"
+    ],
+    "G": [
+      "Serbia",
+      "Croatia",
+      "Netherlands",
+      "Costa Rica"
+    ],
+    "H": [
+      "Denmark",
+      "South Korea",
+      "Sweden",
+      "Uzbekistan"
+    ],
+    "I": [
+      "Switzerland",
+      "France",
+      "Algeria",
+      "Iraq"
+    ],
+    "J": [
+      "Portugal",
+      "Argentina",
+      "England",
+      "El Salvador"
+    ],
+    "K": [
+      "Ghana",
+      "USA",
+      "Cameroon",
+      "Nigeria"
+    ],
+    "L": [
+      "Chile",
+      "Poland",
+      "Tunisia",
+      "Ecuador"
+    ]
+  },
+  "validation_passed": true,
+  "match_count_by_stage": {
+    "Group Stage": 72,
+    "Round of 32": 16,
+    "Round of 16": 8,
+    "Quarter-Final": 4,
+    "Semi-Final": 2,
+    "Final": 1,
+    "Third Place": 1
+  },
+  "top_5_strengths": {
+    "France": 95,
+    "Germany": 95,
+    "Argentina": 95,
+    "Brazil": 95,
+    "Italy": 92,
+    "Spain": 91,
+    "Portugal": 86,
+    "Belgium": 82,
+    "Denmark": 82,
+    "Netherlands": 81
+  },
+  "future_rankings_top_10": [
+    "Germany",
+    "Argentina",
+    "Brazil",
+    "France",
+    "Italy",
+    "Spain",
+    "Portugal",
+    "Scotland",
+    "Belgium",
+    "Denmark"
+  ]
+}

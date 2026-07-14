@@ -1,0 +1,3018 @@
+{
+  "1": {
+    "home_team": "Canada",
+    "away_team": "Germany",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 68,
+      "away": 91
+    },
+    "extra_time_probability": 0.1603,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1603,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5024,
+      "away": 0.4976
+    }
+  },
+  "2": {
+    "home_team": "Canada",
+    "away_team": "Saudi Arabia",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 68,
+      "away": 65
+    },
+    "extra_time_probability": 0.247,
+    "breakdown": {
+      "draw_in_90min_probability": 0.247,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "3": {
+    "home_team": "Canada",
+    "away_team": "Cameroon",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 68,
+      "away": 71
+    },
+    "extra_time_probability": 0.247,
+    "breakdown": {
+      "draw_in_90min_probability": 0.247,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "4": {
+    "home_team": "Germany",
+    "away_team": "Saudi Arabia",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 91,
+      "away": 65
+    },
+    "extra_time_probability": 0.1473,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1473,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5022,
+      "away": 0.4978
+    }
+  },
+  "5": {
+    "home_team": "Germany",
+    "away_team": "Cameroon",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 91,
+      "away": 71
+    },
+    "extra_time_probability": 0.1733,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1733,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5025,
+      "away": 0.4975
+    }
+  },
+  "6": {
+    "home_team": "Saudi Arabia",
+    "away_team": "Cameroon",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 65,
+      "away": 71
+    },
+    "extra_time_probability": 0.234,
+    "breakdown": {
+      "draw_in_90min_probability": 0.234,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5034,
+      "away": 0.4966
+    }
+  },
+  "7": {
+    "home_team": "USA",
+    "away_team": "England",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 75,
+      "away": 88
+    },
+    "extra_time_probability": 0.2037,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2037,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.503,
+      "away": 0.497
+    }
+  },
+  "8": {
+    "home_team": "USA",
+    "away_team": "Iran",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 75,
+      "away": 68
+    },
+    "extra_time_probability": 0.2297,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2297,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5034,
+      "away": 0.4966
+    }
+  },
+  "9": {
+    "home_team": "USA",
+    "away_team": "Senegal",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 75,
+      "away": 74
+    },
+    "extra_time_probability": 0.2557,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2557,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "10": {
+    "home_team": "England",
+    "away_team": "Iran",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 88,
+      "away": 68
+    },
+    "extra_time_probability": 0.1733,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1733,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5025,
+      "away": 0.4975
+    }
+  },
+  "11": {
+    "home_team": "England",
+    "away_team": "Senegal",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 88,
+      "away": 74
+    },
+    "extra_time_probability": 0.1993,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1993,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5029,
+      "away": 0.4971
+    }
+  },
+  "12": {
+    "home_team": "Iran",
+    "away_team": "Senegal",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 68,
+      "away": 74
+    },
+    "extra_time_probability": 0.234,
+    "breakdown": {
+      "draw_in_90min_probability": 0.234,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5034,
+      "away": 0.4966
+    }
+  },
+  "13": {
+    "home_team": "Mexico",
+    "away_team": "France",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 76,
+      "away": 92
+    },
+    "extra_time_probability": 0.1907,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1907,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5028,
+      "away": 0.4972
+    }
+  },
+  "14": {
+    "home_team": "Mexico",
+    "away_team": "Japan",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 76,
+      "away": 74
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "15": {
+    "home_team": "Mexico",
+    "away_team": "Nigeria",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 76,
+      "away": 74
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "16": {
+    "home_team": "France",
+    "away_team": "Japan",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 92,
+      "away": 74
+    },
+    "extra_time_probability": 0.182,
+    "breakdown": {
+      "draw_in_90min_probability": 0.182,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5027,
+      "away": 0.4973
+    }
+  },
+  "17": {
+    "home_team": "France",
+    "away_team": "Nigeria",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 92,
+      "away": 74
+    },
+    "extra_time_probability": 0.182,
+    "breakdown": {
+      "draw_in_90min_probability": 0.182,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5027,
+      "away": 0.4973
+    }
+  },
+  "18": {
+    "home_team": "Japan",
+    "away_team": "Nigeria",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 74,
+      "away": 74
+    },
+    "extra_time_probability": 0.26,
+    "breakdown": {
+      "draw_in_90min_probability": 0.26,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "19": {
+    "home_team": "Brazil",
+    "away_team": "Spain",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 95,
+      "away": 89
+    },
+    "extra_time_probability": 0.234,
+    "breakdown": {
+      "draw_in_90min_probability": 0.234,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5034,
+      "away": 0.4966
+    }
+  },
+  "20": {
+    "home_team": "Brazil",
+    "away_team": "South Korea",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 95,
+      "away": 73
+    },
+    "extra_time_probability": 0.1647,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1647,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5024,
+      "away": 0.4976
+    }
+  },
+  "21": {
+    "home_team": "Brazil",
+    "away_team": "Tunisia",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 95,
+      "away": 69
+    },
+    "extra_time_probability": 0.1473,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1473,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5022,
+      "away": 0.4978
+    }
+  },
+  "22": {
+    "home_team": "Spain",
+    "away_team": "South Korea",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 89,
+      "away": 73
+    },
+    "extra_time_probability": 0.1907,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1907,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5028,
+      "away": 0.4972
+    }
+  },
+  "23": {
+    "home_team": "Spain",
+    "away_team": "Tunisia",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 89,
+      "away": 69
+    },
+    "extra_time_probability": 0.1733,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1733,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5025,
+      "away": 0.4975
+    }
+  },
+  "24": {
+    "home_team": "South Korea",
+    "away_team": "Tunisia",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 73,
+      "away": 69
+    },
+    "extra_time_probability": 0.2427,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2427,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "25": {
+    "home_team": "Argentina",
+    "away_team": "Netherlands",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 93,
+      "away": 87
+    },
+    "extra_time_probability": 0.234,
+    "breakdown": {
+      "draw_in_90min_probability": 0.234,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5034,
+      "away": 0.4966
+    }
+  },
+  "26": {
+    "home_team": "Argentina",
+    "away_team": "Australia",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 93,
+      "away": 71
+    },
+    "extra_time_probability": 0.1647,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1647,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5024,
+      "away": 0.4976
+    }
+  },
+  "27": {
+    "home_team": "Argentina",
+    "away_team": "Ghana",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 93,
+      "away": 72
+    },
+    "extra_time_probability": 0.169,
+    "breakdown": {
+      "draw_in_90min_probability": 0.169,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5025,
+      "away": 0.4975
+    }
+  },
+  "28": {
+    "home_team": "Netherlands",
+    "away_team": "Australia",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 87,
+      "away": 71
+    },
+    "extra_time_probability": 0.1907,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1907,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5028,
+      "away": 0.4972
+    }
+  },
+  "29": {
+    "home_team": "Netherlands",
+    "away_team": "Ghana",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 87,
+      "away": 72
+    },
+    "extra_time_probability": 0.195,
+    "breakdown": {
+      "draw_in_90min_probability": 0.195,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5029,
+      "away": 0.4971
+    }
+  },
+  "30": {
+    "home_team": "Australia",
+    "away_team": "Ghana",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 71,
+      "away": 72
+    },
+    "extra_time_probability": 0.2557,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2557,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "31": {
+    "home_team": "Portugal",
+    "away_team": "Croatia",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 86,
+      "away": 83
+    },
+    "extra_time_probability": 0.247,
+    "breakdown": {
+      "draw_in_90min_probability": 0.247,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "32": {
+    "home_team": "Portugal",
+    "away_team": "Morocco",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 86,
+      "away": 74
+    },
+    "extra_time_probability": 0.208,
+    "breakdown": {
+      "draw_in_90min_probability": 0.208,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5031,
+      "away": 0.4969
+    }
+  },
+  "33": {
+    "home_team": "Portugal",
+    "away_team": "Jamaica",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 86,
+      "away": 60
+    },
+    "extra_time_probability": 0.1473,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1473,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5022,
+      "away": 0.4978
+    }
+  },
+  "34": {
+    "home_team": "Croatia",
+    "away_team": "Morocco",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 83,
+      "away": 74
+    },
+    "extra_time_probability": 0.221,
+    "breakdown": {
+      "draw_in_90min_probability": 0.221,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5032,
+      "away": 0.4968
+    }
+  },
+  "35": {
+    "home_team": "Croatia",
+    "away_team": "Jamaica",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 83,
+      "away": 60
+    },
+    "extra_time_probability": 0.1603,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1603,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5024,
+      "away": 0.4976
+    }
+  },
+  "36": {
+    "home_team": "Morocco",
+    "away_team": "Jamaica",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 74,
+      "away": 60
+    },
+    "extra_time_probability": 0.1993,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1993,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5029,
+      "away": 0.4971
+    }
+  },
+  "37": {
+    "home_team": "Belgium",
+    "away_team": "Uruguay",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 85,
+      "away": 84
+    },
+    "extra_time_probability": 0.2557,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2557,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "38": {
+    "home_team": "Belgium",
+    "away_team": "Iraq",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 85,
+      "away": 60
+    },
+    "extra_time_probability": 0.1517,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1517,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5022,
+      "away": 0.4978
+    }
+  },
+  "39": {
+    "home_team": "Belgium",
+    "away_team": "Algeria",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 85,
+      "away": 71
+    },
+    "extra_time_probability": 0.1993,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1993,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5029,
+      "away": 0.4971
+    }
+  },
+  "40": {
+    "home_team": "Uruguay",
+    "away_team": "Iraq",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 84,
+      "away": 60
+    },
+    "extra_time_probability": 0.156,
+    "breakdown": {
+      "draw_in_90min_probability": 0.156,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5023,
+      "away": 0.4977
+    }
+  },
+  "41": {
+    "home_team": "Uruguay",
+    "away_team": "Algeria",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 84,
+      "away": 71
+    },
+    "extra_time_probability": 0.2037,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2037,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.503,
+      "away": 0.497
+    }
+  },
+  "42": {
+    "home_team": "Iraq",
+    "away_team": "Algeria",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 60,
+      "away": 71
+    },
+    "extra_time_probability": 0.2123,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2123,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5031,
+      "away": 0.4969
+    }
+  },
+  "43": {
+    "home_team": "Italy",
+    "away_team": "Colombia",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 89,
+      "away": 77
+    },
+    "extra_time_probability": 0.208,
+    "breakdown": {
+      "draw_in_90min_probability": 0.208,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5031,
+      "away": 0.4969
+    }
+  },
+  "44": {
+    "home_team": "Italy",
+    "away_team": "Qatar",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 89,
+      "away": 60
+    },
+    "extra_time_probability": 0.1343,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1343,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.502,
+      "away": 0.498
+    }
+  },
+  "45": {
+    "home_team": "Italy",
+    "away_team": "Ivory Coast",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 89,
+      "away": 60
+    },
+    "extra_time_probability": 0.1343,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1343,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.502,
+      "away": 0.498
+    }
+  },
+  "46": {
+    "home_team": "Colombia",
+    "away_team": "Qatar",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 77,
+      "away": 60
+    },
+    "extra_time_probability": 0.1863,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1863,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5027,
+      "away": 0.4973
+    }
+  },
+  "47": {
+    "home_team": "Colombia",
+    "away_team": "Ivory Coast",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 77,
+      "away": 60
+    },
+    "extra_time_probability": 0.1863,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1863,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5027,
+      "away": 0.4973
+    }
+  },
+  "48": {
+    "home_team": "Qatar",
+    "away_team": "Ivory Coast",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 60,
+      "away": 60
+    },
+    "extra_time_probability": 0.26,
+    "breakdown": {
+      "draw_in_90min_probability": 0.26,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "49": {
+    "home_team": "Denmark",
+    "away_team": "Switzerland",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 79,
+      "away": 77
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "50": {
+    "home_team": "Denmark",
+    "away_team": "Egypt",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 79,
+      "away": 60
+    },
+    "extra_time_probability": 0.1777,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1777,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5026,
+      "away": 0.4974
+    }
+  },
+  "51": {
+    "home_team": "Denmark",
+    "away_team": "Panama",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 79,
+      "away": 62
+    },
+    "extra_time_probability": 0.1863,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1863,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5027,
+      "away": 0.4973
+    }
+  },
+  "52": {
+    "home_team": "Switzerland",
+    "away_team": "Egypt",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 77,
+      "away": 60
+    },
+    "extra_time_probability": 0.1863,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1863,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5027,
+      "away": 0.4973
+    }
+  },
+  "53": {
+    "home_team": "Switzerland",
+    "away_team": "Panama",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 77,
+      "away": 62
+    },
+    "extra_time_probability": 0.195,
+    "breakdown": {
+      "draw_in_90min_probability": 0.195,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5029,
+      "away": 0.4971
+    }
+  },
+  "54": {
+    "home_team": "Egypt",
+    "away_team": "Panama",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 60,
+      "away": 62
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "55": {
+    "home_team": "Austria",
+    "away_team": "Norway",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 74,
+      "away": 71
+    },
+    "extra_time_probability": 0.247,
+    "breakdown": {
+      "draw_in_90min_probability": 0.247,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "56": {
+    "home_team": "Austria",
+    "away_team": "Paraguay",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 74,
+      "away": 70
+    },
+    "extra_time_probability": 0.2427,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2427,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "57": {
+    "home_team": "Austria",
+    "away_team": "Costa Rica",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 74,
+      "away": 68
+    },
+    "extra_time_probability": 0.234,
+    "breakdown": {
+      "draw_in_90min_probability": 0.234,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5034,
+      "away": 0.4966
+    }
+  },
+  "58": {
+    "home_team": "Norway",
+    "away_team": "Paraguay",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 71,
+      "away": 70
+    },
+    "extra_time_probability": 0.2557,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2557,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "59": {
+    "home_team": "Norway",
+    "away_team": "Costa Rica",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 71,
+      "away": 68
+    },
+    "extra_time_probability": 0.247,
+    "breakdown": {
+      "draw_in_90min_probability": 0.247,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "60": {
+    "home_team": "Paraguay",
+    "away_team": "Costa Rica",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 70,
+      "away": 68
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "61": {
+    "home_team": "Ukraine",
+    "away_team": "Ecuador",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 60,
+      "away": 72
+    },
+    "extra_time_probability": 0.208,
+    "breakdown": {
+      "draw_in_90min_probability": 0.208,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5031,
+      "away": 0.4969
+    }
+  },
+  "62": {
+    "home_team": "Ukraine",
+    "away_team": "Chile",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 60,
+      "away": 73
+    },
+    "extra_time_probability": 0.2037,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2037,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.503,
+      "away": 0.497
+    }
+  },
+  "63": {
+    "home_team": "Ukraine",
+    "away_team": "Uzbekistan",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 60,
+      "away": 60
+    },
+    "extra_time_probability": 0.26,
+    "breakdown": {
+      "draw_in_90min_probability": 0.26,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "64": {
+    "home_team": "Ecuador",
+    "away_team": "Chile",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 72,
+      "away": 73
+    },
+    "extra_time_probability": 0.2557,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2557,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "65": {
+    "home_team": "Ecuador",
+    "away_team": "Uzbekistan",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 72,
+      "away": 60
+    },
+    "extra_time_probability": 0.208,
+    "breakdown": {
+      "draw_in_90min_probability": 0.208,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5031,
+      "away": 0.4969
+    }
+  },
+  "66": {
+    "home_team": "Chile",
+    "away_team": "Uzbekistan",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 73,
+      "away": 60
+    },
+    "extra_time_probability": 0.2037,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2037,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.503,
+      "away": 0.497
+    }
+  },
+  "67": {
+    "home_team": "Peru",
+    "away_team": "Serbia",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 71,
+      "away": 73
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "68": {
+    "home_team": "Peru",
+    "away_team": "Poland",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 71,
+      "away": 75
+    },
+    "extra_time_probability": 0.2427,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2427,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "69": {
+    "home_team": "Peru",
+    "away_team": "Scotland",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 71,
+      "away": 72
+    },
+    "extra_time_probability": 0.2557,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2557,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "70": {
+    "home_team": "Serbia",
+    "away_team": "Poland",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 73,
+      "away": 75
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "71": {
+    "home_team": "Serbia",
+    "away_team": "Scotland",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 73,
+      "away": 72
+    },
+    "extra_time_probability": 0.2557,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2557,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "72": {
+    "home_team": "Poland",
+    "away_team": "Scotland",
+    "stage": "Group Stage",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 75,
+      "away": 72
+    },
+    "extra_time_probability": 0.247,
+    "breakdown": {
+      "draw_in_90min_probability": 0.247,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "73": {
+    "home_team": "Scotland",
+    "away_team": "Algeria",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 72,
+      "away": 71
+    },
+    "extra_time_probability": 0.2557,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2557,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "74": {
+    "home_team": "Canada",
+    "away_team": "Switzerland",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 68,
+      "away": 77
+    },
+    "extra_time_probability": 0.221,
+    "breakdown": {
+      "draw_in_90min_probability": 0.221,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5032,
+      "away": 0.4968
+    }
+  },
+  "75": {
+    "home_team": "Senegal",
+    "away_team": "Ghana",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 74,
+      "away": 72
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "76": {
+    "home_team": "Uzbekistan",
+    "away_team": "Spain",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 60,
+      "away": 89
+    },
+    "extra_time_probability": 0.1343,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1343,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.502,
+      "away": 0.498
+    }
+  },
+  "77": {
+    "home_team": "Argentina",
+    "away_team": "USA",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 93,
+      "away": 75
+    },
+    "extra_time_probability": 0.182,
+    "breakdown": {
+      "draw_in_90min_probability": 0.182,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5027,
+      "away": 0.4973
+    }
+  },
+  "78": {
+    "home_team": "Croatia",
+    "away_team": "Belgium",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 83,
+      "away": 85
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "79": {
+    "home_team": "Brazil",
+    "away_team": "Uruguay",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 95,
+      "away": 84
+    },
+    "extra_time_probability": 0.2123,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2123,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5031,
+      "away": 0.4969
+    }
+  },
+  "80": {
+    "home_team": "Ecuador",
+    "away_team": "Japan",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 72,
+      "away": 74
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "81": {
+    "home_team": "Portugal",
+    "away_team": "Nigeria",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 86,
+      "away": 74
+    },
+    "extra_time_probability": 0.208,
+    "breakdown": {
+      "draw_in_90min_probability": 0.208,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5031,
+      "away": 0.4969
+    }
+  },
+  "82": {
+    "home_team": "Tunisia",
+    "away_team": "Denmark",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 69,
+      "away": 79
+    },
+    "extra_time_probability": 0.2167,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2167,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5032,
+      "away": 0.4968
+    }
+  },
+  "83": {
+    "home_team": "Costa Rica",
+    "away_team": "Germany",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 68,
+      "away": 91
+    },
+    "extra_time_probability": 0.1603,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1603,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5024,
+      "away": 0.4976
+    }
+  },
+  "84": {
+    "home_team": "Netherlands",
+    "away_team": "Iran",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 87,
+      "away": 68
+    },
+    "extra_time_probability": 0.1777,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1777,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5026,
+      "away": 0.4974
+    }
+  },
+  "85": {
+    "home_team": "France",
+    "away_team": "Italy",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 92,
+      "away": 89
+    },
+    "extra_time_probability": 0.247,
+    "breakdown": {
+      "draw_in_90min_probability": 0.247,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "86": {
+    "home_team": "Austria",
+    "away_team": "Colombia",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 74,
+      "away": 77
+    },
+    "extra_time_probability": 0.247,
+    "breakdown": {
+      "draw_in_90min_probability": 0.247,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "87": {
+    "home_team": "Serbia",
+    "away_team": "Chile",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 73,
+      "away": 73
+    },
+    "extra_time_probability": 0.26,
+    "breakdown": {
+      "draw_in_90min_probability": 0.26,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5038,
+      "away": 0.4962
+    }
+  },
+  "88": {
+    "home_team": "Paraguay",
+    "away_team": "Panama",
+    "stage": "Round of 32",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 70,
+      "away": 62
+    },
+    "extra_time_probability": 0.2253,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2253,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5033,
+      "away": 0.4967
+    }
+  },
+  "89": {
+    "home_team": "Scotland",
+    "away_team": "Paraguay",
+    "stage": "Round of 16",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 72,
+      "away": 70
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "90": {
+    "home_team": "Switzerland",
+    "away_team": "Serbia",
+    "stage": "Round of 16",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 77,
+      "away": 73
+    },
+    "extra_time_probability": 0.2427,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2427,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "91": {
+    "home_team": "Senegal",
+    "away_team": "Colombia",
+    "stage": "Round of 16",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 74,
+      "away": 77
+    },
+    "extra_time_probability": 0.247,
+    "breakdown": {
+      "draw_in_90min_probability": 0.247,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "92": {
+    "home_team": "Spain",
+    "away_team": "France",
+    "stage": "Round of 16",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 89,
+      "away": 92
+    },
+    "extra_time_probability": 0.247,
+    "breakdown": {
+      "draw_in_90min_probability": 0.247,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "93": {
+    "home_team": "USA",
+    "away_team": "Netherlands",
+    "stage": "Round of 16",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 75,
+      "away": 87
+    },
+    "extra_time_probability": 0.208,
+    "breakdown": {
+      "draw_in_90min_probability": 0.208,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5031,
+      "away": 0.4969
+    }
+  },
+  "94": {
+    "home_team": "Belgium",
+    "away_team": "Germany",
+    "stage": "Round of 16",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 85,
+      "away": 91
+    },
+    "extra_time_probability": 0.234,
+    "breakdown": {
+      "draw_in_90min_probability": 0.234,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5034,
+      "away": 0.4966
+    }
+  },
+  "95": {
+    "home_team": "Brazil",
+    "away_team": "Denmark",
+    "stage": "Round of 16",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 95,
+      "away": 79
+    },
+    "extra_time_probability": 0.1907,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1907,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5028,
+      "away": 0.4972
+    }
+  },
+  "96": {
+    "home_team": "Japan",
+    "away_team": "Portugal",
+    "stage": "Round of 16",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 74,
+      "away": 86
+    },
+    "extra_time_probability": 0.208,
+    "breakdown": {
+      "draw_in_90min_probability": 0.208,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5031,
+      "away": 0.4969
+    }
+  },
+  "97": {
+    "home_team": "Scotland",
+    "away_team": "Japan",
+    "stage": "Quarter-Final",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 72,
+      "away": 74
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "98": {
+    "home_team": "Switzerland",
+    "away_team": "Brazil",
+    "stage": "Quarter-Final",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 77,
+      "away": 95
+    },
+    "extra_time_probability": 0.182,
+    "breakdown": {
+      "draw_in_90min_probability": 0.182,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5027,
+      "away": 0.4973
+    }
+  },
+  "99": {
+    "home_team": "Colombia",
+    "away_team": "Germany",
+    "stage": "Quarter-Final",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 77,
+      "away": 91
+    },
+    "extra_time_probability": 0.1993,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1993,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5029,
+      "away": 0.4971
+    }
+  },
+  "100": {
+    "home_team": "France",
+    "away_team": "USA",
+    "stage": "Quarter-Final",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 92,
+      "away": 75
+    },
+    "extra_time_probability": 0.1863,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1863,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5027,
+      "away": 0.4973
+    }
+  },
+  "101": {
+    "home_team": "Scotland",
+    "away_team": "USA",
+    "stage": "Semi-Final",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 72,
+      "away": 75
+    },
+    "extra_time_probability": 0.247,
+    "breakdown": {
+      "draw_in_90min_probability": 0.247,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5036,
+      "away": 0.4964
+    }
+  },
+  "102": {
+    "home_team": "Switzerland",
+    "away_team": "Germany",
+    "stage": "Semi-Final",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 77,
+      "away": 91
+    },
+    "extra_time_probability": 0.1993,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1993,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5029,
+      "away": 0.4971
+    }
+  },
+  "103": {
+    "home_team": "Scotland",
+    "away_team": "Germany",
+    "stage": "Final",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 72,
+      "away": 91
+    },
+    "extra_time_probability": 0.1777,
+    "breakdown": {
+      "draw_in_90min_probability": 0.1777,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5026,
+      "away": 0.4974
+    }
+  },
+  "104": {
+    "home_team": "USA",
+    "away_team": "Switzerland",
+    "stage": "Third Place",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 75,
+      "away": 77
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  }
+}

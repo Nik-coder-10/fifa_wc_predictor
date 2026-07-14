@@ -1,0 +1,857 @@
+match_id,tournament_year,stage,home_team,away_team,home_score,away_score,home_team_id,away_team_id
+1,1930,Semi-Final,Paraguay,Argentina,0,5,7,1
+2,1930,Semi-Final,France,Yugoslavia,2,0,5,12
+3,1930,Semi-Final,Bolivia,Belgium,0,2,3,13
+4,1930,Semi-Final,Peru,Romania,1,1,8,9
+5,1930,Semi-Final,Mexico,Chile,3,1,6,4
+6,1930,Semi-Final,Uruguay,Brazil,0,1,10,2
+7,1930,Final,Brazil,Argentina,1,1,2,1
+8,1930,Final,France,Belgium,3,1,5,13
+9,1930,Final,Peru,Mexico,1,3,8,6
+10,1934,Group Stage,France,Hungary,1,0,135,137
+11,1934,Group Stage,France,Argentina,3,0,135,129
+12,1934,Group Stage,France,Spain,1,3,135,141
+13,1934,Group Stage,Hungary,Argentina,0,2,137,129
+14,1934,Group Stage,Hungary,Spain,2,1,137,141
+15,1934,Group Stage,Argentina,Spain,1,2,129,141
+16,1934,Group Stage,Egypt,Switzerland,0,1,134,143
+17,1934,Group Stage,Egypt,Czechoslovakia,1,1,134,133
+18,1934,Group Stage,Egypt,Austria,1,1,134,130
+19,1934,Group Stage,Switzerland,Czechoslovakia,2,5,143,133
+20,1934,Group Stage,Switzerland,Austria,3,2,143,130
+21,1934,Group Stage,Czechoslovakia,Austria,3,0,133,130
+22,1934,Group Stage,Belgium,Germany,1,2,131,136
+23,1934,Group Stage,Belgium,Sweden,1,0,131,142
+24,1934,Group Stage,Belgium,Romania,0,0,131,140
+25,1934,Group Stage,Germany,Sweden,0,2,136,142
+26,1934,Group Stage,Germany,Romania,4,0,136,140
+27,1934,Group Stage,Sweden,Romania,1,1,142,140
+28,1934,Group Stage,Italy,USA,3,1,138,144
+29,1934,Group Stage,Italy,Netherlands,1,0,138,139
+30,1934,Group Stage,Italy,Brazil,1,0,138,132
+31,1934,Group Stage,USA,Netherlands,0,3,144,139
+32,1934,Group Stage,USA,Brazil,0,0,144,132
+33,1934,Group Stage,Netherlands,Brazil,0,2,139,132
+34,1934,Round of 16,Sweden,Switzerland,0,0,142,143
+35,1934,Round of 16,France,Italy,2,0,135,138
+36,1934,Round of 16,Germany,Czechoslovakia,3,0,136,133
+37,1934,Round of 16,Brazil,Spain,1,0,132,141
+38,1934,Quarter-Final,Brazil,France,1,1,132,135
+39,1934,Quarter-Final,Switzerland,Germany,0,3,143,136
+40,1934,Semi-Final,France,Germany,0,1,135,136
+41,1938,Quarter-Final,Poland,Cuba,3,0,268,260
+42,1938,Quarter-Final,Brazil,Netherlands,2,0,259,266
+43,1938,Quarter-Final,Italy,Czechoslovakia,2,1,265,261
+44,1938,Quarter-Final,Sweden,Hungary,1,0,270,264
+45,1938,Quarter-Final,Romania,France,1,2,269,262
+46,1938,Quarter-Final,Norway,Switzerland,1,0,267,271
+47,1938,Quarter-Final,Austria,Belgium,1,2,257,258
+48,1938,Semi-Final,Norway,Brazil,0,1,267,259
+49,1938,Semi-Final,Poland,Italy,0,1,268,265
+50,1938,Semi-Final,France,Belgium,0,0,262,258
+51,1938,Final,Italy,Belgium,2,1,265,258
+52,1950,Round of 16,Sweden,Paraguay,3,0,651,649
+53,1950,Round of 16,Chile,Mexico,0,4,644,648
+54,1950,Round of 16,Brazil,England,0,1,643,645
+55,1950,Round of 16,Uruguay,Argentina,1,0,653,641
+56,1950,Round of 16,Switzerland,Italy,1,6,652,647
+57,1950,Round of 16,Bolivia,USA,0,2,642,654
+58,1950,Round of 16,France,Spain,1,1,646,650
+59,1950,Quarter-Final,Italy,England,4,0,647,645
+60,1950,Quarter-Final,Uruguay,Spain,1,3,653,650
+61,1950,Quarter-Final,Sweden,Mexico,1,1,651,648
+62,1950,Semi-Final,Sweden,Spain,0,3,651,650
+63,1954,Group Stage,Czechoslovakia,Scotland,3,1,772,779
+64,1954,Group Stage,Czechoslovakia,Hungary,0,1,772,775
+65,1954,Group Stage,Czechoslovakia,Belgium,1,2,772,770
+66,1954,Group Stage,Scotland,Hungary,0,0,779,775
+67,1954,Group Stage,Scotland,Belgium,2,2,779,770
+68,1954,Group Stage,Hungary,Belgium,1,1,775,770
+69,1954,Group Stage,England,Brazil,0,1,773,771
+70,1954,Group Stage,England,Yugoslavia,2,0,773,786
+71,1954,Group Stage,England,Mexico,3,2,773,777
+72,1954,Group Stage,Brazil,Yugoslavia,1,0,771,786
+73,1954,Group Stage,Brazil,Mexico,3,0,771,777
+74,1954,Group Stage,Yugoslavia,Mexico,1,1,786,777
+75,1954,Group Stage,Spain,West Germany,5,0,781,785
+76,1954,Group Stage,Spain,Netherlands,0,0,781,778
+77,1954,Group Stage,Spain,France,2,0,781,774
+78,1954,Group Stage,West Germany,Netherlands,0,3,785,778
+79,1954,Group Stage,West Germany,France,0,1,785,774
+80,1954,Group Stage,Netherlands,France,2,2,778,774
+81,1954,Group Stage,Turkey,South Korea,0,0,783,780
+82,1954,Group Stage,Turkey,Italy,1,1,783,776
+83,1954,Group Stage,Turkey,Switzerland,3,1,783,782
+84,1954,Group Stage,South Korea,Italy,0,2,780,776
+85,1954,Group Stage,South Korea,Switzerland,0,0,780,782
+86,1954,Group Stage,Italy,Switzerland,1,0,776,782
+87,1954,Round of 16,Spain,Hungary,3,4,781,775
+88,1954,Round of 16,Turkey,England,0,3,783,773
+89,1954,Round of 16,Belgium,Brazil,0,1,770,771
+90,1954,Round of 16,Italy,Netherlands,3,2,776,778
+91,1954,Quarter-Final,Italy,Brazil,1,0,776,771
+92,1954,Quarter-Final,England,Hungary,1,2,773,775
+93,1954,Semi-Final,Hungary,Italy,0,1,775,776
+94,1958,Group Stage,Austria,Paraguay,2,0,898,906
+95,1958,Group Stage,Austria,Czechoslovakia,0,0,898,900
+96,1958,Group Stage,Austria,Northern Ireland,2,1,898,905
+97,1958,Group Stage,Paraguay,Czechoslovakia,0,2,906,900
+98,1958,Group Stage,Paraguay,Northern Ireland,1,2,906,905
+99,1958,Group Stage,Czechoslovakia,Northern Ireland,3,0,900,905
+100,1958,Group Stage,France,England,2,1,902,901
+101,1958,Group Stage,France,Hungary,1,2,902,903
+102,1958,Group Stage,France,West Germany,4,1,902,911
+103,1958,Group Stage,England,Hungary,0,2,901,903
+104,1958,Group Stage,England,West Germany,0,0,901,911
+105,1958,Group Stage,Hungary,West Germany,1,0,903,911
+106,1958,Group Stage,Soviet Union,Brazil,1,1,908,899
+107,1958,Group Stage,Soviet Union,Wales,0,1,908,910
+108,1958,Group Stage,Soviet Union,Sweden,1,1,908,909
+109,1958,Group Stage,Brazil,Wales,0,2,899,910
+110,1958,Group Stage,Brazil,Sweden,1,0,899,909
+111,1958,Group Stage,Wales,Sweden,1,1,910,909
+112,1958,Group Stage,Mexico,Yugoslavia,0,1,904,912
+113,1958,Group Stage,Mexico,Argentina,1,0,904,897
+114,1958,Group Stage,Mexico,Scotland,3,0,904,907
+115,1958,Group Stage,Yugoslavia,Argentina,1,0,912,897
+116,1958,Group Stage,Yugoslavia,Scotland,2,0,912,907
+117,1958,Group Stage,Argentina,Scotland,1,0,897,907
+118,1958,Round of 16,Brazil,Mexico,1,2,899,904
+119,1958,Round of 16,Hungary,Wales,1,1,903,910
+120,1958,Round of 16,Austria,France,2,1,898,902
+121,1958,Round of 16,Yugoslavia,Czechoslovakia,2,1,912,900
+122,1958,Quarter-Final,Wales,Yugoslavia,0,3,910,912
+123,1958,Quarter-Final,Mexico,Austria,3,1,904,898
+124,1958,Semi-Final,Mexico,Yugoslavia,1,0,904,912
+125,1962,Group Stage,Czechoslovakia,France,0,2,1030,1032
+126,1962,Group Stage,Czechoslovakia,Italy,2,1,1030,1034
+127,1962,Group Stage,Czechoslovakia,Switzerland,0,3,1030,1039
+128,1962,Group Stage,France,Italy,3,2,1032,1034
+129,1962,Group Stage,France,Switzerland,3,1,1032,1039
+130,1962,Group Stage,Italy,Switzerland,0,0,1034,1039
+131,1962,Group Stage,Soviet Union,Hungary,2,0,1037,1033
+132,1962,Group Stage,Soviet Union,Spain,1,1,1037,1038
+133,1962,Group Stage,Soviet Union,Brazil,0,1,1037,1026
+134,1962,Group Stage,Hungary,Spain,0,1,1033,1038
+135,1962,Group Stage,Hungary,Brazil,0,2,1033,1026
+136,1962,Group Stage,Spain,Brazil,1,0,1038,1026
+137,1962,Group Stage,Chile,Colombia,1,3,1028,1029
+138,1962,Group Stage,Chile,England,0,0,1028,1031
+139,1962,Group Stage,Chile,Netherlands,0,2,1028,1036
+140,1962,Group Stage,Colombia,England,2,0,1029,1031
+141,1962,Group Stage,Colombia,Netherlands,0,0,1029,1036
+142,1962,Group Stage,England,Netherlands,0,1,1031,1036
+143,1962,Group Stage,Yugoslavia,Uruguay,2,1,1042,1040
+144,1962,Group Stage,Yugoslavia,West Germany,2,0,1042,1041
+145,1962,Group Stage,Yugoslavia,Bulgaria,2,1,1042,1027
+146,1962,Group Stage,Uruguay,West Germany,0,0,1040,1041
+147,1962,Group Stage,Uruguay,Bulgaria,0,0,1040,1027
+148,1962,Group Stage,West Germany,Bulgaria,2,1,1041,1027
+149,1962,Round of 16,Netherlands,Switzerland,1,0,1036,1039
+150,1962,Round of 16,Brazil,West Germany,5,0,1026,1041
+151,1962,Round of 16,Colombia,Spain,0,3,1029,1038
+152,1962,Round of 16,Yugoslavia,France,1,1,1042,1032
+153,1962,Quarter-Final,Spain,Brazil,1,2,1038,1026
+154,1962,Quarter-Final,Netherlands,Yugoslavia,2,3,1036,1042
+155,1962,Semi-Final,Yugoslavia,Brazil,1,2,1042,1026
+156,1966,Group Stage,Argentina,Spain,2,1,1153,1165
+157,1966,Group Stage,Argentina,England,0,0,1153,1157
+158,1966,Group Stage,Argentina,Hungary,4,0,1153,1159
+159,1966,Group Stage,Spain,England,2,1,1165,1157
+160,1966,Group Stage,Spain,Hungary,1,1,1165,1159
+161,1966,Group Stage,England,Hungary,1,1,1157,1159
+162,1966,Group Stage,Italy,Bulgaria,3,1,1160,1155
+163,1966,Group Stage,Italy,Brazil,2,1,1160,1154
+164,1966,Group Stage,Italy,Uruguay,1,1,1160,1167
+165,1966,Group Stage,Bulgaria,Brazil,0,0,1155,1154
+166,1966,Group Stage,Bulgaria,Uruguay,1,1,1155,1167
+167,1966,Group Stage,Brazil,Uruguay,2,1,1154,1167
+168,1966,Group Stage,North Korea,Portugal,0,3,1162,1163
+169,1966,Group Stage,North Korea,Soviet Union,0,0,1162,1164
+170,1966,Group Stage,North Korea,West Germany,3,2,1162,1168
+171,1966,Group Stage,Portugal,Soviet Union,2,0,1163,1164
+172,1966,Group Stage,Portugal,West Germany,1,0,1163,1168
+173,1966,Group Stage,Soviet Union,West Germany,3,0,1164,1168
+174,1966,Group Stage,Chile,Switzerland,0,0,1156,1166
+175,1966,Group Stage,Chile,Mexico,1,1,1156,1161
+176,1966,Group Stage,Chile,France,1,4,1156,1158
+177,1966,Group Stage,Switzerland,Mexico,0,2,1166,1161
+178,1966,Group Stage,Switzerland,France,1,5,1166,1158
+179,1966,Group Stage,Mexico,France,0,2,1161,1158
+180,1966,Round of 16,Brazil,Argentina,0,2,1154,1153
+181,1966,Round of 16,France,Italy,0,2,1158,1160
+182,1966,Round of 16,Portugal,Mexico,1,3,1163,1161
+183,1966,Round of 16,Soviet Union,Spain,4,0,1164,1165
+184,1966,Quarter-Final,Soviet Union,Argentina,2,1,1164,1153
+185,1966,Quarter-Final,Italy,Mexico,1,2,1160,1161
+186,1966,Semi-Final,Mexico,Soviet Union,0,1,1161,1164
+187,1970,Group Stage,Uruguay,Romania,1,1,1298,1295
+188,1970,Group Stage,Uruguay,Mexico,3,1,1298,1291
+189,1970,Group Stage,Uruguay,England,0,0,1298,1287
+190,1970,Group Stage,Romania,Mexico,1,1,1295,1291
+191,1970,Group Stage,Romania,England,2,3,1295,1287
+192,1970,Group Stage,Mexico,England,2,1,1291,1287
+193,1970,Group Stage,West Germany,Argentina,0,1,1299,1281
+194,1970,Group Stage,West Germany,Netherlands,0,2,1299,1293
+195,1970,Group Stage,West Germany,Sweden,1,4,1299,1297
+196,1970,Group Stage,Argentina,Netherlands,1,2,1281,1293
+197,1970,Group Stage,Argentina,Sweden,2,0,1281,1297
+198,1970,Group Stage,Netherlands,Sweden,3,0,1293,1297
+199,1970,Group Stage,Brazil,Israel,2,0,1283,1289
+200,1970,Group Stage,Brazil,Morocco,3,1,1283,1292
+201,1970,Group Stage,Brazil,Italy,0,3,1283,1290
+202,1970,Group Stage,Israel,Morocco,2,2,1289,1292
+203,1970,Group Stage,Israel,Italy,1,2,1289,1290
+204,1970,Group Stage,Morocco,Italy,1,2,1292,1290
+205,1970,Group Stage,El Salvador,France,0,4,1286,1288
+206,1970,Group Stage,El Salvador,Peru,0,3,1286,1294
+207,1970,Group Stage,El Salvador,Soviet Union,0,2,1286,1296
+208,1970,Group Stage,France,Peru,3,1,1288,1294
+209,1970,Group Stage,France,Soviet Union,3,0,1288,1296
+210,1970,Group Stage,Peru,Soviet Union,1,1,1294,1296
+211,1970,Round of 16,Italy,Netherlands,3,0,1290,1293
+212,1970,Round of 16,Uruguay,Brazil,0,1,1298,1283
+213,1970,Round of 16,England,France,0,3,1287,1288
+214,1970,Round of 16,Argentina,Peru,0,0,1281,1294
+215,1970,Quarter-Final,France,Peru,3,0,1288,1294
+216,1970,Quarter-Final,Italy,Brazil,0,1,1290,1283
+217,1970,Semi-Final,France,Brazil,1,0,1288,1283
+218,1974,Group Stage,Brazil,Haiti,2,0,1411,1415
+219,1974,Group Stage,Brazil,Poland,0,0,1411,1418
+220,1974,Group Stage,Brazil,Zaire,4,2,1411,1424
+221,1974,Group Stage,Haiti,Poland,1,4,1415,1418
+222,1974,Group Stage,Haiti,Zaire,3,1,1415,1424
+223,1974,Group Stage,Poland,Zaire,0,0,1418,1424
+224,1974,Group Stage,Uruguay,Scotland,2,1,1421,1419
+225,1974,Group Stage,Uruguay,East Germany,1,0,1421,1414
+226,1974,Group Stage,Uruguay,West Germany,0,0,1421,1422
+227,1974,Group Stage,Scotland,East Germany,1,1,1419,1414
+228,1974,Group Stage,Scotland,West Germany,3,0,1419,1422
+229,1974,Group Stage,East Germany,West Germany,1,0,1414,1422
+230,1974,Group Stage,Sweden,Italy,0,1,1420,1416
+231,1974,Group Stage,Sweden,Netherlands,1,1,1420,1417
+232,1974,Group Stage,Sweden,Chile,0,1,1420,1413
+233,1974,Group Stage,Italy,Netherlands,2,1,1416,1417
+234,1974,Group Stage,Italy,Chile,1,1,1416,1413
+235,1974,Group Stage,Netherlands,Chile,6,0,1417,1413
+236,1974,Group Stage,Argentina,Bulgaria,1,0,1409,1412
+237,1974,Group Stage,Argentina,Yugoslavia,1,1,1409,1423
+238,1974,Group Stage,Argentina,Australia,2,1,1409,1410
+239,1974,Group Stage,Bulgaria,Yugoslavia,0,1,1412,1423
+240,1974,Group Stage,Bulgaria,Australia,1,0,1412,1410
+241,1974,Group Stage,Yugoslavia,Australia,3,0,1423,1410
+242,1974,Round of 16,Brazil,Poland,1,1,1411,1418
+243,1974,Round of 16,Uruguay,Argentina,1,3,1421,1409
+244,1974,Round of 16,Scotland,Italy,1,0,1419,1416
+245,1974,Round of 16,Netherlands,Yugoslavia,5,0,1417,1423
+246,1974,Quarter-Final,Argentina,Netherlands,1,0,1409,1417
+247,1974,Quarter-Final,Brazil,Scotland,1,1,1411,1419
+248,1974,Semi-Final,Scotland,Argentina,0,1,1419,1409
+249,1978,Group Stage,Mexico,Sweden,0,2,1544,1550
+250,1978,Group Stage,Mexico,Austria,2,2,1544,1538
+251,1978,Group Stage,Mexico,France,0,3,1544,1540
+252,1978,Group Stage,Sweden,Austria,1,0,1550,1538
+253,1978,Group Stage,Sweden,France,1,1,1550,1540
+254,1978,Group Stage,Austria,France,0,1,1538,1540
+255,1978,Group Stage,Scotland,Italy,1,1,1548,1543
+256,1978,Group Stage,Scotland,Poland,0,1,1548,1547
+257,1978,Group Stage,Scotland,Brazil,1,4,1548,1539
+258,1978,Group Stage,Italy,Poland,1,1,1543,1547
+259,1978,Group Stage,Italy,Brazil,0,3,1543,1539
+260,1978,Group Stage,Poland,Brazil,0,1,1547,1539
+261,1978,Group Stage,Tunisia,West Germany,1,0,1551,1552
+262,1978,Group Stage,Tunisia,Hungary,2,2,1551,1541
+263,1978,Group Stage,Tunisia,Spain,0,4,1551,1549
+264,1978,Group Stage,West Germany,Hungary,0,3,1552,1541
+265,1978,Group Stage,West Germany,Spain,1,4,1552,1549
+266,1978,Group Stage,Hungary,Spain,1,2,1541,1549
+267,1978,Group Stage,Argentina,Peru,1,1,1537,1546
+268,1978,Group Stage,Argentina,Netherlands,0,0,1537,1545
+269,1978,Group Stage,Argentina,Iran,2,1,1537,1542
+270,1978,Group Stage,Peru,Netherlands,1,3,1546,1545
+271,1978,Group Stage,Peru,Iran,0,1,1546,1542
+272,1978,Group Stage,Netherlands,Iran,1,0,1545,1542
+273,1978,Round of 16,Sweden,France,1,3,1550,1540
+274,1978,Round of 16,Hungary,Poland,5,0,1541,1547
+275,1978,Round of 16,Argentina,Brazil,1,1,1537,1539
+276,1978,Round of 16,Netherlands,Spain,2,1,1545,1549
+277,1978,Quarter-Final,Brazil,Netherlands,2,1,1539,1545
+278,1978,Quarter-Final,France,Hungary,2,0,1540,1541
+279,1978,Semi-Final,France,Brazil,0,2,1540,1539
+280,1982,Group Stage,Kuwait,France,0,1,1678,1674
+281,1982,Group Stage,Kuwait,Czechoslovakia,0,5,1678,1671
+282,1982,Group Stage,Kuwait,Sweden,1,1,1678,1686
+283,1982,Group Stage,France,Czechoslovakia,1,0,1674,1671
+284,1982,Group Stage,France,Sweden,3,0,1674,1686
+285,1982,Group Stage,Czechoslovakia,Sweden,5,0,1671,1686
+286,1982,Group Stage,Yugoslavia,El Salvador,4,0,1688,1672
+287,1982,Group Stage,Yugoslavia,Austria,1,1,1688,1666
+288,1982,Group Stage,Yugoslavia,Chile,0,1,1688,1670
+289,1982,Group Stage,El Salvador,Austria,0,2,1672,1666
+290,1982,Group Stage,El Salvador,Chile,2,2,1672,1670
+291,1982,Group Stage,Austria,Chile,1,1,1666,1670
+292,1982,Group Stage,Poland,England,1,1,1682,1673
+293,1982,Group Stage,Poland,Scotland,3,1,1682,1683
+294,1982,Group Stage,Poland,Brazil,0,0,1682,1668
+295,1982,Group Stage,England,Scotland,2,0,1673,1683
+296,1982,Group Stage,England,Brazil,1,1,1673,1668
+297,1982,Group Stage,Scotland,Brazil,0,0,1683,1668
+298,1982,Group Stage,West Germany,Soviet Union,1,0,1687,1684
+299,1982,Group Stage,West Germany,Belgium,0,2,1687,1667
+300,1982,Group Stage,West Germany,Hungary,0,3,1687,1676
+301,1982,Group Stage,Soviet Union,Belgium,0,0,1684,1667
+302,1982,Group Stage,Soviet Union,Hungary,1,5,1684,1676
+303,1982,Group Stage,Belgium,Hungary,1,1,1667,1676
+304,1982,Group Stage,New Zealand,Argentina,1,2,1679,1665
+305,1982,Group Stage,New Zealand,Northern Ireland,2,1,1679,1680
+306,1982,Group Stage,New Zealand,Honduras,1,2,1679,1675
+307,1982,Group Stage,Argentina,Northern Ireland,0,1,1665,1680
+308,1982,Group Stage,Argentina,Honduras,1,0,1665,1675
+309,1982,Group Stage,Northern Ireland,Honduras,2,2,1680,1675
+310,1982,Group Stage,Peru,Spain,1,2,1681,1685
+311,1982,Group Stage,Peru,Cameroon,1,3,1681,1669
+312,1982,Group Stage,Peru,Italy,0,2,1681,1677
+313,1982,Group Stage,Spain,Cameroon,1,0,1685,1669
+314,1982,Group Stage,Spain,Italy,1,1,1685,1677
+315,1982,Group Stage,Cameroon,Italy,0,2,1669,1677
+316,1982,Round of 16,Hungary,England,1,0,1676,1673
+317,1982,Round of 16,Czechoslovakia,Belgium,1,1,1671,1667
+318,1982,Round of 16,Austria,Chile,2,1,1666,1670
+319,1982,Round of 16,Argentina,Italy,4,1,1665,1677
+320,1982,Round of 16,Spain,Northern Ireland,4,1,1685,1680
+321,1982,Round of 16,France,Poland,0,0,1674,1682
+322,1982,Quarter-Final,Belgium,Austria,1,2,1667,1666
+323,1982,Quarter-Final,France,Hungary,3,1,1674,1676
+324,1982,Quarter-Final,Spain,Argentina,2,1,1685,1665
+325,1982,Semi-Final,Spain,France,1,2,1685,1674
+326,1986,Group Stage,Soviet Union,Morocco,0,0,1812,1805
+327,1986,Group Stage,Soviet Union,Canada,1,0,1812,1797
+328,1986,Group Stage,Soviet Union,Iraq,1,0,1812,1802
+329,1986,Group Stage,Morocco,Canada,1,2,1805,1797
+330,1986,Group Stage,Morocco,Iraq,2,0,1805,1802
+331,1986,Group Stage,Canada,Iraq,2,0,1797,1802
+332,1986,Group Stage,South Korea,Spain,1,4,1811,1813
+333,1986,Group Stage,South Korea,Northern Ireland,3,2,1811,1806
+334,1986,Group Stage,South Korea,Scotland,2,1,1811,1810
+335,1986,Group Stage,Spain,Northern Ireland,3,0,1813,1806
+336,1986,Group Stage,Spain,Scotland,2,0,1813,1810
+337,1986,Group Stage,Northern Ireland,Scotland,1,1,1806,1810
+338,1986,Group Stage,England,France,0,2,1799,1800
+339,1986,Group Stage,England,Uruguay,0,0,1799,1815
+340,1986,Group Stage,England,Italy,3,0,1799,1803
+341,1986,Group Stage,France,Uruguay,4,0,1800,1815
+342,1986,Group Stage,France,Italy,1,0,1800,1803
+343,1986,Group Stage,Uruguay,Italy,0,0,1815,1803
+344,1986,Group Stage,Bulgaria,Mexico,1,2,1796,1804
+345,1986,Group Stage,Bulgaria,Argentina,0,1,1796,1793
+346,1986,Group Stage,Bulgaria,Poland,2,1,1796,1808
+347,1986,Group Stage,Mexico,Argentina,0,4,1804,1793
+348,1986,Group Stage,Mexico,Poland,2,0,1804,1808
+349,1986,Group Stage,Argentina,Poland,1,0,1793,1808
+350,1986,Group Stage,Switzerland,Portugal,0,1,1814,1809
+351,1986,Group Stage,Switzerland,West Germany,1,0,1814,1817
+352,1986,Group Stage,Switzerland,Brazil,0,1,1814,1795
+353,1986,Group Stage,Portugal,West Germany,2,0,1809,1817
+354,1986,Group Stage,Portugal,Brazil,0,3,1809,1795
+355,1986,Group Stage,West Germany,Brazil,1,2,1817,1795
+356,1986,Group Stage,Belgium,Denmark,0,2,1794,1798
+357,1986,Group Stage,Belgium,USA,1,3,1794,1816
+358,1986,Group Stage,Belgium,Hungary,2,0,1794,1801
+359,1986,Group Stage,Denmark,USA,3,0,1798,1816
+360,1986,Group Stage,Denmark,Hungary,2,2,1798,1801
+361,1986,Group Stage,USA,Hungary,1,1,1816,1801
+362,1986,Round of 16,South Korea,Spain,0,4,1811,1813
+363,1986,Round of 16,Argentina,Mexico,2,0,1793,1804
+364,1986,Round of 16,Canada,Portugal,0,1,1797,1809
+365,1986,Round of 16,USA,Soviet Union,1,3,1816,1812
+366,1986,Round of 16,Brazil,France,0,2,1795,1800
+367,1986,Round of 16,Denmark,England,1,0,1798,1799
+368,1986,Quarter-Final,Soviet Union,Portugal,2,1,1812,1809
+369,1986,Quarter-Final,France,Spain,2,1,1800,1813
+370,1986,Quarter-Final,Argentina,Denmark,2,0,1793,1798
+371,1986,Semi-Final,France,Argentina,1,1,1800,1793
+372,1990,Group Stage,Switzerland,Uruguay,0,1,1942,1944
+373,1990,Group Stage,Switzerland,Mexico,1,1,1942,1934
+374,1990,Group Stage,Switzerland,Czechoslovakia,0,2,1942,1928
+375,1990,Group Stage,Uruguay,Mexico,2,2,1944,1934
+376,1990,Group Stage,Uruguay,Czechoslovakia,0,1,1944,1928
+377,1990,Group Stage,Mexico,Czechoslovakia,2,1,1934,1928
+378,1990,Group Stage,South Korea,USA,2,0,1938,1943
+379,1990,Group Stage,South Korea,France,1,1,1938,1931
+380,1990,Group Stage,South Korea,Costa Rica,2,0,1938,1927
+381,1990,Group Stage,USA,France,0,1,1943,1931
+382,1990,Group Stage,USA,Costa Rica,1,0,1943,1927
+383,1990,Group Stage,France,Costa Rica,4,0,1931,1927
+384,1990,Group Stage,Sweden,England,0,1,1941,1930
+385,1990,Group Stage,Sweden,Netherlands,3,2,1941,1935
+386,1990,Group Stage,Sweden,Egypt,1,0,1941,1929
+387,1990,Group Stage,England,Netherlands,1,1,1930,1935
+388,1990,Group Stage,England,Egypt,3,0,1930,1929
+389,1990,Group Stage,Netherlands,Egypt,3,1,1935,1929
+390,1990,Group Stage,Soviet Union,Austria,2,1,1939,1922
+391,1990,Group Stage,Soviet Union,Italy,2,2,1939,1932
+392,1990,Group Stage,Soviet Union,Argentina,0,1,1939,1921
+393,1990,Group Stage,Austria,Italy,0,1,1922,1932
+394,1990,Group Stage,Austria,Argentina,0,1,1922,1921
+395,1990,Group Stage,Italy,Argentina,3,3,1932,1921
+396,1990,Group Stage,West Germany,Scotland,2,2,1945,1937
+397,1990,Group Stage,West Germany,Yugoslavia,0,1,1945,1946
+398,1990,Group Stage,West Germany,Spain,0,2,1945,1940
+399,1990,Group Stage,Scotland,Yugoslavia,2,0,1937,1946
+400,1990,Group Stage,Scotland,Spain,0,3,1937,1940
+401,1990,Group Stage,Yugoslavia,Spain,3,0,1946,1940
+402,1990,Group Stage,Brazil,Colombia,0,0,1924,1926
+403,1990,Group Stage,Brazil,Cameroon,1,0,1924,1925
+404,1990,Group Stage,Brazil,Romania,5,0,1924,1936
+405,1990,Group Stage,Colombia,Cameroon,1,0,1926,1925
+406,1990,Group Stage,Colombia,Romania,2,1,1926,1936
+407,1990,Group Stage,Cameroon,Romania,5,3,1925,1936
+408,1990,Round of 16,France,Brazil,3,0,1931,1924
+409,1990,Round of 16,England,Italy,1,2,1930,1932
+410,1990,Round of 16,Colombia,South Korea,1,2,1926,1938
+411,1990,Round of 16,Yugoslavia,Czechoslovakia,1,2,1946,1928
+412,1990,Round of 16,Spain,Sweden,2,1,1940,1941
+413,1990,Round of 16,Mexico,Argentina,0,0,1934,1921
+414,1990,Quarter-Final,Spain,South Korea,1,1,1940,1938
+415,1990,Quarter-Final,France,Mexico,3,1,1931,1934
+416,1990,Quarter-Final,Italy,Czechoslovakia,1,2,1932,1928
+417,1990,Semi-Final,France,Spain,1,0,1931,1940
+418,1994,Group Stage,Cameroon,South Korea,3,2,2054,2065
+419,1994,Group Stage,Cameroon,Colombia,1,2,2054,2055
+420,1994,Group Stage,Cameroon,Switzerland,0,0,2054,2068
+421,1994,Group Stage,South Korea,Colombia,0,2,2065,2055
+422,1994,Group Stage,South Korea,Switzerland,0,2,2065,2068
+423,1994,Group Stage,Colombia,Switzerland,1,0,2055,2068
+424,1994,Group Stage,Belgium,Netherlands,0,2,2050,2059
+425,1994,Group Stage,Belgium,Morocco,2,0,2050,2058
+426,1994,Group Stage,Belgium,Greece,0,0,2050,2056
+427,1994,Group Stage,Netherlands,Morocco,4,0,2059,2058
+428,1994,Group Stage,Netherlands,Greece,4,1,2059,2056
+429,1994,Group Stage,Morocco,Greece,2,1,2058,2056
+430,1994,Group Stage,Mexico,USA,1,1,2057,2069
+431,1994,Group Stage,Mexico,Russia,1,0,2057,2063
+432,1994,Group Stage,Mexico,Brazil,0,2,2057,2052
+433,1994,Group Stage,USA,Russia,3,1,2069,2063
+434,1994,Group Stage,USA,Brazil,0,3,2069,2052
+435,1994,Group Stage,Russia,Brazil,0,2,2063,2052
+436,1994,Group Stage,Nigeria,Argentina,0,2,2060,2049
+437,1994,Group Stage,Nigeria,Sweden,1,1,2060,2067
+438,1994,Group Stage,Nigeria,Norway,2,3,2060,2061
+439,1994,Group Stage,Argentina,Sweden,1,0,2049,2067
+440,1994,Group Stage,Argentina,Norway,0,0,2049,2061
+441,1994,Group Stage,Sweden,Norway,0,1,2067,2061
+442,1994,Group Stage,Bulgaria,Saudi Arabia,0,0,2053,2064
+443,1994,Group Stage,Bulgaria,Spain,1,0,2053,2066
+444,1994,Group Stage,Bulgaria,Romania,0,2,2053,2062
+445,1994,Group Stage,Saudi Arabia,Spain,0,4,2064,2066
+446,1994,Group Stage,Saudi Arabia,Romania,0,2,2064,2062
+447,1994,Group Stage,Spain,Romania,2,1,2066,2062
+448,1994,Round of 16,Romania,Argentina,2,2,2062,2049
+449,1994,Round of 16,Switzerland,Spain,2,2,2068,2066
+450,1994,Round of 16,Brazil,Netherlands,3,0,2052,2059
+451,1994,Round of 16,Colombia,Mexico,2,0,2055,2057
+452,1994,Round of 16,Norway,Belgium,0,3,2061,2050
+453,1994,Quarter-Final,Belgium,Brazil,1,2,2050,2052
+454,1994,Quarter-Final,Argentina,Spain,1,1,2049,2066
+455,1994,Semi-Final,Brazil,Spain,1,0,2052,2066
+456,1998,Group Stage,Romania,Scotland,1,2,2200,2202
+457,1998,Group Stage,Romania,Spain,0,5,2200,2205
+458,1998,Group Stage,Romania,England,2,1,2200,2187
+459,1998,Group Stage,Scotland,Spain,0,2,2202,2205
+460,1998,Group Stage,Scotland,England,0,3,2202,2187
+461,1998,Group Stage,Spain,England,2,0,2205,2187
+462,1998,Group Stage,USA,Argentina,0,0,2208,2177
+463,1998,Group Stage,USA,Bulgaria,3,1,2208,2181
+464,1998,Group Stage,USA,Chile,1,1,2208,2183
+465,1998,Group Stage,Argentina,Bulgaria,0,0,2177,2181
+466,1998,Group Stage,Argentina,Chile,4,1,2177,2183
+467,1998,Group Stage,Bulgaria,Chile,2,1,2181,2183
+468,1998,Group Stage,Italy,Paraguay,1,0,2191,2199
+469,1998,Group Stage,Italy,Yugoslavia,1,0,2191,2209
+470,1998,Group Stage,Italy,Japan,2,0,2191,2193
+471,1998,Group Stage,Paraguay,Yugoslavia,3,1,2199,2209
+472,1998,Group Stage,Paraguay,Japan,0,0,2199,2193
+473,1998,Group Stage,Yugoslavia,Japan,2,0,2209,2193
+474,1998,Group Stage,Brazil,Nigeria,3,0,2180,2197
+475,1998,Group Stage,Brazil,France,2,0,2180,2188
+476,1998,Group Stage,Brazil,Colombia,3,1,2180,2184
+477,1998,Group Stage,Nigeria,France,0,1,2197,2188
+478,1998,Group Stage,Nigeria,Colombia,1,2,2197,2184
+479,1998,Group Stage,France,Colombia,4,1,2188,2184
+480,1998,Group Stage,Belgium,South Africa,1,0,2179,2203
+481,1998,Group Stage,Belgium,Mexico,3,1,2179,2194
+482,1998,Group Stage,Belgium,Jamaica,1,0,2179,2192
+483,1998,Group Stage,South Africa,Mexico,1,1,2203,2194
+484,1998,Group Stage,South Africa,Jamaica,0,0,2203,2192
+485,1998,Group Stage,Mexico,Jamaica,3,0,2194,2192
+486,1998,Group Stage,Morocco,South Korea,2,1,2195,2204
+487,1998,Group Stage,Morocco,Iran,1,1,2195,2190
+488,1998,Group Stage,Morocco,Germany,1,3,2195,2189
+489,1998,Group Stage,South Korea,Iran,1,2,2204,2190
+490,1998,Group Stage,South Korea,Germany,1,1,2204,2189
+491,1998,Group Stage,Iran,Germany,0,1,2190,2189
+492,1998,Group Stage,Netherlands,Croatia,3,0,2196,2185
+493,1998,Group Stage,Netherlands,Cameroon,2,0,2196,2182
+494,1998,Group Stage,Netherlands,Saudi Arabia,2,0,2196,2201
+495,1998,Group Stage,Croatia,Cameroon,1,2,2185,2182
+496,1998,Group Stage,Croatia,Saudi Arabia,3,2,2185,2201
+497,1998,Group Stage,Cameroon,Saudi Arabia,3,2,2182,2201
+498,1998,Group Stage,Norway,Denmark,1,0,2198,2186
+499,1998,Group Stage,Norway,Sweden,1,1,2198,2206
+500,1998,Group Stage,Norway,Tunisia,1,0,2198,2207
+501,1998,Group Stage,Denmark,Sweden,0,3,2186,2206
+502,1998,Group Stage,Denmark,Tunisia,0,1,2186,2207
+503,1998,Group Stage,Sweden,Tunisia,1,1,2206,2207
+504,1998,Round of 16,Cameroon,Italy,1,1,2182,2191
+505,1998,Round of 16,Norway,Spain,0,2,2198,2205
+506,1998,Round of 16,Mexico,Paraguay,2,1,2194,2199
+507,1998,Round of 16,France,Iran,5,0,2188,2190
+508,1998,Round of 16,Brazil,England,2,1,2180,2187
+509,1998,Round of 16,Argentina,Sweden,1,0,2177,2206
+510,1998,Round of 16,Germany,Belgium,1,0,2189,2179
+511,1998,Round of 16,Netherlands,USA,1,1,2196,2208
+512,1998,Quarter-Final,Argentina,Italy,1,1,2177,2191
+513,1998,Quarter-Final,Spain,Germany,2,2,2205,2189
+514,1998,Quarter-Final,Mexico,France,0,1,2194,2188
+515,1998,Quarter-Final,Brazil,Netherlands,1,1,2180,2196
+516,1998,Semi-Final,France,Netherlands,3,1,2188,2196
+517,1998,Semi-Final,Italy,Germany,1,3,2191,2189
+518,1998,Third Place,France,Germany,1,1,2188,2189
+519,2002,Group Stage,Russia,South Africa,2,0,2324,2328
+520,2002,Group Stage,Russia,Poland,0,1,2324,2322
+521,2002,Group Stage,Russia,Italy,0,1,2324,2317
+522,2002,Group Stage,South Africa,Poland,0,1,2328,2322
+523,2002,Group Stage,South Africa,Italy,0,3,2328,2317
+524,2002,Group Stage,Poland,Italy,0,1,2322,2317
+525,2002,Group Stage,Denmark,Mexico,1,1,2312,2319
+526,2002,Group Stage,Denmark,Croatia,1,1,2312,2311
+527,2002,Group Stage,Denmark,Tunisia,1,0,2312,2332
+528,2002,Group Stage,Mexico,Croatia,1,2,2319,2311
+529,2002,Group Stage,Mexico,Tunisia,2,0,2319,2332
+530,2002,Group Stage,Croatia,Tunisia,1,0,2311,2332
+531,2002,Group Stage,Costa Rica,Turkey,2,2,2310,2333
+532,2002,Group Stage,Costa Rica,Senegal,3,1,2310,2326
+533,2002,Group Stage,Costa Rica,Japan,0,0,2310,2318
+534,2002,Group Stage,Turkey,Senegal,4,0,2333,2326
+535,2002,Group Stage,Turkey,Japan,0,1,2333,2318
+536,2002,Group Stage,Senegal,Japan,1,0,2326,2318
+537,2002,Group Stage,USA,Saudi Arabia,0,0,2334,2325
+538,2002,Group Stage,USA,Paraguay,3,0,2334,2321
+539,2002,Group Stage,USA,Uruguay,0,2,2334,2335
+540,2002,Group Stage,Saudi Arabia,Paraguay,1,3,2325,2321
+541,2002,Group Stage,Saudi Arabia,Uruguay,0,0,2325,2335
+542,2002,Group Stage,Paraguay,Uruguay,0,0,2321,2335
+543,2002,Group Stage,South Korea,Nigeria,2,1,2329,2320
+544,2002,Group Stage,South Korea,China,1,0,2329,2309
+545,2002,Group Stage,South Korea,Spain,0,3,2329,2330
+546,2002,Group Stage,Nigeria,China,0,0,2320,2309
+547,2002,Group Stage,Nigeria,Spain,1,3,2320,2330
+548,2002,Group Stage,China,Spain,0,1,2309,2330
+549,2002,Group Stage,Portugal,Argentina,1,0,2323,2305
+550,2002,Group Stage,Portugal,Sweden,1,2,2323,2331
+551,2002,Group Stage,Portugal,Germany,0,0,2323,2316
+552,2002,Group Stage,Argentina,Sweden,5,0,2305,2331
+553,2002,Group Stage,Argentina,Germany,1,0,2305,2316
+554,2002,Group Stage,Sweden,Germany,1,2,2331,2316
+555,2002,Group Stage,England,Ecuador,2,0,2314,2313
+556,2002,Group Stage,England,Slovenia,0,0,2314,2327
+557,2002,Group Stage,England,Cameroon,0,0,2314,2308
+558,2002,Group Stage,Ecuador,Slovenia,2,0,2313,2327
+559,2002,Group Stage,Ecuador,Cameroon,1,0,2313,2308
+560,2002,Group Stage,Slovenia,Cameroon,2,1,2327,2308
+561,2002,Round of 16,Spain,South Korea,1,2,2330,2329
+562,2002,Round of 16,USA,Portugal,2,0,2334,2323
+563,2002,Round of 16,Ecuador,Denmark,0,6,2313,2312
+564,2002,Round of 16,Argentina,Turkey,4,1,2305,2333
+565,2002,Round of 16,Costa Rica,England,0,1,2310,2314
+566,2002,Round of 16,Poland,Croatia,1,0,2322,2311
+567,2002,Round of 16,Uruguay,Italy,1,3,2335,2317
+568,2002,Quarter-Final,England,South Korea,0,1,2314,2329
+569,2002,Quarter-Final,Denmark,USA,4,0,2312,2334
+570,2002,Quarter-Final,Italy,Poland,3,1,2317,2322
+571,2002,Semi-Final,Denmark,Italy,1,2,2312,2317
+572,2006,Group Stage,Costa Rica,Germany,1,2,2436,2442
+573,2006,Group Stage,Costa Rica,Saudi Arabia,2,2,2436,2453
+574,2006,Group Stage,Costa Rica,Poland,0,4,2436,2451
+575,2006,Group Stage,Germany,Saudi Arabia,0,0,2442,2453
+576,2006,Group Stage,Germany,Poland,2,0,2442,2451
+577,2006,Group Stage,Saudi Arabia,Poland,1,1,2453,2451
+578,2006,Group Stage,Paraguay,Portugal,0,2,2450,2452
+579,2006,Group Stage,Paraguay,Tunisia,2,0,2450,2460
+580,2006,Group Stage,Paraguay,Czech Republic,3,0,2450,2438
+581,2006,Group Stage,Portugal,Tunisia,3,0,2452,2460
+582,2006,Group Stage,Portugal,Czech Republic,0,1,2452,2438
+583,2006,Group Stage,Tunisia,Czech Republic,1,0,2460,2438
+584,2006,Group Stage,Spain,Sweden,3,1,2456,2457
+585,2006,Group Stage,Spain,USA,1,0,2456,2462
+586,2006,Group Stage,Spain,Brazil,0,3,2456,2435
+587,2006,Group Stage,Sweden,USA,0,0,2457,2462
+588,2006,Group Stage,Sweden,Brazil,1,1,2457,2435
+589,2006,Group Stage,USA,Brazil,0,0,2462,2435
+590,2006,Group Stage,Netherlands,France,3,3,2449,2441
+591,2006,Group Stage,Netherlands,Ecuador,1,0,2449,2439
+592,2006,Group Stage,Netherlands,South Korea,2,0,2449,2455
+593,2006,Group Stage,France,Ecuador,3,2,2441,2439
+594,2006,Group Stage,France,South Korea,0,1,2441,2455
+595,2006,Group Stage,Ecuador,South Korea,3,0,2439,2455
+596,2006,Group Stage,Switzerland,Ukraine,1,1,2458,2461
+597,2006,Group Stage,Switzerland,England,1,1,2458,2440
+598,2006,Group Stage,Switzerland,Ivory Coast,4,0,2458,2446
+599,2006,Group Stage,Ukraine,England,0,4,2461,2440
+600,2006,Group Stage,Ukraine,Ivory Coast,1,1,2461,2446
+601,2006,Group Stage,England,Ivory Coast,3,0,2440,2446
+602,2006,Group Stage,Ghana,Australia,2,1,2443,2434
+603,2006,Group Stage,Ghana,Argentina,1,3,2443,2433
+604,2006,Group Stage,Ghana,Italy,0,1,2443,2445
+605,2006,Group Stage,Australia,Argentina,2,6,2434,2433
+606,2006,Group Stage,Australia,Italy,0,0,2434,2445
+607,2006,Group Stage,Argentina,Italy,0,1,2433,2445
+608,2006,Group Stage,Croatia,Mexico,0,1,2437,2448
+609,2006,Group Stage,Croatia,Iran,3,0,2437,2444
+610,2006,Group Stage,Croatia,Japan,3,0,2437,2447
+611,2006,Group Stage,Mexico,Iran,1,1,2448,2444
+612,2006,Group Stage,Mexico,Japan,0,1,2448,2447
+613,2006,Group Stage,Iran,Japan,2,1,2444,2447
+614,2006,Round of 16,France,Brazil,1,4,2441,2435
+615,2006,Round of 16,Netherlands,Germany,3,0,2449,2442
+616,2006,Round of 16,Mexico,Spain,1,2,2448,2456
+617,2006,Round of 16,Croatia,Paraguay,0,1,2437,2450
+618,2006,Round of 16,Switzerland,Portugal,2,2,2458,2452
+619,2006,Round of 16,Poland,Argentina,0,1,2451,2433
+620,2006,Round of 16,England,Italy,1,1,2440,2445
+621,2006,Quarter-Final,England,Paraguay,2,0,2440,2450
+622,2006,Quarter-Final,Argentina,Spain,1,0,2433,2456
+623,2006,Quarter-Final,Netherlands,Brazil,4,0,2449,2435
+624,2006,Semi-Final,Argentina,Netherlands,4,3,2433,2449
+625,2010,Group Stage,Brazil,South Africa,1,1,2563,2586
+626,2010,Group Stage,Brazil,Mexico,0,1,2563,2576
+627,2010,Group Stage,Brazil,Ghana,5,0,2563,2570
+628,2010,Group Stage,South Africa,Mexico,0,1,2586,2576
+629,2010,Group Stage,South Africa,Ghana,2,0,2586,2570
+630,2010,Group Stage,Mexico,Ghana,2,1,2576,2570
+631,2010,Group Stage,Slovakia,Japan,1,0,2584,2575
+632,2010,Group Stage,Slovakia,Germany,0,2,2584,2569
+633,2010,Group Stage,Slovakia,Uruguay,0,3,2584,2591
+634,2010,Group Stage,Japan,Germany,2,1,2575,2569
+635,2010,Group Stage,Japan,Uruguay,1,2,2575,2591
+636,2010,Group Stage,Germany,Uruguay,1,1,2569,2591
+637,2010,Group Stage,Portugal,Slovenia,0,1,2582,2585
+638,2010,Group Stage,Portugal,Denmark,2,0,2582,2566
+639,2010,Group Stage,Portugal,Argentina,3,0,2582,2561
+640,2010,Group Stage,Slovenia,Denmark,1,1,2585,2566
+641,2010,Group Stage,Slovenia,Argentina,0,2,2585,2561
+642,2010,Group Stage,Denmark,Argentina,0,3,2566,2561
+643,2010,Group Stage,New Zealand,Italy,0,4,2578,2573
+644,2010,Group Stage,New Zealand,Cameroon,1,0,2578,2564
+645,2010,Group Stage,New Zealand,Netherlands,0,5,2578,2577
+646,2010,Group Stage,Italy,Cameroon,0,0,2573,2564
+647,2010,Group Stage,Italy,Netherlands,1,1,2573,2577
+648,2010,Group Stage,Cameroon,Netherlands,1,2,2564,2577
+649,2010,Group Stage,Nigeria,North Korea,1,2,2579,2580
+650,2010,Group Stage,Nigeria,England,1,0,2579,2567
+651,2010,Group Stage,Nigeria,Greece,2,1,2579,2571
+652,2010,Group Stage,North Korea,England,0,0,2580,2567
+653,2010,Group Stage,North Korea,Greece,1,3,2580,2571
+654,2010,Group Stage,England,Greece,5,1,2567,2571
+655,2010,Group Stage,South Korea,Serbia,0,0,2587,2583
+656,2010,Group Stage,South Korea,Switzerland,1,1,2587,2589
+657,2010,Group Stage,South Korea,Honduras,1,0,2587,2572
+658,2010,Group Stage,Serbia,Switzerland,0,3,2583,2589
+659,2010,Group Stage,Serbia,Honduras,1,0,2583,2572
+660,2010,Group Stage,Switzerland,Honduras,2,0,2589,2572
+661,2010,Group Stage,USA,Ivory Coast,0,1,2590,2574
+662,2010,Group Stage,USA,France,0,3,2590,2568
+663,2010,Group Stage,USA,Paraguay,2,0,2590,2581
+664,2010,Group Stage,Ivory Coast,France,0,2,2574,2568
+665,2010,Group Stage,Ivory Coast,Paraguay,1,4,2574,2581
+666,2010,Group Stage,France,Paraguay,2,0,2568,2581
+667,2010,Round of 16,Switzerland,Germany,1,1,2589,2569
+668,2010,Round of 16,Paraguay,Italy,2,2,2581,2573
+669,2010,Round of 16,Argentina,Netherlands,0,3,2561,2577
+670,2010,Round of 16,Uruguay,South Korea,1,0,2591,2587
+671,2010,Round of 16,Nigeria,Brazil,0,2,2579,2563
+672,2010,Round of 16,England,Portugal,2,0,2567,2582
+673,2010,Round of 16,France,Mexico,1,2,2568,2576
+674,2010,Quarter-Final,Netherlands,Paraguay,2,0,2577,2581
+675,2010,Quarter-Final,Brazil,Switzerland,2,0,2563,2589
+676,2010,Quarter-Final,England,Mexico,1,0,2567,2576
+677,2010,Semi-Final,Netherlands,Brazil,2,2,2577,2563
+678,2014,Group Stage,Cameroon,Spain,1,2,2693,2715
+679,2014,Group Stage,Cameroon,France,0,0,2693,2700
+680,2014,Group Stage,Cameroon,Costa Rica,2,1,2693,2696
+681,2014,Group Stage,Spain,France,0,0,2715,2700
+682,2014,Group Stage,Spain,Costa Rica,1,3,2715,2696
+683,2014,Group Stage,France,Costa Rica,2,1,2700,2696
+684,2014,Group Stage,Brazil,Iran,1,0,2692,2705
+685,2014,Group Stage,Brazil,Chile,3,0,2692,2694
+686,2014,Group Stage,Brazil,Argentina,1,0,2692,2689
+687,2014,Group Stage,Iran,Chile,5,2,2705,2694
+688,2014,Group Stage,Iran,Argentina,0,3,2705,2689
+689,2014,Group Stage,Chile,Argentina,0,1,2694,2689
+690,2014,Group Stage,Italy,South Korea,0,0,2706,2714
+691,2014,Group Stage,Italy,Ivory Coast,4,0,2706,2707
+692,2014,Group Stage,Italy,Ecuador,2,0,2706,2698
+693,2014,Group Stage,South Korea,Ivory Coast,2,0,2714,2707
+694,2014,Group Stage,South Korea,Ecuador,3,3,2714,2698
+695,2014,Group Stage,Ivory Coast,Ecuador,1,1,2707,2698
+696,2014,Group Stage,Netherlands,Colombia,2,2,2710,2695
+697,2014,Group Stage,Netherlands,Honduras,1,0,2710,2704
+698,2014,Group Stage,Netherlands,Ghana,0,2,2710,2702
+699,2014,Group Stage,Colombia,Honduras,0,0,2695,2704
+700,2014,Group Stage,Colombia,Ghana,1,1,2695,2702
+701,2014,Group Stage,Honduras,Ghana,1,3,2704,2702
+702,2014,Group Stage,Belgium,Portugal,0,1,2691,2712
+703,2014,Group Stage,Belgium,Australia,2,0,2691,2690
+704,2014,Group Stage,Belgium,Germany,2,1,2691,2701
+705,2014,Group Stage,Portugal,Australia,1,2,2712,2690
+706,2014,Group Stage,Portugal,Germany,0,1,2712,2701
+707,2014,Group Stage,Australia,Germany,1,1,2690,2701
+708,2014,Group Stage,England,Japan,2,0,2699,2708
+709,2014,Group Stage,England,Uruguay,1,2,2699,2718
+710,2014,Group Stage,England,Mexico,1,1,2699,2709
+711,2014,Group Stage,Japan,Uruguay,2,3,2708,2718
+712,2014,Group Stage,Japan,Mexico,0,1,2708,2709
+713,2014,Group Stage,Uruguay,Mexico,0,0,2718,2709
+714,2014,Group Stage,Switzerland,Nigeria,1,0,2716,2711
+715,2014,Group Stage,Switzerland,Croatia,0,3,2716,2697
+716,2014,Group Stage,Switzerland,Greece,1,0,2716,2703
+717,2014,Group Stage,Nigeria,Croatia,0,0,2711,2697
+718,2014,Group Stage,Nigeria,Greece,2,2,2711,2703
+719,2014,Group Stage,Croatia,Greece,1,1,2697,2703
+720,2014,Round of 16,France,Netherlands,2,1,2700,2710
+721,2014,Round of 16,South Korea,Switzerland,0,1,2714,2716
+722,2014,Round of 16,Croatia,Ghana,2,1,2697,2702
+723,2014,Round of 16,Mexico,Cameroon,2,1,2709,2693
+724,2014,Round of 16,Belgium,Italy,2,0,2691,2706
+725,2014,Round of 16,Argentina,Brazil,1,2,2689,2692
+726,2014,Round of 16,Uruguay,Germany,0,2,2718,2701
+727,2014,Quarter-Final,France,Belgium,4,2,2700,2691
+728,2014,Quarter-Final,Germany,Switzerland,0,1,2701,2716
+729,2014,Quarter-Final,Mexico,Croatia,1,0,2709,2697
+730,2014,Semi-Final,France,Mexico,1,0,2700,2709
+731,2018,Group Stage,South Korea,Denmark,1,3,2843,2824
+732,2018,Group Stage,South Korea,Japan,0,4,2843,2831
+733,2018,Group Stage,South Korea,Belgium,0,1,2843,2819
+734,2018,Group Stage,Denmark,Japan,0,1,2824,2831
+735,2018,Group Stage,Denmark,Belgium,0,0,2824,2819
+736,2018,Group Stage,Japan,Belgium,2,3,2831,2819
+737,2018,Group Stage,Egypt,Germany,0,3,2825,2828
+738,2018,Group Stage,Egypt,Nigeria,1,1,2825,2834
+739,2018,Group Stage,Egypt,Peru,0,2,2825,2836
+740,2018,Group Stage,Germany,Nigeria,2,0,2828,2834
+741,2018,Group Stage,Germany,Peru,3,2,2828,2836
+742,2018,Group Stage,Nigeria,Peru,1,2,2834,2836
+743,2018,Group Stage,Morocco,Portugal,1,2,2833,2838
+744,2018,Group Stage,Morocco,Australia,1,1,2833,2818
+745,2018,Group Stage,Morocco,Sweden,2,1,2833,2845
+746,2018,Group Stage,Portugal,Australia,3,0,2838,2818
+747,2018,Group Stage,Portugal,Sweden,3,1,2838,2845
+748,2018,Group Stage,Australia,Sweden,0,1,2818,2845
+749,2018,Group Stage,Panama,Iran,4,1,2835,2830
+750,2018,Group Stage,Panama,Serbia,1,1,2835,2842
+751,2018,Group Stage,Panama,Poland,0,1,2835,2837
+752,2018,Group Stage,Iran,Serbia,1,1,2830,2842
+753,2018,Group Stage,Iran,Poland,1,2,2830,2837
+754,2018,Group Stage,Serbia,Poland,2,1,2842,2837
+755,2018,Group Stage,England,Russia,2,0,2826,2839
+756,2018,Group Stage,England,Colombia,0,2,2826,2821
+757,2018,Group Stage,England,Argentina,0,2,2826,2817
+758,2018,Group Stage,Russia,Colombia,0,1,2839,2821
+759,2018,Group Stage,Russia,Argentina,0,3,2839,2817
+760,2018,Group Stage,Colombia,Argentina,0,2,2821,2817
+761,2018,Group Stage,Iceland,Croatia,2,1,2829,2823
+762,2018,Group Stage,Iceland,Costa Rica,2,3,2829,2822
+763,2018,Group Stage,Iceland,Uruguay,0,3,2829,2848
+764,2018,Group Stage,Croatia,Costa Rica,1,1,2823,2822
+765,2018,Group Stage,Croatia,Uruguay,1,0,2823,2848
+766,2018,Group Stage,Costa Rica,Uruguay,0,4,2822,2848
+767,2018,Group Stage,Switzerland,Senegal,1,1,2846,2841
+768,2018,Group Stage,Switzerland,France,2,1,2846,2827
+769,2018,Group Stage,Switzerland,Mexico,2,2,2846,2832
+770,2018,Group Stage,Senegal,France,1,1,2841,2827
+771,2018,Group Stage,Senegal,Mexico,2,3,2841,2832
+772,2018,Group Stage,France,Mexico,2,0,2827,2832
+773,2018,Group Stage,Spain,Brazil,2,1,2844,2820
+774,2018,Group Stage,Spain,Tunisia,3,0,2844,2847
+775,2018,Group Stage,Spain,Saudi Arabia,1,1,2844,2840
+776,2018,Group Stage,Brazil,Tunisia,3,0,2820,2847
+777,2018,Group Stage,Brazil,Saudi Arabia,3,0,2820,2840
+778,2018,Group Stage,Tunisia,Saudi Arabia,2,3,2847,2840
+779,2018,Round of 16,Japan,Peru,0,1,2831,2836
+780,2018,Round of 16,Argentina,Spain,1,0,2817,2844
+781,2018,Round of 16,Morocco,Switzerland,1,2,2833,2846
+782,2018,Round of 16,Germany,Poland,1,0,2828,2837
+783,2018,Round of 16,Croatia,France,1,4,2823,2827
+784,2018,Round of 16,Uruguay,Brazil,0,4,2848,2820
+785,2018,Round of 16,Serbia,Portugal,1,0,2842,2838
+786,2018,Round of 16,Belgium,Colombia,2,1,2819,2821
+787,2018,Quarter-Final,Serbia,Argentina,0,4,2842,2817
+788,2018,Quarter-Final,France,Germany,1,1,2827,2828
+789,2018,Quarter-Final,Peru,Switzerland,0,2,2836,2846
+790,2018,Quarter-Final,Brazil,Belgium,3,1,2820,2819
+791,2018,Semi-Final,Argentina,Germany,1,0,2817,2828
+792,2018,Semi-Final,Brazil,Switzerland,2,0,2820,2846
+793,2018,Third Place,Brazil,Argentina,1,1,2820,2817
+794,2022,Group Stage,Iran,Mexico,0,1,2959,2961
+795,2022,Group Stage,Iran,South Korea,0,2,2959,2970
+796,2022,Group Stage,Iran,Qatar,0,1,2959,2966
+797,2022,Group Stage,Mexico,South Korea,1,2,2961,2970
+798,2022,Group Stage,Mexico,Qatar,0,0,2961,2966
+799,2022,Group Stage,South Korea,Qatar,1,0,2970,2966
+800,2022,Group Stage,Tunisia,Japan,1,3,2973,2960
+801,2022,Group Stage,Tunisia,England,0,1,2973,2955
+802,2022,Group Stage,Tunisia,Netherlands,1,2,2973,2963
+803,2022,Group Stage,Japan,England,0,1,2960,2955
+804,2022,Group Stage,Japan,Netherlands,1,3,2960,2963
+805,2022,Group Stage,England,Netherlands,0,2,2955,2963
+806,2022,Group Stage,Ghana,USA,1,1,2958,2974
+807,2022,Group Stage,Ghana,Ecuador,1,1,2958,2954
+808,2022,Group Stage,Ghana,Switzerland,1,1,2958,2972
+809,2022,Group Stage,USA,Ecuador,0,0,2974,2954
+810,2022,Group Stage,USA,Switzerland,1,1,2974,2972
+811,2022,Group Stage,Ecuador,Switzerland,3,0,2954,2972
+812,2022,Group Stage,Germany,Cameroon,0,0,2957,2949
+813,2022,Group Stage,Germany,Belgium,3,1,2957,2947
+814,2022,Group Stage,Germany,Poland,1,0,2957,2964
+815,2022,Group Stage,Cameroon,Belgium,0,3,2949,2947
+816,2022,Group Stage,Cameroon,Poland,1,0,2949,2964
+817,2022,Group Stage,Belgium,Poland,3,2,2947,2964
+818,2022,Group Stage,France,Argentina,2,1,2956,2945
+819,2022,Group Stage,France,Portugal,1,3,2956,2965
+820,2022,Group Stage,France,Wales,1,0,2956,2976
+821,2022,Group Stage,Argentina,Portugal,1,1,2945,2965
+822,2022,Group Stage,Argentina,Wales,1,1,2945,2976
+823,2022,Group Stage,Portugal,Wales,2,1,2965,2976
+824,2022,Group Stage,Serbia,Croatia,0,1,2969,2952
+825,2022,Group Stage,Serbia,Australia,2,0,2969,2946
+826,2022,Group Stage,Serbia,Morocco,0,2,2969,2962
+827,2022,Group Stage,Croatia,Australia,0,1,2952,2946
+828,2022,Group Stage,Croatia,Morocco,1,0,2952,2962
+829,2022,Group Stage,Australia,Morocco,2,1,2946,2962
+830,2022,Group Stage,Uruguay,Denmark,1,2,2975,2953
+831,2022,Group Stage,Uruguay,Saudi Arabia,1,0,2975,2967
+832,2022,Group Stage,Uruguay,Spain,1,2,2975,2971
+833,2022,Group Stage,Denmark,Saudi Arabia,2,0,2953,2967
+834,2022,Group Stage,Denmark,Spain,1,1,2953,2971
+835,2022,Group Stage,Saudi Arabia,Spain,0,1,2967,2971
+836,2022,Group Stage,Brazil,Canada,2,0,2948,2950
+837,2022,Group Stage,Brazil,Costa Rica,1,0,2948,2951
+838,2022,Group Stage,Brazil,Senegal,1,0,2948,2968
+839,2022,Group Stage,Canada,Costa Rica,2,1,2950,2951
+840,2022,Group Stage,Canada,Senegal,1,1,2950,2968
+841,2022,Group Stage,Costa Rica,Senegal,3,0,2951,2968
+842,2022,Round of 16,England,Spain,0,1,2955,2971
+843,2022,Round of 16,Australia,Denmark,2,2,2946,2953
+844,2022,Round of 16,Netherlands,Croatia,3,1,2963,2952
+845,2022,Round of 16,Mexico,France,1,2,2961,2956
+846,2022,Round of 16,Belgium,Portugal,0,2,2947,2965
+847,2022,Round of 16,Brazil,South Korea,1,0,2948,2970
+848,2022,Round of 16,Canada,Ecuador,1,2,2950,2954
+849,2022,Round of 16,Germany,Ghana,1,0,2957,2958
+850,2022,Quarter-Final,Ecuador,Brazil,0,2,2954,2948
+851,2022,Quarter-Final,France,Netherlands,0,1,2956,2963
+852,2022,Quarter-Final,Australia,Portugal,1,1,2946,2965
+853,2022,Quarter-Final,Spain,Germany,0,2,2971,2957
+854,2022,Semi-Final,Netherlands,Brazil,0,4,2963,2948
+855,2022,Semi-Final,Germany,Australia,0,1,2957,2946
+856,2022,Third Place,Brazil,Australia,2,1,2948,2946

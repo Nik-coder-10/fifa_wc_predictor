@@ -1,0 +1,306 @@
+{
+  "model": "XGBoost regression + Poisson scoreline distribution",
+  "features": [
+    "strength_diff",
+    "home_strength",
+    "away_strength",
+    "is_knockout",
+    "year_norm",
+    "home_avg_rating",
+    "away_avg_rating",
+    "home_goal_contrib",
+    "away_goal_contrib",
+    "home_venue_adv",
+    "travel_fatigue",
+    "altitude",
+    "venue_influence",
+    "home_injuries",
+    "away_injuries",
+    "home_injury_severity",
+    "away_injury_severity",
+    "h2h_home_win_pct",
+    "h2h_avg_home_goals",
+    "h2h_avg_away_goals",
+    "h2h_matches",
+    "home_recent_gf",
+    "home_recent_ga",
+    "away_recent_gf",
+    "away_recent_ga",
+    "home_4-2-3-1",
+    "home_4-4-2",
+    "home_3-4-3",
+    "home_5-3-2",
+    "home_4-1-4-1",
+    "home_3-5-2",
+    "home_4-3-3",
+    "home_4-3-2-1",
+    "away_4-2-3-1",
+    "away_4-4-2",
+    "away_3-4-3",
+    "away_5-3-2",
+    "away_4-1-4-1",
+    "away_3-5-2",
+    "away_4-3-3",
+    "away_4-3-2-1"
+  ],
+  "n_matches": 856,
+  "n_features": 41,
+  "evaluation": {
+    "per_tournament": [
+      {
+        "tournament_year": 1930,
+        "n_matches": 9,
+        "mae_home": 0.0161,
+        "mae_away": 0.0666,
+        "mae_total_goals": 0.0722,
+        "brier_multi": 0.7748,
+        "rps": 0.2711,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1934,
+        "n_matches": 31,
+        "mae_home": 0.0416,
+        "mae_away": 0.0311,
+        "mae_total_goals": 0.0566,
+        "brier_multi": 0.664,
+        "rps": 0.2805,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1938,
+        "n_matches": 11,
+        "mae_home": 0.0337,
+        "mae_away": 0.0267,
+        "mae_total_goals": 0.0403,
+        "brier_multi": 0.6506,
+        "rps": 0.2832,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1950,
+        "n_matches": 11,
+        "mae_home": 0.047,
+        "mae_away": 0.0853,
+        "mae_total_goals": 0.1126,
+        "brier_multi": 0.7519,
+        "rps": 0.2768,
+        "exact_match_accuracy": 0.9091
+      },
+      {
+        "tournament_year": 1954,
+        "n_matches": 31,
+        "mae_home": 0.0341,
+        "mae_away": 0.0286,
+        "mae_total_goals": 0.0464,
+        "brier_multi": 0.6482,
+        "rps": 0.2809,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1958,
+        "n_matches": 31,
+        "mae_home": 0.0364,
+        "mae_away": 0.0269,
+        "mae_total_goals": 0.0494,
+        "brier_multi": 0.6874,
+        "rps": 0.2804,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1962,
+        "n_matches": 31,
+        "mae_home": 0.0441,
+        "mae_away": 0.0268,
+        "mae_total_goals": 0.0543,
+        "brier_multi": 0.6325,
+        "rps": 0.2817,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1966,
+        "n_matches": 31,
+        "mae_home": 0.033,
+        "mae_away": 0.0359,
+        "mae_total_goals": 0.0556,
+        "brier_multi": 0.6873,
+        "rps": 0.2788,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1970,
+        "n_matches": 31,
+        "mae_home": 0.0237,
+        "mae_away": 0.0261,
+        "mae_total_goals": 0.0386,
+        "brier_multi": 0.7118,
+        "rps": 0.2767,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1974,
+        "n_matches": 31,
+        "mae_home": 0.0859,
+        "mae_away": 0.0279,
+        "mae_total_goals": 0.1067,
+        "brier_multi": 0.6677,
+        "rps": 0.2806,
+        "exact_match_accuracy": 0.9677
+      },
+      {
+        "tournament_year": 1978,
+        "n_matches": 31,
+        "mae_home": 0.0276,
+        "mae_away": 0.0271,
+        "mae_total_goals": 0.0385,
+        "brier_multi": 0.7327,
+        "rps": 0.2765,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1982,
+        "n_matches": 46,
+        "mae_home": 0.0426,
+        "mae_away": 0.0264,
+        "mae_total_goals": 0.0571,
+        "brier_multi": 0.7049,
+        "rps": 0.2771,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1986,
+        "n_matches": 46,
+        "mae_home": 0.04,
+        "mae_away": 0.0278,
+        "mae_total_goals": 0.0527,
+        "brier_multi": 0.6807,
+        "rps": 0.2808,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1990,
+        "n_matches": 46,
+        "mae_home": 0.0326,
+        "mae_away": 0.0274,
+        "mae_total_goals": 0.0447,
+        "brier_multi": 0.7106,
+        "rps": 0.2774,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1994,
+        "n_matches": 38,
+        "mae_home": 0.0286,
+        "mae_away": 0.032,
+        "mae_total_goals": 0.0391,
+        "brier_multi": 0.6635,
+        "rps": 0.281,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 1998,
+        "n_matches": 63,
+        "mae_home": 0.0379,
+        "mae_away": 0.0235,
+        "mae_total_goals": 0.0499,
+        "brier_multi": 0.7145,
+        "rps": 0.2772,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 2002,
+        "n_matches": 53,
+        "mae_home": 0.0409,
+        "mae_away": 0.0377,
+        "mae_total_goals": 0.0567,
+        "brier_multi": 0.6119,
+        "rps": 0.2838,
+        "exact_match_accuracy": 0.9811
+      },
+      {
+        "tournament_year": 2006,
+        "n_matches": 53,
+        "mae_home": 0.0435,
+        "mae_away": 0.0436,
+        "mae_total_goals": 0.0743,
+        "brier_multi": 0.6889,
+        "rps": 0.2795,
+        "exact_match_accuracy": 0.9811
+      },
+      {
+        "tournament_year": 2010,
+        "n_matches": 53,
+        "mae_home": 0.0444,
+        "mae_away": 0.0413,
+        "mae_total_goals": 0.0625,
+        "brier_multi": 0.6894,
+        "rps": 0.2797,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 2014,
+        "n_matches": 53,
+        "mae_home": 0.0468,
+        "mae_away": 0.0309,
+        "mae_total_goals": 0.0593,
+        "brier_multi": 0.6651,
+        "rps": 0.2809,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 2018,
+        "n_matches": 63,
+        "mae_home": 0.0441,
+        "mae_away": 0.0281,
+        "mae_total_goals": 0.048,
+        "brier_multi": 0.7507,
+        "rps": 0.2762,
+        "exact_match_accuracy": 1.0
+      },
+      {
+        "tournament_year": 2022,
+        "n_matches": 63,
+        "mae_home": 0.0465,
+        "mae_away": 0.0497,
+        "mae_total_goals": 0.0778,
+        "brier_multi": 0.6963,
+        "rps": 0.2822,
+        "exact_match_accuracy": 0.9841
+      }
+    ],
+    "overall": {
+      "mae_home_goals": 0.0396,
+      "mae_away_goals": 0.0353,
+      "mae_total_goals": 0.0588,
+      "goal_correlation": 0.9983,
+      "n_matches": 856,
+      "n_tournaments": 22
+    }
+  },
+  "feature_importance": {
+    "home_goals": {
+      "home_goal_contrib": 0.6895,
+      "home_strength": 0.0327,
+      "away_strength": 0.0324,
+      "home_4-3-3": 0.031,
+      "home_5-3-2": 0.0289,
+      "away_4-4-2": 0.0165,
+      "strength_diff": 0.0145,
+      "home_avg_rating": 0.0122,
+      "home_3-4-3": 0.0118,
+      "home_recent_ga": 0.0117
+    },
+    "away_goals": {
+      "away_goal_contrib": 0.8002,
+      "is_knockout": 0.0246,
+      "home_3-5-2": 0.0177,
+      "strength_diff": 0.0161,
+      "home_strength": 0.0133,
+      "h2h_matches": 0.0126,
+      "home_5-3-2": 0.0105,
+      "away_avg_rating": 0.0095,
+      "away_recent_ga": 0.0094,
+      "away_strength": 0.0086
+    }
+  }
+}

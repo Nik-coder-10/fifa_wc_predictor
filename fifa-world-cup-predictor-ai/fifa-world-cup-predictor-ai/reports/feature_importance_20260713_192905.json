@@ -1,0 +1,200 @@
+{
+  "report_time": "2026-07-13T19:29:05.395269",
+  "total_players": 6552,
+  "total_rows": 6552,
+  "tournaments_covered": [
+    1930,
+    1934,
+    1938,
+    1950,
+    1954,
+    1958,
+    1962,
+    1966,
+    1970,
+    1974,
+    1978,
+    1982,
+    1986,
+    1990,
+    1994,
+    1998,
+    2002,
+    2006,
+    2010,
+    2014,
+    2018,
+    2022
+  ],
+  "features_computed": [
+    "matches_played",
+    "age",
+    "minutes_played",
+    "goals",
+    "assists",
+    "expected_goals",
+    "expected_assists",
+    "market_value_eur",
+    "injury_history",
+    "contract_duration_years",
+    "club_form",
+    "international_form",
+    "fatigue",
+    "disciplinary_record",
+    "leadership_score"
+  ],
+  "feature_importance": [
+    {
+      "feature": "club_form",
+      "correlation": 0.9649,
+      "correlation_abs": 0.9649,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.9418,
+      "variance": 0.2377,
+      "null_pct": 0.0,
+      "importance_score": 0.8
+    },
+    {
+      "feature": "market_value_eur",
+      "correlation": 0.8027,
+      "correlation_abs": 0.8027,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.0003,
+      "variance": 88435651683573.14,
+      "null_pct": 0.0,
+      "importance_score": 0.5329
+    },
+    {
+      "feature": "international_form",
+      "correlation": 0.8039,
+      "correlation_abs": 0.8039,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.0555,
+      "variance": 0.3117,
+      "null_pct": 0.0,
+      "importance_score": 0.3568
+    },
+    {
+      "feature": "contract_duration_years",
+      "correlation": 0.6185,
+      "correlation_abs": 0.6185,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.0001,
+      "variance": 0.5726,
+      "null_pct": 0.0,
+      "importance_score": 0.2564
+    },
+    {
+      "feature": "fatigue",
+      "correlation": 0.4822,
+      "correlation_abs": 0.4822,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.0001,
+      "variance": 0.0195,
+      "null_pct": 0.0,
+      "importance_score": 0.1999
+    },
+    {
+      "feature": "minutes_played",
+      "correlation": 0.407,
+      "correlation_abs": 0.407,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.0009,
+      "variance": 18347.4642,
+      "null_pct": 0.0,
+      "importance_score": 0.1691
+    },
+    {
+      "feature": "injury_history",
+      "correlation": 0.296,
+      "correlation_abs": 0.296,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.0003,
+      "variance": 0.0664,
+      "null_pct": 0.0,
+      "importance_score": 0.1228
+    },
+    {
+      "feature": "goals",
+      "correlation": 0.2588,
+      "correlation_abs": 0.2588,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.0001,
+      "variance": 0.3884,
+      "null_pct": 0.0,
+      "importance_score": 0.1073
+    },
+    {
+      "feature": "expected_goals",
+      "correlation": 0.2583,
+      "correlation_abs": 0.2583,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.0004,
+      "variance": 0.4114,
+      "null_pct": 0.0,
+      "importance_score": 0.1072
+    },
+    {
+      "feature": "assists",
+      "correlation": 0.1274,
+      "correlation_abs": 0.1274,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.0002,
+      "variance": 0.2177,
+      "null_pct": 0.0,
+      "importance_score": 0.0529
+    },
+    {
+      "feature": "expected_assists",
+      "correlation": 0.1267,
+      "correlation_abs": 0.1267,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.0002,
+      "variance": 0.2382,
+      "null_pct": 0.0,
+      "importance_score": 0.0526
+    },
+    {
+      "feature": "disciplinary_record",
+      "correlation": 0.123,
+      "correlation_abs": 0.123,
+      "correlation_pvalue": 0.0,
+      "rf_importance": 0.0,
+      "variance": 1.0385,
+      "null_pct": 0.0,
+      "importance_score": 0.051
+    },
+    {
+      "feature": "age",
+      "correlation": 0.0319,
+      "correlation_abs": 0.0319,
+      "correlation_pvalue": 0.009712,
+      "rf_importance": 0.0001,
+      "variance": 11.9015,
+      "null_pct": 0.0,
+      "importance_score": 0.0133
+    },
+    {
+      "feature": "leadership_score",
+      "correlation": -0.0254,
+      "correlation_abs": 0.0254,
+      "correlation_pvalue": 0.040022,
+      "rf_importance": 0.0001,
+      "variance": 0.3667,
+      "null_pct": 0.0,
+      "importance_score": 0.0106
+    }
+  ],
+  "top_features": [
+    "club_form",
+    "market_value_eur",
+    "international_form",
+    "contract_duration_years",
+    "fatigue"
+  ],
+  "bottom_features": [
+    "disciplinary_record",
+    "age",
+    "leadership_score"
+  ]
+}

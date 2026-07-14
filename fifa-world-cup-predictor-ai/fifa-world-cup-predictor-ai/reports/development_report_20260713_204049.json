@@ -1,0 +1,737 @@
+{
+  "report_time": "2026-07-13T20:40:49.071501",
+  "dataset": {
+    "total_players": 6552,
+    "total_projections": 500,
+    "positions_tracked": [
+      "GK",
+      "DEF",
+      "MID",
+      "FWD"
+    ]
+  },
+  "age_curves": {
+    "avg_rating": {
+      "GK": {
+        "coeffs": [
+          2.6316,
+          0.3024,
+          -0.0047
+        ],
+        "peak_age": 32.4,
+        "peak_value": 7.5325,
+        "r2": 0.0043
+      },
+      "DEF": {
+        "coeffs": [
+          6.4907,
+          0.0772,
+          -0.0014
+        ],
+        "peak_age": 26.7,
+        "peak_value": 7.5211,
+        "r2": 0.0013
+      },
+      "MID": {
+        "coeffs": [
+          8.2934,
+          -0.0899,
+          0.0016
+        ],
+        "peak_age": 27.6,
+        "peak_value": 7.054,
+        "r2": 0.0005
+      },
+      "FWD": {
+        "coeffs": [
+          7.0038,
+          0.044,
+          -0.001
+        ],
+        "peak_age": 23.0,
+        "peak_value": 7.5093,
+        "r2": 0.0014
+      }
+    },
+    "minutes_played": {
+      "GK": {
+        "coeffs": [
+          -540.7035,
+          51.0948,
+          -0.7426
+        ],
+        "peak_age": 34.4,
+        "peak_value": 338.1784,
+        "r2": 0.0079
+      },
+      "DEF": {
+        "coeffs": [
+          92.7875,
+          14.4489,
+          -0.2145
+        ],
+        "peak_age": 33.7,
+        "peak_value": 336.0903,
+        "r2": 0.0037
+      },
+      "MID": {
+        "coeffs": [
+          539.336,
+          -22.7446,
+          0.414
+        ],
+        "peak_age": 27.5,
+        "peak_value": 226.9462,
+        "r2": 0.0007
+      },
+      "FWD": {
+        "coeffs": [
+          459.6503,
+          -9.8221,
+          0.1824
+        ],
+        "peak_age": 26.9,
+        "peak_value": 327.4213,
+        "r2": 0.0002
+      }
+    },
+    "goals": {
+      "GK": {
+        "coeffs": [
+          1.5414,
+          -0.0863,
+          0.0015
+        ],
+        "peak_age": 28.5,
+        "peak_value": 0.311,
+        "r2": 0.0049
+      },
+      "DEF": {
+        "coeffs": [
+          0.2323,
+          0.007,
+          -0.0
+        ],
+        "peak_age": 86.0,
+        "peak_value": 0.5335,
+        "r2": 0.0005
+      },
+      "MID": {
+        "coeffs": [
+          -0.3208,
+          0.0376,
+          -0.0006
+        ],
+        "peak_age": 30.3,
+        "peak_value": 0.2483,
+        "r2": 0.0004
+      },
+      "FWD": {
+        "coeffs": [
+          1.8348,
+          -0.1136,
+          0.0022
+        ],
+        "peak_age": 25.3,
+        "peak_value": 0.3995,
+        "r2": 0.0019
+      }
+    },
+    "market_value_eur": {
+      "GK": {
+        "coeffs": [
+          -25855495.1017,
+          2983393.9761,
+          -49878.0762
+        ],
+        "peak_age": 29.9,
+        "peak_value": 18756488.2698,
+        "r2": 0.0379
+      },
+      "DEF": {
+        "coeffs": [
+          -7918882.9803,
+          2228675.3451,
+          -41291.2749
+        ],
+        "peak_age": 27.0,
+        "peak_value": 22154018.6883,
+        "r2": 0.0096
+      },
+      "MID": {
+        "coeffs": [
+          7404692.5205,
+          1096750.5481,
+          -20261.6283
+        ],
+        "peak_age": 27.1,
+        "peak_value": 22246315.1745,
+        "r2": 0.0006
+      },
+      "FWD": {
+        "coeffs": [
+          -593735.8567,
+          2729645.7053,
+          -51496.4056
+        ],
+        "peak_age": 26.5,
+        "peak_value": 35578525.0663,
+        "r2": 0.0021
+      }
+    }
+  },
+  "position_summary": {
+    "GK": {
+      "count": 31,
+      "avg_rating_change": -5.428,
+      "avg_value_change": -12432636.0,
+      "avg_peak_rating_year": 3.4,
+      "avg_peak_value_year": 4.5,
+      "avg_career_years": 5.9
+    },
+    "DEF": {
+      "count": 146,
+      "avg_rating_change": -4.702,
+      "avg_value_change": 1972428.0,
+      "avg_peak_rating_year": 3.8,
+      "avg_peak_value_year": 4.2,
+      "avg_career_years": 6.6
+    },
+    "MID": {
+      "count": 250,
+      "avg_rating_change": -4.07,
+      "avg_value_change": 20036093.0,
+      "avg_peak_rating_year": 4.8,
+      "avg_peak_value_year": 5.8,
+      "avg_career_years": 6.5
+    },
+    "FWD": {
+      "count": 73,
+      "avg_rating_change": -4.595,
+      "avg_value_change": 11285341.0,
+      "avg_peak_rating_year": 3.9,
+      "avg_peak_value_year": 4.8,
+      "avg_career_years": 6.3
+    }
+  },
+  "validation": {
+    "passed_checks": 4,
+    "failed_checks": 1,
+    "metrics": {
+      "curve_fit": [
+        {
+          "target": "avg_rating",
+          "mean_r2": 0.0019,
+          "best_pos": "GK",
+          "best_r2": 0.0043
+        },
+        {
+          "target": "minutes_played",
+          "mean_r2": 0.0031,
+          "best_pos": "GK",
+          "best_r2": 0.0079
+        },
+        {
+          "target": "goals",
+          "mean_r2": 0.0019,
+          "best_pos": "GK",
+          "best_r2": 0.0049
+        },
+        {
+          "target": "market_value_eur",
+          "mean_r2": 0.0126,
+          "best_pos": "GK",
+          "best_r2": 0.0379
+        }
+      ],
+      "longitudinal_deviation": 1.4305
+    }
+  },
+  "sample_projections": [
+    {
+      "player_id": 20892,
+      "position": "MID",
+      "start_age": 33,
+      "trajectory": {
+        "rating_change_10yr": -5.62,
+        "value_change_10yr": -18720893.0,
+        "minutes_change_10yr": -152.0,
+        "peak_rating": 6.62,
+        "peak_rating_year": 1,
+        "peak_value": 18820893.0,
+        "peak_value_year": 1,
+        "effective_career_years": 2
+      },
+      "yearly": [
+        {
+          "year": 1,
+          "age": 34,
+          "rating": 6.623,
+          "minutes": 152.0,
+          "goals": 0.48,
+          "market_value": 18820893.0
+        },
+        {
+          "year": 2,
+          "age": 35,
+          "rating": 6.356,
+          "minutes": 25.0,
+          "goals": 0.05,
+          "market_value": 16165972.0
+        },
+        {
+          "year": 3,
+          "age": 36,
+          "rating": 1.907,
+          "minutes": 2.0,
+          "goals": 0.0,
+          "market_value": 808299.0
+        },
+        {
+          "year": 4,
+          "age": 37,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 5,
+          "age": 38,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 6,
+          "age": 39,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 7,
+          "age": 40,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 8,
+          "age": 41,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 9,
+          "age": 42,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 10,
+          "age": 43,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        }
+      ]
+    },
+    {
+      "player_id": 15020,
+      "position": "GK",
+      "start_age": 30,
+      "trajectory": {
+        "rating_change_10yr": -5.15,
+        "value_change_10yr": -16593032.0,
+        "minutes_change_10yr": -96.0,
+        "peak_rating": 8.29,
+        "peak_rating_year": 6,
+        "peak_value": 34900077.0,
+        "peak_value_year": 8,
+        "effective_career_years": 9
+      },
+      "yearly": [
+        {
+          "year": 1,
+          "age": 31,
+          "rating": 7.463,
+          "minutes": 97.0,
+          "goals": 0.0,
+          "market_value": 18275293.0
+        },
+        {
+          "year": 2,
+          "age": 32,
+          "rating": 7.579,
+          "minutes": 107.0,
+          "goals": 0.0,
+          "market_value": 19445987.0
+        },
+        {
+          "year": 3,
+          "age": 33,
+          "rating": 7.808,
+          "minutes": 122.0,
+          "goals": 0.0,
+          "market_value": 21577195.0
+        },
+        {
+          "year": 4,
+          "age": 34,
+          "rating": 8.072,
+          "minutes": 114.0,
+          "goals": 0.0,
+          "market_value": 23998534.0
+        },
+        {
+          "year": 5,
+          "age": 35,
+          "rating": 8.249,
+          "minutes": 96.0,
+          "goals": 0.0,
+          "market_value": 27326542.0
+        },
+        {
+          "year": 6,
+          "age": 36,
+          "rating": 8.29,
+          "minutes": 73.0,
+          "goals": 0.0,
+          "market_value": 30937286.0
+        },
+        {
+          "year": 7,
+          "age": 37,
+          "rating": 8.217,
+          "minutes": 49.0,
+          "goals": 0.0,
+          "market_value": 34097740.0
+        },
+        {
+          "year": 8,
+          "age": 38,
+          "rating": 8.019,
+          "minutes": 31.0,
+          "goals": 0.0,
+          "market_value": 34900077.0
+        },
+        {
+          "year": 9,
+          "age": 39,
+          "rating": 7.715,
+          "minutes": 5.0,
+          "goals": 0.0,
+          "market_value": 33645216.0
+        },
+        {
+          "year": 10,
+          "age": 40,
+          "rating": 2.315,
+          "minutes": 1.0,
+          "goals": 0.0,
+          "market_value": 1682261.0
+        }
+      ]
+    },
+    {
+      "player_id": 50465,
+      "position": "DEF",
+      "start_age": 29,
+      "trajectory": {
+        "rating_change_10yr": -6.38,
+        "value_change_10yr": -17614114.0,
+        "minutes_change_10yr": -227.0,
+        "peak_rating": 7.73,
+        "peak_rating_year": 4,
+        "peak_value": 18299758.0,
+        "peak_value_year": 3,
+        "effective_career_years": 7
+      },
+      "yearly": [
+        {
+          "year": 1,
+          "age": 30,
+          "rating": 7.385,
+          "minutes": 227.0,
+          "goals": 0.03,
+          "market_value": 17714114.0
+        },
+        {
+          "year": 2,
+          "age": 31,
+          "rating": 7.595,
+          "minutes": 180.0,
+          "goals": 0.01,
+          "market_value": 18217248.0
+        },
+        {
+          "year": 3,
+          "age": 32,
+          "rating": 7.7,
+          "minutes": 133.0,
+          "goals": 0.03,
+          "market_value": 18299758.0
+        },
+        {
+          "year": 4,
+          "age": 33,
+          "rating": 7.726,
+          "minutes": 93.0,
+          "goals": 0.03,
+          "market_value": 17934592.0
+        },
+        {
+          "year": 5,
+          "age": 34,
+          "rating": 7.659,
+          "minutes": 62.0,
+          "goals": 0.02,
+          "market_value": 15903740.0
+        },
+        {
+          "year": 6,
+          "age": 35,
+          "rating": 7.447,
+          "minutes": 37.0,
+          "goals": 0.02,
+          "market_value": 12894637.0
+        },
+        {
+          "year": 7,
+          "age": 36,
+          "rating": 7.141,
+          "minutes": 8.0,
+          "goals": 0.02,
+          "market_value": 9647739.0
+        },
+        {
+          "year": 8,
+          "age": 37,
+          "rating": 2.143,
+          "minutes": 1.0,
+          "goals": 0.0,
+          "market_value": 482387.0
+        },
+        {
+          "year": 9,
+          "age": 38,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 10,
+          "age": 39,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        }
+      ]
+    },
+    {
+      "player_id": 15027,
+      "position": "MID",
+      "start_age": 31,
+      "trajectory": {
+        "rating_change_10yr": -5.73,
+        "value_change_10yr": -15113839.0,
+        "minutes_change_10yr": -67.0,
+        "peak_rating": 6.79,
+        "peak_rating_year": 2,
+        "peak_value": 15213839.0,
+        "peak_value_year": 1,
+        "effective_career_years": 4
+      },
+      "yearly": [
+        {
+          "year": 1,
+          "age": 32,
+          "rating": 6.734,
+          "minutes": 67.0,
+          "goals": 0.0,
+          "market_value": 15213839.0
+        },
+        {
+          "year": 2,
+          "age": 33,
+          "rating": 6.787,
+          "minutes": 44.0,
+          "goals": 0.01,
+          "market_value": 14835933.0
+        },
+        {
+          "year": 3,
+          "age": 34,
+          "rating": 6.699,
+          "minutes": 27.0,
+          "goals": 0.04,
+          "market_value": 13802286.0
+        },
+        {
+          "year": 4,
+          "age": 35,
+          "rating": 6.466,
+          "minutes": 4.0,
+          "goals": 0.02,
+          "market_value": 11958603.0
+        },
+        {
+          "year": 5,
+          "age": 36,
+          "rating": 1.939,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 597930.0
+        },
+        {
+          "year": 6,
+          "age": 37,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 7,
+          "age": 38,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 8,
+          "age": 39,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 9,
+          "age": 40,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 10,
+          "age": 41,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        }
+      ]
+    },
+    {
+      "player_id": 65151,
+      "position": "MID",
+      "start_age": 30,
+      "trajectory": {
+        "rating_change_10yr": -5.86,
+        "value_change_10yr": -16166240.0,
+        "minutes_change_10yr": -85.0,
+        "peak_rating": 7.13,
+        "peak_rating_year": 3,
+        "peak_value": 18735654.0,
+        "peak_value_year": 4,
+        "effective_career_years": 5
+      },
+      "yearly": [
+        {
+          "year": 1,
+          "age": 31,
+          "rating": 6.862,
+          "minutes": 85.0,
+          "goals": 0.01,
+          "market_value": 16266240.0
+        },
+        {
+          "year": 2,
+          "age": 32,
+          "rating": 7.058,
+          "minutes": 64.0,
+          "goals": 0.0,
+          "market_value": 17552072.0
+        },
+        {
+          "year": 3,
+          "age": 33,
+          "rating": 7.131,
+          "minutes": 45.0,
+          "goals": 0.03,
+          "market_value": 18333118.0
+        },
+        {
+          "year": 4,
+          "age": 34,
+          "rating": 7.057,
+          "minutes": 26.0,
+          "goals": 0.05,
+          "market_value": 18735654.0
+        },
+        {
+          "year": 5,
+          "age": 35,
+          "rating": 6.858,
+          "minutes": 5.0,
+          "goals": 0.0,
+          "market_value": 17308319.0
+        },
+        {
+          "year": 6,
+          "age": 36,
+          "rating": 2.057,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 865416.0
+        },
+        {
+          "year": 7,
+          "age": 37,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 8,
+          "age": 38,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 9,
+          "age": 39,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        },
+        {
+          "year": 10,
+          "age": 40,
+          "rating": 1.0,
+          "minutes": 0.0,
+          "goals": 0.0,
+          "market_value": 100000.0
+        }
+      ]
+    }
+  ]
+}

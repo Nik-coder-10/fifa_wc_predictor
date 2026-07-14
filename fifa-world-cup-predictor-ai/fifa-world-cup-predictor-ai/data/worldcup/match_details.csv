@@ -1,0 +1,857 @@
+match_id,home_formation,away_formation,total_goals,total_cards,total_subs,extra_time,penalty_shootout,home_penalty_score,away_penalty_score,tournament_year,stage
+1,4-3-2-1,4-3-2-1,5,1,6,False,False,,,1930,Semi-Final
+2,4-2-3-1,4-3-3,2,7,6,False,False,,,1930,Semi-Final
+3,4-3-3,5-3-2,2,2,6,False,False,,,1930,Semi-Final
+4,4-3-3,4-3-3,2,4,6,True,True,4.0,3.0,1930,Semi-Final
+5,4-2-3-1,3-4-3,4,4,6,False,False,,,1930,Semi-Final
+6,4-3-3,4-3-2-1,1,1,6,False,False,,,1930,Semi-Final
+7,4-2-3-1,4-4-2,2,5,6,True,True,4.0,3.0,1930,Final
+8,4-3-3,5-3-2,4,3,6,False,False,,,1930,Final
+9,4-3-2-1,3-4-3,4,4,6,False,False,,,1930,Final
+10,4-4-2,4-3-3,1,2,6,False,False,,,1934,Group Stage
+11,4-4-2,4-1-4-1,3,4,6,False,False,,,1934,Group Stage
+12,4-3-2-1,4-4-2,4,3,6,False,False,,,1934,Group Stage
+13,4-2-3-1,4-4-2,2,4,6,False,False,,,1934,Group Stage
+14,4-3-3,3-4-3,3,1,6,False,False,,,1934,Group Stage
+15,3-5-2,3-4-3,3,4,6,False,False,,,1934,Group Stage
+16,4-3-2-1,3-4-3,1,4,6,False,False,,,1934,Group Stage
+17,5-3-2,5-3-2,2,1,6,False,False,,,1934,Group Stage
+18,5-3-2,4-3-2-1,2,3,6,False,False,,,1934,Group Stage
+19,3-4-3,5-3-2,7,4,6,False,False,,,1934,Group Stage
+20,5-3-2,5-3-2,5,4,6,False,False,,,1934,Group Stage
+21,4-3-2-1,4-4-2,3,1,6,False,False,,,1934,Group Stage
+22,4-3-3,5-3-2,3,4,6,False,False,,,1934,Group Stage
+23,4-1-4-1,5-3-2,1,4,6,False,False,,,1934,Group Stage
+24,4-4-2,4-3-3,0,1,6,False,False,,,1934,Group Stage
+25,4-3-3,4-3-2-1,2,5,6,False,False,,,1934,Group Stage
+26,5-3-2,4-2-3-1,4,5,6,False,False,,,1934,Group Stage
+27,4-4-2,4-4-2,2,5,6,False,False,,,1934,Group Stage
+28,4-4-2,4-3-3,4,3,6,False,False,,,1934,Group Stage
+29,4-1-4-1,4-2-3-1,1,3,6,False,False,,,1934,Group Stage
+30,5-3-2,4-4-2,1,2,6,False,False,,,1934,Group Stage
+31,4-2-3-1,4-2-3-1,3,4,6,False,False,,,1934,Group Stage
+32,4-4-2,4-3-3,0,2,6,False,False,,,1934,Group Stage
+33,4-4-2,4-1-4-1,2,3,6,False,False,,,1934,Group Stage
+34,4-3-2-1,4-3-3,0,1,6,True,True,4.0,5.0,1934,Round of 16
+35,3-5-2,3-5-2,2,2,6,False,False,,,1934,Round of 16
+36,4-2-3-1,3-4-3,3,2,6,False,False,,,1934,Round of 16
+37,5-3-2,4-2-3-1,1,5,6,False,False,,,1934,Round of 16
+38,3-5-2,3-4-3,2,5,6,True,True,3.0,4.0,1934,Quarter-Final
+39,4-3-2-1,4-3-3,3,4,6,False,False,,,1934,Quarter-Final
+40,4-1-4-1,4-3-3,1,1,6,False,False,,,1934,Semi-Final
+41,4-2-3-1,3-4-3,3,3,6,False,False,,,1938,Quarter-Final
+42,5-3-2,4-3-2-1,2,1,6,False,False,,,1938,Quarter-Final
+43,4-4-2,3-4-3,3,1,6,False,False,,,1938,Quarter-Final
+44,4-1-4-1,3-5-2,1,6,6,False,False,,,1938,Quarter-Final
+45,4-4-2,4-4-2,3,0,6,False,False,,,1938,Quarter-Final
+46,3-5-2,4-2-3-1,1,3,6,False,False,,,1938,Quarter-Final
+47,4-3-2-1,4-3-2-1,3,1,6,True,False,,,1938,Quarter-Final
+48,4-4-2,4-3-2-1,1,2,6,False,False,,,1938,Semi-Final
+49,4-2-3-1,3-4-3,1,3,6,False,False,,,1938,Semi-Final
+50,4-4-2,5-3-2,0,1,6,True,True,3.0,4.0,1938,Semi-Final
+51,4-1-4-1,4-1-4-1,3,3,6,True,False,,,1938,Final
+52,3-4-3,3-4-3,3,3,6,False,False,,,1950,Round of 16
+53,4-3-3,3-5-2,4,3,6,False,False,,,1950,Round of 16
+54,5-3-2,4-4-2,1,9,6,False,False,,,1950,Round of 16
+55,4-1-4-1,4-3-3,1,4,6,False,False,,,1950,Round of 16
+56,4-4-2,3-4-3,7,3,6,False,False,,,1950,Round of 16
+57,4-2-3-1,4-3-2-1,2,3,6,False,False,,,1950,Round of 16
+58,4-4-2,4-4-2,2,3,6,True,True,3.0,5.0,1950,Round of 16
+59,4-1-4-1,4-2-3-1,4,6,6,False,False,,,1950,Quarter-Final
+60,4-1-4-1,4-4-2,4,4,6,False,False,,,1950,Quarter-Final
+61,4-3-2-1,3-4-3,2,5,6,True,True,5.0,4.0,1950,Quarter-Final
+62,4-2-3-1,4-2-3-1,3,2,6,False,False,,,1950,Semi-Final
+63,4-1-4-1,5-3-2,4,1,6,False,False,,,1954,Group Stage
+64,4-3-3,3-4-3,1,4,6,False,False,,,1954,Group Stage
+65,3-5-2,5-3-2,3,7,6,False,False,,,1954,Group Stage
+66,4-2-3-1,4-1-4-1,0,1,6,False,False,,,1954,Group Stage
+67,3-5-2,3-4-3,4,5,6,False,False,,,1954,Group Stage
+68,4-3-2-1,4-1-4-1,2,4,6,False,False,,,1954,Group Stage
+69,4-2-3-1,3-5-2,1,3,6,False,False,,,1954,Group Stage
+70,5-3-2,4-4-2,2,5,6,False,False,,,1954,Group Stage
+71,4-3-2-1,4-4-2,5,4,6,False,False,,,1954,Group Stage
+72,4-3-2-1,4-3-3,1,4,6,False,False,,,1954,Group Stage
+73,3-5-2,5-3-2,3,5,6,False,False,,,1954,Group Stage
+74,4-3-3,5-3-2,2,2,6,False,False,,,1954,Group Stage
+75,4-2-3-1,3-5-2,5,4,6,False,False,,,1954,Group Stage
+76,4-3-3,4-3-2-1,0,3,6,False,False,,,1954,Group Stage
+77,4-3-2-1,4-1-4-1,2,3,6,False,False,,,1954,Group Stage
+78,4-1-4-1,5-3-2,3,1,6,False,False,,,1954,Group Stage
+79,4-1-4-1,4-1-4-1,1,2,6,False,False,,,1954,Group Stage
+80,4-2-3-1,3-5-2,4,5,6,False,False,,,1954,Group Stage
+81,4-3-2-1,4-3-3,0,2,6,False,False,,,1954,Group Stage
+82,3-4-3,3-4-3,2,6,6,False,False,,,1954,Group Stage
+83,3-5-2,5-3-2,4,3,6,False,False,,,1954,Group Stage
+84,4-3-2-1,3-4-3,2,5,6,False,False,,,1954,Group Stage
+85,4-4-2,4-1-4-1,0,4,6,False,False,,,1954,Group Stage
+86,5-3-2,4-3-2-1,1,6,6,False,False,,,1954,Group Stage
+87,4-3-3,4-3-3,7,4,6,True,False,,,1954,Round of 16
+88,4-1-4-1,4-4-2,3,2,6,False,False,,,1954,Round of 16
+89,4-3-2-1,4-4-2,1,2,6,False,False,,,1954,Round of 16
+90,4-1-4-1,3-4-3,5,3,6,False,False,,,1954,Round of 16
+91,5-3-2,4-3-3,1,3,6,False,False,,,1954,Quarter-Final
+92,4-1-4-1,4-4-2,3,4,6,False,False,,,1954,Quarter-Final
+93,4-1-4-1,3-4-3,1,1,6,False,False,,,1954,Semi-Final
+94,4-4-2,4-3-2-1,2,3,6,False,False,,,1958,Group Stage
+95,4-4-2,3-5-2,0,3,6,False,False,,,1958,Group Stage
+96,3-4-3,4-3-3,3,4,6,False,False,,,1958,Group Stage
+97,4-3-3,4-2-3-1,2,5,6,False,False,,,1958,Group Stage
+98,4-2-3-1,3-4-3,3,6,6,False,False,,,1958,Group Stage
+99,4-1-4-1,4-1-4-1,3,4,6,False,False,,,1958,Group Stage
+100,4-1-4-1,4-2-3-1,3,1,6,False,False,,,1958,Group Stage
+101,4-2-3-1,4-3-3,3,6,6,False,False,,,1958,Group Stage
+102,4-2-3-1,3-5-2,5,3,6,False,False,,,1958,Group Stage
+103,4-3-2-1,4-4-2,2,2,6,False,False,,,1958,Group Stage
+104,3-4-3,3-5-2,0,5,6,False,False,,,1958,Group Stage
+105,4-1-4-1,5-3-2,1,6,6,False,False,,,1958,Group Stage
+106,4-4-2,3-5-2,2,4,6,False,False,,,1958,Group Stage
+107,4-1-4-1,3-4-3,1,3,6,False,False,,,1958,Group Stage
+108,4-3-3,4-4-2,2,2,6,False,False,,,1958,Group Stage
+109,4-2-3-1,3-4-3,2,2,6,False,False,,,1958,Group Stage
+110,3-5-2,4-2-3-1,1,4,6,False,False,,,1958,Group Stage
+111,5-3-2,4-1-4-1,2,3,6,False,False,,,1958,Group Stage
+112,3-5-2,3-4-3,1,7,6,False,False,,,1958,Group Stage
+113,4-2-3-1,5-3-2,1,3,6,False,False,,,1958,Group Stage
+114,3-5-2,4-3-2-1,3,5,6,False,False,,,1958,Group Stage
+115,4-4-2,4-4-2,1,4,6,False,False,,,1958,Group Stage
+116,5-3-2,3-4-3,2,3,6,False,False,,,1958,Group Stage
+117,3-4-3,3-4-3,1,4,6,False,False,,,1958,Group Stage
+118,4-3-3,4-4-2,3,4,6,False,False,,,1958,Round of 16
+119,3-5-2,3-4-3,2,4,6,True,True,4.0,4.0,1958,Round of 16
+120,4-3-2-1,4-2-3-1,3,2,6,False,False,,,1958,Round of 16
+121,3-5-2,4-2-3-1,3,2,6,False,False,,,1958,Round of 16
+122,4-2-3-1,4-3-3,3,3,6,False,False,,,1958,Quarter-Final
+123,5-3-2,3-5-2,4,7,6,False,False,,,1958,Quarter-Final
+124,4-4-2,5-3-2,1,1,6,False,False,,,1958,Semi-Final
+125,4-3-3,4-3-2-1,2,0,6,False,False,,,1962,Group Stage
+126,5-3-2,4-4-2,3,5,6,False,False,,,1962,Group Stage
+127,3-4-3,3-4-3,3,4,6,False,False,,,1962,Group Stage
+128,4-4-2,4-2-3-1,5,2,6,False,False,,,1962,Group Stage
+129,4-3-3,4-2-3-1,4,1,6,False,False,,,1962,Group Stage
+130,5-3-2,5-3-2,0,3,6,False,False,,,1962,Group Stage
+131,4-3-2-1,3-4-3,2,6,6,False,False,,,1962,Group Stage
+132,4-4-2,4-3-3,2,3,6,False,False,,,1962,Group Stage
+133,4-1-4-1,5-3-2,1,2,6,False,False,,,1962,Group Stage
+134,3-4-3,3-5-2,1,2,6,False,False,,,1962,Group Stage
+135,5-3-2,4-1-4-1,2,3,6,False,False,,,1962,Group Stage
+136,3-4-3,3-5-2,1,5,6,False,False,,,1962,Group Stage
+137,4-1-4-1,3-4-3,4,6,6,False,False,,,1962,Group Stage
+138,5-3-2,3-4-3,0,4,6,False,False,,,1962,Group Stage
+139,4-4-2,5-3-2,2,4,6,False,False,,,1962,Group Stage
+140,3-5-2,4-4-2,2,2,6,False,False,,,1962,Group Stage
+141,4-3-3,4-3-3,0,4,6,False,False,,,1962,Group Stage
+142,4-2-3-1,4-4-2,1,1,6,False,False,,,1962,Group Stage
+143,4-3-3,4-3-3,3,3,6,False,False,,,1962,Group Stage
+144,3-5-2,4-4-2,2,5,6,False,False,,,1962,Group Stage
+145,4-1-4-1,4-3-2-1,3,6,6,False,False,,,1962,Group Stage
+146,4-1-4-1,3-5-2,0,3,6,False,False,,,1962,Group Stage
+147,4-2-3-1,4-3-3,0,8,6,False,False,,,1962,Group Stage
+148,4-2-3-1,4-1-4-1,3,3,6,False,False,,,1962,Group Stage
+149,4-4-2,3-5-2,1,2,6,False,False,,,1962,Round of 16
+150,4-2-3-1,3-5-2,5,1,6,False,False,,,1962,Round of 16
+151,4-1-4-1,4-4-2,3,2,6,False,False,,,1962,Round of 16
+152,3-5-2,3-4-3,2,3,6,True,True,5.0,4.0,1962,Round of 16
+153,4-3-2-1,4-3-2-1,3,6,6,False,False,,,1962,Quarter-Final
+154,4-1-4-1,3-5-2,5,2,6,True,False,,,1962,Quarter-Final
+155,4-3-2-1,3-4-3,3,2,6,False,False,,,1962,Semi-Final
+156,4-3-2-1,4-3-2-1,3,2,6,False,False,,,1966,Group Stage
+157,4-3-3,4-4-2,0,2,6,False,False,,,1966,Group Stage
+158,4-1-4-1,5-3-2,4,3,6,False,False,,,1966,Group Stage
+159,4-4-2,3-4-3,3,1,6,False,False,,,1966,Group Stage
+160,4-3-2-1,5-3-2,2,4,6,False,False,,,1966,Group Stage
+161,4-3-2-1,3-5-2,2,4,6,False,False,,,1966,Group Stage
+162,3-4-3,4-3-2-1,4,3,6,False,False,,,1966,Group Stage
+163,3-4-3,3-5-2,3,2,6,False,False,,,1966,Group Stage
+164,4-3-2-1,3-4-3,2,4,6,False,False,,,1966,Group Stage
+165,4-4-2,3-4-3,0,3,6,False,False,,,1966,Group Stage
+166,4-3-3,3-5-2,2,5,6,False,False,,,1966,Group Stage
+167,3-4-3,3-4-3,3,3,6,False,False,,,1966,Group Stage
+168,4-1-4-1,4-4-2,3,5,6,False,False,,,1966,Group Stage
+169,4-3-3,4-3-2-1,0,2,6,False,False,,,1966,Group Stage
+170,5-3-2,4-1-4-1,5,0,6,False,False,,,1966,Group Stage
+171,4-3-3,4-3-2-1,2,2,6,False,False,,,1966,Group Stage
+172,4-3-3,4-3-2-1,1,2,6,False,False,,,1966,Group Stage
+173,4-3-2-1,4-3-2-1,3,3,6,False,False,,,1966,Group Stage
+174,4-3-2-1,4-3-3,0,3,6,False,False,,,1966,Group Stage
+175,4-2-3-1,5-3-2,2,1,6,False,False,,,1966,Group Stage
+176,4-3-2-1,4-1-4-1,5,5,6,False,False,,,1966,Group Stage
+177,4-2-3-1,4-2-3-1,2,3,6,False,False,,,1966,Group Stage
+178,4-1-4-1,4-4-2,6,2,6,False,False,,,1966,Group Stage
+179,4-1-4-1,4-2-3-1,2,1,6,False,False,,,1966,Group Stage
+180,5-3-2,4-1-4-1,2,1,6,False,False,,,1966,Round of 16
+181,4-4-2,3-5-2,2,3,6,False,False,,,1966,Round of 16
+182,4-1-4-1,4-3-2-1,4,3,6,False,False,,,1966,Round of 16
+183,4-2-3-1,4-3-2-1,4,1,6,False,False,,,1966,Round of 16
+184,4-4-2,3-5-2,3,4,6,False,False,,,1966,Quarter-Final
+185,4-3-2-1,4-3-3,3,2,6,True,False,,,1966,Quarter-Final
+186,4-3-2-1,4-3-2-1,1,1,6,False,False,,,1966,Semi-Final
+187,3-5-2,4-1-4-1,2,4,6,False,False,,,1970,Group Stage
+188,4-3-2-1,4-1-4-1,4,5,6,False,False,,,1970,Group Stage
+189,3-5-2,4-3-3,0,1,6,False,False,,,1970,Group Stage
+190,5-3-2,4-3-2-1,2,0,6,False,False,,,1970,Group Stage
+191,5-3-2,4-4-2,5,4,6,False,False,,,1970,Group Stage
+192,4-3-3,4-2-3-1,3,3,6,False,False,,,1970,Group Stage
+193,4-1-4-1,4-4-2,1,6,6,False,False,,,1970,Group Stage
+194,4-1-4-1,3-5-2,2,4,6,False,False,,,1970,Group Stage
+195,4-4-2,3-4-3,5,2,6,False,False,,,1970,Group Stage
+196,5-3-2,4-1-4-1,3,4,6,False,False,,,1970,Group Stage
+197,3-4-3,3-4-3,2,4,6,False,False,,,1970,Group Stage
+198,5-3-2,4-3-2-1,3,2,6,False,False,,,1970,Group Stage
+199,3-5-2,3-4-3,2,1,6,False,False,,,1970,Group Stage
+200,4-2-3-1,3-4-3,4,2,6,False,False,,,1970,Group Stage
+201,4-3-3,3-4-3,3,1,6,False,False,,,1970,Group Stage
+202,4-4-2,4-1-4-1,4,3,6,False,False,,,1970,Group Stage
+203,3-4-3,3-4-3,3,4,6,False,False,,,1970,Group Stage
+204,4-4-2,4-4-2,3,4,6,False,False,,,1970,Group Stage
+205,3-5-2,4-3-3,4,3,6,False,False,,,1970,Group Stage
+206,4-1-4-1,4-3-3,3,0,6,False,False,,,1970,Group Stage
+207,4-1-4-1,4-2-3-1,2,8,6,False,False,,,1970,Group Stage
+208,3-4-3,3-5-2,4,3,6,False,False,,,1970,Group Stage
+209,4-3-2-1,4-1-4-1,3,4,6,False,False,,,1970,Group Stage
+210,4-1-4-1,4-4-2,2,1,6,False,False,,,1970,Group Stage
+211,5-3-2,4-4-2,3,5,6,False,False,,,1970,Round of 16
+212,3-4-3,4-1-4-1,1,5,6,False,False,,,1970,Round of 16
+213,4-1-4-1,3-4-3,3,0,6,False,False,,,1970,Round of 16
+214,4-2-3-1,4-3-2-1,0,2,6,True,True,3.0,3.0,1970,Round of 16
+215,3-5-2,3-5-2,3,3,6,False,False,,,1970,Quarter-Final
+216,4-1-4-1,4-2-3-1,1,1,6,False,False,,,1970,Quarter-Final
+217,3-5-2,3-4-3,1,1,6,False,False,,,1970,Semi-Final
+218,5-3-2,4-3-2-1,2,3,6,False,False,,,1974,Group Stage
+219,3-4-3,4-3-3,0,4,6,False,False,,,1974,Group Stage
+220,4-4-2,4-4-2,6,5,6,False,False,,,1974,Group Stage
+221,4-4-2,4-2-3-1,5,3,6,False,False,,,1974,Group Stage
+222,3-4-3,4-4-2,4,2,6,False,False,,,1974,Group Stage
+223,3-4-3,4-3-2-1,0,5,6,False,False,,,1974,Group Stage
+224,3-4-3,4-3-3,3,3,6,False,False,,,1974,Group Stage
+225,4-4-2,4-2-3-1,1,4,6,False,False,,,1974,Group Stage
+226,4-2-3-1,5-3-2,0,2,6,False,False,,,1974,Group Stage
+227,4-3-3,4-3-3,2,4,6,False,False,,,1974,Group Stage
+228,4-2-3-1,4-4-2,3,5,6,False,False,,,1974,Group Stage
+229,5-3-2,3-4-3,1,4,6,False,False,,,1974,Group Stage
+230,4-3-2-1,4-1-4-1,1,4,6,False,False,,,1974,Group Stage
+231,4-4-2,4-1-4-1,2,1,6,False,False,,,1974,Group Stage
+232,4-1-4-1,4-4-2,1,0,6,False,False,,,1974,Group Stage
+233,4-3-3,4-2-3-1,3,4,6,False,False,,,1974,Group Stage
+234,3-5-2,4-3-3,2,4,6,False,False,,,1974,Group Stage
+235,4-1-4-1,3-4-3,6,3,6,False,False,,,1974,Group Stage
+236,4-4-2,3-5-2,1,3,6,False,False,,,1974,Group Stage
+237,4-2-3-1,4-3-2-1,2,2,6,False,False,,,1974,Group Stage
+238,4-1-4-1,4-2-3-1,3,3,6,False,False,,,1974,Group Stage
+239,3-5-2,4-2-3-1,1,5,6,False,False,,,1974,Group Stage
+240,5-3-2,4-1-4-1,1,3,6,False,False,,,1974,Group Stage
+241,4-3-2-1,3-5-2,3,2,6,False,False,,,1974,Group Stage
+242,4-3-3,5-3-2,2,4,6,True,True,5.0,4.0,1974,Round of 16
+243,4-2-3-1,4-3-3,4,4,6,False,False,,,1974,Round of 16
+244,4-3-2-1,4-1-4-1,1,5,6,False,False,,,1974,Round of 16
+245,4-2-3-1,4-4-2,5,2,6,False,False,,,1974,Round of 16
+246,4-1-4-1,3-4-3,1,2,6,False,False,,,1974,Quarter-Final
+247,5-3-2,3-5-2,2,3,6,True,True,4.0,5.0,1974,Quarter-Final
+248,5-3-2,4-1-4-1,1,1,6,False,False,,,1974,Semi-Final
+249,5-3-2,3-5-2,2,6,6,False,False,,,1978,Group Stage
+250,3-4-3,4-3-2-1,4,2,6,False,False,,,1978,Group Stage
+251,3-5-2,4-3-2-1,3,2,6,False,False,,,1978,Group Stage
+252,4-2-3-1,4-3-3,1,4,6,False,False,,,1978,Group Stage
+253,4-3-3,4-4-2,2,3,6,False,False,,,1978,Group Stage
+254,4-3-2-1,4-3-2-1,1,4,6,False,False,,,1978,Group Stage
+255,3-4-3,4-4-2,2,5,6,False,False,,,1978,Group Stage
+256,4-3-3,4-3-2-1,1,3,6,False,False,,,1978,Group Stage
+257,4-3-2-1,4-2-3-1,5,2,6,False,False,,,1978,Group Stage
+258,3-4-3,3-4-3,2,5,6,False,False,,,1978,Group Stage
+259,3-4-3,4-3-2-1,3,3,6,False,False,,,1978,Group Stage
+260,5-3-2,4-1-4-1,1,5,6,False,False,,,1978,Group Stage
+261,4-4-2,4-3-2-1,1,7,6,False,False,,,1978,Group Stage
+262,4-3-2-1,3-4-3,4,3,6,False,False,,,1978,Group Stage
+263,4-3-2-1,3-4-3,4,1,6,False,False,,,1978,Group Stage
+264,4-2-3-1,4-4-2,3,2,6,False,False,,,1978,Group Stage
+265,4-3-3,4-3-3,5,5,6,False,False,,,1978,Group Stage
+266,4-2-3-1,4-1-4-1,3,2,6,False,False,,,1978,Group Stage
+267,4-1-4-1,4-4-2,2,7,6,False,False,,,1978,Group Stage
+268,5-3-2,3-5-2,0,4,6,False,False,,,1978,Group Stage
+269,3-4-3,4-3-2-1,3,5,6,False,False,,,1978,Group Stage
+270,5-3-2,4-3-3,4,4,6,False,False,,,1978,Group Stage
+271,4-3-3,3-5-2,1,0,6,False,False,,,1978,Group Stage
+272,4-4-2,5-3-2,1,3,6,False,False,,,1978,Group Stage
+273,4-1-4-1,4-4-2,4,4,6,False,False,,,1978,Round of 16
+274,4-2-3-1,3-5-2,5,4,6,False,False,,,1978,Round of 16
+275,3-5-2,4-2-3-1,2,1,6,True,True,3.0,3.0,1978,Round of 16
+276,4-3-3,4-2-3-1,3,4,6,True,False,,,1978,Round of 16
+277,5-3-2,4-2-3-1,3,3,6,False,False,,,1978,Quarter-Final
+278,4-3-3,3-5-2,2,4,6,False,False,,,1978,Quarter-Final
+279,3-5-2,4-4-2,2,3,6,False,False,,,1978,Semi-Final
+280,4-4-2,4-2-3-1,1,3,6,False,False,,,1982,Group Stage
+281,4-3-2-1,4-3-2-1,5,4,6,False,False,,,1982,Group Stage
+282,4-3-3,5-3-2,2,7,6,False,False,,,1982,Group Stage
+283,4-2-3-1,3-5-2,1,3,6,False,False,,,1982,Group Stage
+284,4-3-2-1,4-1-4-1,3,4,6,False,False,,,1982,Group Stage
+285,3-4-3,4-1-4-1,5,1,6,False,False,,,1982,Group Stage
+286,3-4-3,4-3-2-1,4,4,6,False,False,,,1982,Group Stage
+287,4-1-4-1,4-3-2-1,2,1,6,False,False,,,1982,Group Stage
+288,4-3-3,4-4-2,1,2,6,False,False,,,1982,Group Stage
+289,3-5-2,4-3-2-1,2,2,6,False,False,,,1982,Group Stage
+290,3-4-3,4-2-3-1,4,3,6,False,False,,,1982,Group Stage
+291,4-3-2-1,4-3-3,2,5,6,False,False,,,1982,Group Stage
+292,5-3-2,4-3-3,2,2,6,False,False,,,1982,Group Stage
+293,4-3-2-1,3-4-3,4,2,6,False,False,,,1982,Group Stage
+294,5-3-2,4-1-4-1,0,2,6,False,False,,,1982,Group Stage
+295,4-3-2-1,4-1-4-1,2,1,6,False,False,,,1982,Group Stage
+296,4-2-3-1,3-5-2,2,5,6,False,False,,,1982,Group Stage
+297,3-4-3,4-1-4-1,0,4,6,False,False,,,1982,Group Stage
+298,3-4-3,4-3-3,1,2,6,False,False,,,1982,Group Stage
+299,4-1-4-1,5-3-2,2,1,6,False,False,,,1982,Group Stage
+300,4-3-2-1,5-3-2,3,3,6,False,False,,,1982,Group Stage
+301,4-4-2,4-2-3-1,0,2,6,False,False,,,1982,Group Stage
+302,5-3-2,5-3-2,6,2,6,False,False,,,1982,Group Stage
+303,3-4-3,3-4-3,2,2,6,False,False,,,1982,Group Stage
+304,3-4-3,5-3-2,3,2,6,False,False,,,1982,Group Stage
+305,3-5-2,5-3-2,3,3,6,False,False,,,1982,Group Stage
+306,3-4-3,3-4-3,3,1,6,False,False,,,1982,Group Stage
+307,4-3-3,4-1-4-1,1,2,6,False,False,,,1982,Group Stage
+308,5-3-2,4-3-3,1,2,6,False,False,,,1982,Group Stage
+309,4-4-2,4-1-4-1,4,3,6,False,False,,,1982,Group Stage
+310,3-4-3,4-4-2,3,3,6,False,False,,,1982,Group Stage
+311,4-2-3-1,4-1-4-1,4,5,6,False,False,,,1982,Group Stage
+312,3-5-2,4-1-4-1,2,2,6,False,False,,,1982,Group Stage
+313,3-4-3,4-3-2-1,1,2,6,False,False,,,1982,Group Stage
+314,4-4-2,5-3-2,2,5,6,False,False,,,1982,Group Stage
+315,4-4-2,4-1-4-1,2,1,6,False,False,,,1982,Group Stage
+316,4-2-3-1,4-1-4-1,1,2,6,False,False,,,1982,Round of 16
+317,4-1-4-1,4-4-2,2,2,6,True,True,3.0,4.0,1982,Round of 16
+318,3-5-2,4-4-2,3,1,6,False,False,,,1982,Round of 16
+319,3-4-3,3-5-2,5,1,6,False,False,,,1982,Round of 16
+320,5-3-2,3-5-2,5,5,6,False,False,,,1982,Round of 16
+321,5-3-2,4-4-2,0,2,6,True,True,5.0,4.0,1982,Round of 16
+322,4-2-3-1,3-5-2,3,2,6,False,False,,,1982,Quarter-Final
+323,3-4-3,4-2-3-1,4,6,6,False,False,,,1982,Quarter-Final
+324,4-3-2-1,4-1-4-1,3,5,6,True,False,,,1982,Quarter-Final
+325,3-4-3,4-4-2,3,2,6,False,False,,,1982,Semi-Final
+326,4-3-2-1,4-3-3,0,2,6,False,False,,,1986,Group Stage
+327,3-5-2,4-2-3-1,1,3,6,False,False,,,1986,Group Stage
+328,3-4-3,3-4-3,1,1,6,False,False,,,1986,Group Stage
+329,4-4-2,3-5-2,3,7,6,False,False,,,1986,Group Stage
+330,4-3-2-1,5-3-2,2,2,6,False,False,,,1986,Group Stage
+331,3-4-3,4-3-3,2,3,6,False,False,,,1986,Group Stage
+332,4-3-3,4-2-3-1,5,2,6,False,False,,,1986,Group Stage
+333,3-5-2,4-3-3,5,4,6,False,False,,,1986,Group Stage
+334,3-4-3,3-4-3,3,1,6,False,False,,,1986,Group Stage
+335,4-4-2,4-1-4-1,3,3,6,False,False,,,1986,Group Stage
+336,3-4-3,4-1-4-1,2,4,6,False,False,,,1986,Group Stage
+337,4-1-4-1,4-4-2,2,4,6,False,False,,,1986,Group Stage
+338,4-3-2-1,5-3-2,2,1,6,False,False,,,1986,Group Stage
+339,5-3-2,4-3-2-1,0,1,6,False,False,,,1986,Group Stage
+340,3-4-3,4-4-2,3,4,6,False,False,,,1986,Group Stage
+341,3-5-2,4-3-3,4,1,6,False,False,,,1986,Group Stage
+342,4-3-3,3-5-2,1,2,6,False,False,,,1986,Group Stage
+343,3-5-2,4-3-3,0,3,6,False,False,,,1986,Group Stage
+344,4-4-2,4-3-3,3,2,6,False,False,,,1986,Group Stage
+345,4-1-4-1,4-1-4-1,1,1,6,False,False,,,1986,Group Stage
+346,3-4-3,5-3-2,3,3,6,False,False,,,1986,Group Stage
+347,3-4-3,4-3-2-1,4,2,6,False,False,,,1986,Group Stage
+348,4-3-3,4-2-3-1,2,6,6,False,False,,,1986,Group Stage
+349,5-3-2,3-5-2,1,5,6,False,False,,,1986,Group Stage
+350,3-5-2,4-4-2,1,4,6,False,False,,,1986,Group Stage
+351,5-3-2,4-1-4-1,1,2,6,False,False,,,1986,Group Stage
+352,4-1-4-1,4-3-2-1,1,2,6,False,False,,,1986,Group Stage
+353,4-3-3,3-4-3,2,5,6,False,False,,,1986,Group Stage
+354,4-2-3-1,5-3-2,3,4,6,False,False,,,1986,Group Stage
+355,3-5-2,4-3-3,3,4,6,False,False,,,1986,Group Stage
+356,5-3-2,4-4-2,2,2,6,False,False,,,1986,Group Stage
+357,4-2-3-1,4-4-2,4,4,6,False,False,,,1986,Group Stage
+358,5-3-2,5-3-2,2,5,6,False,False,,,1986,Group Stage
+359,4-2-3-1,4-1-4-1,3,5,6,False,False,,,1986,Group Stage
+360,4-4-2,4-3-2-1,4,4,6,False,False,,,1986,Group Stage
+361,3-4-3,4-3-2-1,2,1,6,False,False,,,1986,Group Stage
+362,4-3-3,4-4-2,4,7,6,False,False,,,1986,Round of 16
+363,4-4-2,4-3-3,2,3,6,False,False,,,1986,Round of 16
+364,4-1-4-1,4-4-2,1,2,6,True,False,,,1986,Round of 16
+365,4-3-3,4-3-3,4,3,6,False,False,,,1986,Round of 16
+366,4-3-3,4-3-2-1,2,3,6,False,False,,,1986,Round of 16
+367,4-4-2,4-3-2-1,1,4,6,False,False,,,1986,Round of 16
+368,4-2-3-1,4-3-2-1,3,4,6,True,False,,,1986,Quarter-Final
+369,4-3-2-1,4-3-2-1,3,2,6,False,False,,,1986,Quarter-Final
+370,4-3-2-1,4-3-3,2,4,6,False,False,,,1986,Quarter-Final
+371,4-2-3-1,4-2-3-1,2,2,6,True,True,3.0,3.0,1986,Semi-Final
+372,5-3-2,4-3-3,1,3,6,False,False,,,1990,Group Stage
+373,4-3-2-1,3-4-3,2,1,6,False,False,,,1990,Group Stage
+374,4-4-2,4-3-2-1,2,3,6,False,False,,,1990,Group Stage
+375,3-5-2,5-3-2,4,3,6,False,False,,,1990,Group Stage
+376,3-4-3,4-4-2,1,4,6,False,False,,,1990,Group Stage
+377,3-4-3,3-4-3,3,4,6,False,False,,,1990,Group Stage
+378,4-3-2-1,5-3-2,2,1,6,False,False,,,1990,Group Stage
+379,4-4-2,4-3-3,2,2,6,False,False,,,1990,Group Stage
+380,3-5-2,4-3-3,2,3,6,False,False,,,1990,Group Stage
+381,4-1-4-1,4-1-4-1,1,4,6,False,False,,,1990,Group Stage
+382,4-3-3,3-4-3,1,1,6,False,False,,,1990,Group Stage
+383,3-5-2,3-4-3,4,3,6,False,False,,,1990,Group Stage
+384,4-2-3-1,3-4-3,1,2,6,False,False,,,1990,Group Stage
+385,4-2-3-1,3-5-2,5,2,6,False,False,,,1990,Group Stage
+386,3-5-2,4-2-3-1,1,4,6,False,False,,,1990,Group Stage
+387,3-5-2,5-3-2,2,5,6,False,False,,,1990,Group Stage
+388,4-4-2,4-1-4-1,3,1,6,False,False,,,1990,Group Stage
+389,4-4-2,4-4-2,4,6,6,False,False,,,1990,Group Stage
+390,4-3-3,3-4-3,3,2,6,False,False,,,1990,Group Stage
+391,4-2-3-1,4-1-4-1,4,4,6,False,False,,,1990,Group Stage
+392,4-3-3,5-3-2,1,7,6,False,False,,,1990,Group Stage
+393,3-5-2,3-4-3,1,4,6,False,False,,,1990,Group Stage
+394,3-4-3,3-4-3,1,2,6,False,False,,,1990,Group Stage
+395,5-3-2,5-3-2,6,2,6,False,False,,,1990,Group Stage
+396,4-1-4-1,4-1-4-1,4,3,6,False,False,,,1990,Group Stage
+397,3-5-2,4-3-3,1,5,6,False,False,,,1990,Group Stage
+398,4-3-3,4-3-3,2,4,6,False,False,,,1990,Group Stage
+399,3-5-2,4-2-3-1,2,2,6,False,False,,,1990,Group Stage
+400,4-3-3,4-2-3-1,3,4,6,False,False,,,1990,Group Stage
+401,4-3-3,3-4-3,3,1,6,False,False,,,1990,Group Stage
+402,4-4-2,4-3-2-1,0,1,6,False,False,,,1990,Group Stage
+403,4-3-3,3-5-2,1,3,6,False,False,,,1990,Group Stage
+404,3-4-3,4-4-2,5,6,6,False,False,,,1990,Group Stage
+405,5-3-2,5-3-2,1,2,6,False,False,,,1990,Group Stage
+406,4-2-3-1,4-3-2-1,3,2,6,False,False,,,1990,Group Stage
+407,3-4-3,5-3-2,8,4,6,False,False,,,1990,Group Stage
+408,4-3-2-1,4-2-3-1,3,3,6,False,False,,,1990,Round of 16
+409,4-3-2-1,3-4-3,3,2,6,False,False,,,1990,Round of 16
+410,3-5-2,4-3-2-1,3,2,6,False,False,,,1990,Round of 16
+411,5-3-2,5-3-2,3,5,6,False,False,,,1990,Round of 16
+412,3-4-3,4-3-3,3,4,6,False,False,,,1990,Round of 16
+413,5-3-2,3-5-2,0,3,6,True,True,4.0,3.0,1990,Round of 16
+414,4-2-3-1,4-2-3-1,2,2,6,True,True,5.0,3.0,1990,Quarter-Final
+415,4-3-2-1,4-3-3,4,6,6,False,False,,,1990,Quarter-Final
+416,4-3-3,4-1-4-1,3,3,6,False,False,,,1990,Quarter-Final
+417,4-3-3,4-3-2-1,1,3,6,False,False,,,1990,Semi-Final
+418,3-5-2,4-3-2-1,5,1,6,False,False,,,1994,Group Stage
+419,4-2-3-1,5-3-2,3,4,6,False,False,,,1994,Group Stage
+420,4-1-4-1,4-1-4-1,0,3,6,False,False,,,1994,Group Stage
+421,5-3-2,4-3-2-1,2,4,6,False,False,,,1994,Group Stage
+422,4-4-2,4-2-3-1,2,6,6,False,False,,,1994,Group Stage
+423,4-3-2-1,3-4-3,1,1,6,False,False,,,1994,Group Stage
+424,4-4-2,4-4-2,2,2,6,False,False,,,1994,Group Stage
+425,3-4-3,4-4-2,2,3,6,False,False,,,1994,Group Stage
+426,4-4-2,5-3-2,0,0,6,False,False,,,1994,Group Stage
+427,4-1-4-1,5-3-2,4,3,6,False,False,,,1994,Group Stage
+428,3-5-2,4-2-3-1,5,2,6,False,False,,,1994,Group Stage
+429,4-2-3-1,4-4-2,3,1,6,False,False,,,1994,Group Stage
+430,4-4-2,4-3-2-1,2,1,6,False,False,,,1994,Group Stage
+431,4-3-2-1,4-3-3,1,2,6,False,False,,,1994,Group Stage
+432,4-3-3,3-4-3,2,1,6,False,False,,,1994,Group Stage
+433,4-3-3,4-3-2-1,4,3,6,False,False,,,1994,Group Stage
+434,4-3-3,3-4-3,3,5,6,False,False,,,1994,Group Stage
+435,4-4-2,4-4-2,2,4,6,False,False,,,1994,Group Stage
+436,4-3-3,4-3-3,2,3,6,False,False,,,1994,Group Stage
+437,3-5-2,4-4-2,2,4,6,False,False,,,1994,Group Stage
+438,4-3-3,4-3-2-1,5,1,6,False,False,,,1994,Group Stage
+439,4-1-4-1,4-3-3,1,4,6,False,False,,,1994,Group Stage
+440,4-4-2,4-4-2,0,3,6,False,False,,,1994,Group Stage
+441,5-3-2,4-2-3-1,1,2,6,False,False,,,1994,Group Stage
+442,4-3-2-1,4-3-2-1,0,2,6,False,False,,,1994,Group Stage
+443,3-4-3,3-4-3,1,6,6,False,False,,,1994,Group Stage
+444,4-4-2,3-5-2,2,2,6,False,False,,,1994,Group Stage
+445,4-1-4-1,5-3-2,4,4,6,False,False,,,1994,Group Stage
+446,4-4-2,4-2-3-1,2,8,6,False,False,,,1994,Group Stage
+447,4-1-4-1,4-4-2,3,2,6,False,False,,,1994,Group Stage
+448,4-2-3-1,3-5-2,4,8,6,True,True,3.0,4.0,1994,Round of 16
+449,4-3-2-1,3-4-3,4,1,6,True,True,5.0,5.0,1994,Round of 16
+450,4-4-2,5-3-2,3,4,6,False,False,,,1994,Round of 16
+451,3-5-2,4-2-3-1,2,2,6,False,False,,,1994,Round of 16
+452,4-3-3,3-4-3,3,4,6,False,False,,,1994,Round of 16
+453,4-4-2,3-4-3,3,2,6,False,False,,,1994,Quarter-Final
+454,4-3-2-1,4-4-2,2,3,6,True,True,5.0,5.0,1994,Quarter-Final
+455,4-2-3-1,4-2-3-1,1,3,6,False,False,,,1994,Semi-Final
+456,4-1-4-1,3-4-3,3,4,6,False,False,,,1998,Group Stage
+457,4-3-2-1,4-3-3,5,2,6,False,False,,,1998,Group Stage
+458,4-3-3,4-3-3,3,2,6,False,False,,,1998,Group Stage
+459,3-5-2,4-2-3-1,2,2,6,False,False,,,1998,Group Stage
+460,4-4-2,4-1-4-1,3,3,6,False,False,,,1998,Group Stage
+461,4-3-2-1,4-3-2-1,2,0,6,False,False,,,1998,Group Stage
+462,4-3-2-1,4-3-3,0,2,6,False,False,,,1998,Group Stage
+463,4-4-2,4-3-3,4,4,6,False,False,,,1998,Group Stage
+464,5-3-2,4-4-2,2,4,6,False,False,,,1998,Group Stage
+465,4-1-4-1,5-3-2,0,4,6,False,False,,,1998,Group Stage
+466,4-3-2-1,5-3-2,5,5,6,False,False,,,1998,Group Stage
+467,5-3-2,5-3-2,3,5,6,False,False,,,1998,Group Stage
+468,3-5-2,4-3-2-1,1,3,6,False,False,,,1998,Group Stage
+469,4-1-4-1,3-5-2,1,7,6,False,False,,,1998,Group Stage
+470,3-5-2,4-3-3,2,2,6,False,False,,,1998,Group Stage
+471,4-3-2-1,5-3-2,4,4,6,False,False,,,1998,Group Stage
+472,4-1-4-1,4-2-3-1,0,6,6,False,False,,,1998,Group Stage
+473,4-2-3-1,5-3-2,2,2,6,False,False,,,1998,Group Stage
+474,4-3-2-1,4-3-3,3,4,6,False,False,,,1998,Group Stage
+475,5-3-2,5-3-2,2,4,6,False,False,,,1998,Group Stage
+476,4-3-3,4-1-4-1,4,2,6,False,False,,,1998,Group Stage
+477,5-3-2,4-1-4-1,1,2,6,False,False,,,1998,Group Stage
+478,4-3-2-1,4-2-3-1,3,5,6,False,False,,,1998,Group Stage
+479,3-5-2,3-4-3,5,1,6,False,False,,,1998,Group Stage
+480,4-1-4-1,3-5-2,1,6,6,False,False,,,1998,Group Stage
+481,4-3-3,4-3-2-1,4,2,6,False,False,,,1998,Group Stage
+482,4-3-3,4-2-3-1,1,2,6,False,False,,,1998,Group Stage
+483,5-3-2,3-4-3,2,4,6,False,False,,,1998,Group Stage
+484,3-4-3,3-4-3,0,3,6,False,False,,,1998,Group Stage
+485,4-4-2,4-3-2-1,3,3,6,False,False,,,1998,Group Stage
+486,4-3-2-1,4-3-3,3,6,6,False,False,,,1998,Group Stage
+487,3-5-2,4-3-2-1,2,6,6,False,False,,,1998,Group Stage
+488,4-1-4-1,3-5-2,4,3,6,False,False,,,1998,Group Stage
+489,5-3-2,4-1-4-1,3,4,6,False,False,,,1998,Group Stage
+490,4-1-4-1,4-4-2,2,5,6,False,False,,,1998,Group Stage
+491,3-5-2,4-2-3-1,1,1,6,False,False,,,1998,Group Stage
+492,4-3-2-1,4-3-3,3,1,6,False,False,,,1998,Group Stage
+493,3-5-2,4-4-2,2,3,6,False,False,,,1998,Group Stage
+494,4-4-2,4-1-4-1,2,5,6,False,False,,,1998,Group Stage
+495,4-3-3,4-3-3,3,2,6,False,False,,,1998,Group Stage
+496,4-1-4-1,5-3-2,5,4,6,False,False,,,1998,Group Stage
+497,5-3-2,3-4-3,5,1,6,False,False,,,1998,Group Stage
+498,4-3-3,4-3-2-1,1,3,6,False,False,,,1998,Group Stage
+499,5-3-2,3-4-3,2,3,6,False,False,,,1998,Group Stage
+500,4-2-3-1,3-4-3,1,5,6,False,False,,,1998,Group Stage
+501,4-4-2,4-3-3,3,1,6,False,False,,,1998,Group Stage
+502,3-5-2,4-3-2-1,1,3,6,False,False,,,1998,Group Stage
+503,5-3-2,5-3-2,2,4,6,False,False,,,1998,Group Stage
+504,3-5-2,4-3-3,2,3,6,True,True,3.0,3.0,1998,Round of 16
+505,5-3-2,3-5-2,2,3,6,False,False,,,1998,Round of 16
+506,4-2-3-1,4-3-2-1,3,5,6,False,False,,,1998,Round of 16
+507,4-1-4-1,4-3-2-1,5,3,6,False,False,,,1998,Round of 16
+508,4-3-2-1,4-2-3-1,3,2,6,False,False,,,1998,Round of 16
+509,3-4-3,4-3-2-1,1,3,6,False,False,,,1998,Round of 16
+510,4-3-2-1,4-3-3,1,1,6,False,False,,,1998,Round of 16
+511,3-4-3,4-1-4-1,2,1,6,True,True,4.0,3.0,1998,Round of 16
+512,3-5-2,4-3-3,2,7,6,True,True,4.0,4.0,1998,Quarter-Final
+513,3-4-3,4-4-2,4,1,6,True,True,3.0,3.0,1998,Quarter-Final
+514,4-4-2,4-3-3,1,2,6,False,False,,,1998,Quarter-Final
+515,4-2-3-1,5-3-2,2,3,6,True,True,3.0,5.0,1998,Quarter-Final
+516,5-3-2,3-4-3,4,1,6,False,False,,,1998,Semi-Final
+517,4-3-3,4-4-2,4,4,6,False,False,,,1998,Semi-Final
+518,4-4-2,4-4-2,2,4,6,True,True,5.0,3.0,1998,Third Place
+519,3-4-3,5-3-2,2,2,6,False,False,,,2002,Group Stage
+520,4-3-3,4-4-2,1,2,6,False,False,,,2002,Group Stage
+521,4-2-3-1,3-5-2,1,5,6,False,False,,,2002,Group Stage
+522,4-4-2,4-1-4-1,1,4,6,False,False,,,2002,Group Stage
+523,4-1-4-1,4-3-3,3,5,6,False,False,,,2002,Group Stage
+524,3-4-3,3-5-2,1,1,6,False,False,,,2002,Group Stage
+525,4-3-3,3-4-3,2,2,6,False,False,,,2002,Group Stage
+526,4-2-3-1,4-4-2,2,4,6,False,False,,,2002,Group Stage
+527,4-3-3,4-3-3,1,4,6,False,False,,,2002,Group Stage
+528,3-4-3,3-5-2,3,1,6,False,False,,,2002,Group Stage
+529,4-1-4-1,4-1-4-1,2,2,6,False,False,,,2002,Group Stage
+530,3-5-2,4-2-3-1,1,4,6,False,False,,,2002,Group Stage
+531,4-1-4-1,5-3-2,4,2,6,False,False,,,2002,Group Stage
+532,4-1-4-1,5-3-2,4,1,6,False,False,,,2002,Group Stage
+533,5-3-2,4-4-2,0,5,6,False,False,,,2002,Group Stage
+534,4-2-3-1,4-3-2-1,4,1,6,False,False,,,2002,Group Stage
+535,4-3-3,5-3-2,1,5,6,False,False,,,2002,Group Stage
+536,4-4-2,4-1-4-1,1,4,6,False,False,,,2002,Group Stage
+537,4-4-2,4-2-3-1,0,3,6,False,False,,,2002,Group Stage
+538,4-4-2,4-2-3-1,3,5,6,False,False,,,2002,Group Stage
+539,4-3-3,4-1-4-1,2,3,6,False,False,,,2002,Group Stage
+540,4-1-4-1,4-2-3-1,4,2,6,False,False,,,2002,Group Stage
+541,3-5-2,4-2-3-1,0,4,6,False,False,,,2002,Group Stage
+542,4-3-3,4-4-2,0,1,6,False,False,,,2002,Group Stage
+543,4-1-4-1,3-4-3,3,4,6,False,False,,,2002,Group Stage
+544,4-4-2,4-4-2,1,3,6,False,False,,,2002,Group Stage
+545,4-4-2,4-1-4-1,3,5,6,False,False,,,2002,Group Stage
+546,3-5-2,5-3-2,0,7,6,False,False,,,2002,Group Stage
+547,4-3-3,5-3-2,4,2,6,False,False,,,2002,Group Stage
+548,4-1-4-1,4-4-2,1,5,6,False,False,,,2002,Group Stage
+549,4-3-3,4-1-4-1,1,3,6,False,False,,,2002,Group Stage
+550,5-3-2,3-4-3,3,3,6,False,False,,,2002,Group Stage
+551,5-3-2,3-5-2,0,4,6,False,False,,,2002,Group Stage
+552,4-4-2,4-3-3,5,6,6,False,False,,,2002,Group Stage
+553,4-2-3-1,3-4-3,1,5,6,False,False,,,2002,Group Stage
+554,3-5-2,5-3-2,3,6,6,False,False,,,2002,Group Stage
+555,3-4-3,4-3-3,2,3,6,False,False,,,2002,Group Stage
+556,4-3-3,3-4-3,0,2,6,False,False,,,2002,Group Stage
+557,4-2-3-1,4-3-3,0,2,6,False,False,,,2002,Group Stage
+558,4-3-3,4-3-2-1,2,3,6,False,False,,,2002,Group Stage
+559,4-4-2,3-5-2,1,5,6,False,False,,,2002,Group Stage
+560,3-5-2,4-3-3,3,1,6,False,False,,,2002,Group Stage
+561,3-4-3,5-3-2,3,3,6,False,False,,,2002,Round of 16
+562,4-4-2,3-5-2,2,4,6,False,False,,,2002,Round of 16
+563,4-3-3,4-2-3-1,6,6,6,False,False,,,2002,Round of 16
+564,4-3-2-1,4-2-3-1,5,5,6,False,False,,,2002,Round of 16
+565,4-3-3,3-4-3,1,6,6,False,False,,,2002,Round of 16
+566,4-3-2-1,4-3-2-1,1,4,6,True,False,,,2002,Round of 16
+567,4-3-2-1,4-4-2,4,6,6,False,False,,,2002,Round of 16
+568,3-5-2,5-3-2,1,6,6,False,False,,,2002,Quarter-Final
+569,4-1-4-1,3-5-2,4,1,6,False,False,,,2002,Quarter-Final
+570,3-4-3,3-5-2,4,2,6,False,False,,,2002,Quarter-Final
+571,3-4-3,4-2-3-1,3,5,6,False,False,,,2002,Semi-Final
+572,4-3-2-1,5-3-2,3,4,6,False,False,,,2006,Group Stage
+573,4-2-3-1,3-4-3,4,1,6,False,False,,,2006,Group Stage
+574,4-2-3-1,4-2-3-1,4,3,6,False,False,,,2006,Group Stage
+575,3-5-2,4-3-3,0,3,6,False,False,,,2006,Group Stage
+576,3-5-2,4-3-2-1,2,1,6,False,False,,,2006,Group Stage
+577,4-3-2-1,3-4-3,2,3,6,False,False,,,2006,Group Stage
+578,4-1-4-1,4-2-3-1,2,3,6,False,False,,,2006,Group Stage
+579,4-3-3,5-3-2,2,4,6,False,False,,,2006,Group Stage
+580,4-4-2,3-4-3,3,7,6,False,False,,,2006,Group Stage
+581,3-4-3,4-3-2-1,3,2,6,False,False,,,2006,Group Stage
+582,5-3-2,3-5-2,1,2,6,False,False,,,2006,Group Stage
+583,4-1-4-1,3-4-3,1,3,6,False,False,,,2006,Group Stage
+584,3-4-3,4-2-3-1,4,2,6,False,False,,,2006,Group Stage
+585,5-3-2,4-4-2,1,1,6,False,False,,,2006,Group Stage
+586,4-3-3,4-4-2,3,4,6,False,False,,,2006,Group Stage
+587,4-3-2-1,4-3-2-1,0,3,6,False,False,,,2006,Group Stage
+588,4-4-2,3-4-3,2,1,6,False,False,,,2006,Group Stage
+589,3-5-2,4-3-2-1,0,7,6,False,False,,,2006,Group Stage
+590,5-3-2,3-5-2,6,5,6,False,False,,,2006,Group Stage
+591,5-3-2,4-2-3-1,1,4,6,False,False,,,2006,Group Stage
+592,4-3-2-1,4-2-3-1,2,3,6,False,False,,,2006,Group Stage
+593,5-3-2,4-2-3-1,5,3,6,False,False,,,2006,Group Stage
+594,4-4-2,4-3-2-1,1,4,6,False,False,,,2006,Group Stage
+595,5-3-2,4-4-2,3,4,6,False,False,,,2006,Group Stage
+596,4-2-3-1,4-2-3-1,2,0,6,False,False,,,2006,Group Stage
+597,5-3-2,4-3-3,2,0,6,False,False,,,2006,Group Stage
+598,5-3-2,4-2-3-1,4,7,6,False,False,,,2006,Group Stage
+599,4-3-2-1,3-4-3,4,3,6,False,False,,,2006,Group Stage
+600,5-3-2,3-5-2,2,5,6,False,False,,,2006,Group Stage
+601,4-2-3-1,4-1-4-1,3,3,6,False,False,,,2006,Group Stage
+602,5-3-2,3-5-2,3,3,6,False,False,,,2006,Group Stage
+603,3-5-2,3-4-3,4,3,6,False,False,,,2006,Group Stage
+604,4-4-2,3-4-3,1,2,6,False,False,,,2006,Group Stage
+605,3-4-3,4-4-2,8,5,6,False,False,,,2006,Group Stage
+606,4-3-2-1,3-5-2,0,4,6,False,False,,,2006,Group Stage
+607,4-2-3-1,4-3-2-1,1,2,6,False,False,,,2006,Group Stage
+608,5-3-2,4-3-3,1,5,6,False,False,,,2006,Group Stage
+609,4-3-3,4-1-4-1,3,4,6,False,False,,,2006,Group Stage
+610,4-4-2,4-3-2-1,3,7,6,False,False,,,2006,Group Stage
+611,3-5-2,3-4-3,2,4,6,False,False,,,2006,Group Stage
+612,4-2-3-1,4-1-4-1,1,3,6,False,False,,,2006,Group Stage
+613,4-3-2-1,4-1-4-1,3,7,6,False,False,,,2006,Group Stage
+614,4-2-3-1,3-4-3,5,2,6,False,False,,,2006,Round of 16
+615,5-3-2,4-3-2-1,3,3,6,False,False,,,2006,Round of 16
+616,4-4-2,4-3-3,3,3,6,False,False,,,2006,Round of 16
+617,4-3-3,4-3-3,1,3,6,True,False,,,2006,Round of 16
+618,3-5-2,4-2-3-1,4,3,6,True,True,1.0,5.0,2006,Round of 16
+619,4-1-4-1,4-1-4-1,1,6,6,False,False,,,2006,Round of 16
+620,4-1-4-1,4-2-3-1,2,4,6,True,True,5.0,3.0,2006,Round of 16
+621,3-5-2,4-2-3-1,2,2,6,False,False,,,2006,Quarter-Final
+622,4-4-2,4-1-4-1,1,2,6,False,False,,,2006,Quarter-Final
+623,5-3-2,4-2-3-1,4,4,6,False,False,,,2006,Quarter-Final
+624,4-4-2,4-3-3,7,1,6,False,False,,,2006,Semi-Final
+625,5-3-2,3-5-2,2,5,6,False,False,,,2010,Group Stage
+626,4-3-2-1,4-3-2-1,1,2,6,False,False,,,2010,Group Stage
+627,3-4-3,3-4-3,5,6,6,False,False,,,2010,Group Stage
+628,4-3-3,4-3-2-1,1,5,6,False,False,,,2010,Group Stage
+629,4-1-4-1,4-2-3-1,2,5,6,False,False,,,2010,Group Stage
+630,4-2-3-1,3-4-3,3,2,6,False,False,,,2010,Group Stage
+631,4-4-2,5-3-2,1,3,6,False,False,,,2010,Group Stage
+632,4-3-3,3-4-3,2,2,6,False,False,,,2010,Group Stage
+633,4-2-3-1,4-1-4-1,3,3,6,False,False,,,2010,Group Stage
+634,4-2-3-1,4-4-2,3,4,6,False,False,,,2010,Group Stage
+635,4-3-2-1,4-4-2,3,1,6,False,False,,,2010,Group Stage
+636,4-2-3-1,4-1-4-1,2,1,6,False,False,,,2010,Group Stage
+637,4-4-2,5-3-2,1,5,6,False,False,,,2010,Group Stage
+638,4-3-3,4-1-4-1,2,3,6,False,False,,,2010,Group Stage
+639,4-2-3-1,5-3-2,3,3,6,False,False,,,2010,Group Stage
+640,5-3-2,4-1-4-1,2,4,6,False,False,,,2010,Group Stage
+641,4-2-3-1,4-1-4-1,2,1,6,False,False,,,2010,Group Stage
+642,4-3-3,4-4-2,3,7,6,False,False,,,2010,Group Stage
+643,4-3-3,3-5-2,4,3,6,False,False,,,2010,Group Stage
+644,4-4-2,3-4-3,1,5,6,False,False,,,2010,Group Stage
+645,3-4-3,4-4-2,5,2,6,False,False,,,2010,Group Stage
+646,4-3-3,3-4-3,0,2,6,False,False,,,2010,Group Stage
+647,4-1-4-1,5-3-2,2,5,6,False,False,,,2010,Group Stage
+648,5-3-2,3-4-3,3,6,6,False,False,,,2010,Group Stage
+649,4-2-3-1,4-2-3-1,3,4,6,False,False,,,2010,Group Stage
+650,4-4-2,3-5-2,1,3,6,False,False,,,2010,Group Stage
+651,4-4-2,3-5-2,3,0,6,False,False,,,2010,Group Stage
+652,4-1-4-1,5-3-2,0,4,6,False,False,,,2010,Group Stage
+653,3-5-2,3-4-3,4,2,6,False,False,,,2010,Group Stage
+654,3-5-2,3-4-3,6,1,6,False,False,,,2010,Group Stage
+655,5-3-2,4-3-2-1,0,4,6,False,False,,,2010,Group Stage
+656,5-3-2,5-3-2,2,8,6,False,False,,,2010,Group Stage
+657,4-3-2-1,5-3-2,1,3,6,False,False,,,2010,Group Stage
+658,3-5-2,4-4-2,3,1,6,False,False,,,2010,Group Stage
+659,4-3-3,4-4-2,1,3,6,False,False,,,2010,Group Stage
+660,3-5-2,4-3-2-1,2,7,6,False,False,,,2010,Group Stage
+661,4-1-4-1,4-2-3-1,1,3,6,False,False,,,2010,Group Stage
+662,4-4-2,4-4-2,3,7,6,False,False,,,2010,Group Stage
+663,3-5-2,3-5-2,2,3,6,False,False,,,2010,Group Stage
+664,4-2-3-1,4-2-3-1,2,3,6,False,False,,,2010,Group Stage
+665,4-3-2-1,4-3-2-1,5,2,6,False,False,,,2010,Group Stage
+666,4-3-2-1,3-5-2,2,4,6,False,False,,,2010,Group Stage
+667,4-2-3-1,4-2-3-1,2,3,6,True,True,5.0,4.0,2010,Round of 16
+668,4-3-3,4-4-2,4,1,6,True,True,5.0,4.0,2010,Round of 16
+669,4-2-3-1,4-3-2-1,3,6,6,False,False,,,2010,Round of 16
+670,3-4-3,4-2-3-1,1,5,6,True,False,,,2010,Round of 16
+671,4-2-3-1,4-3-3,2,5,6,False,False,,,2010,Round of 16
+672,3-4-3,4-3-2-1,2,3,6,False,False,,,2010,Round of 16
+673,3-5-2,3-5-2,3,1,6,False,False,,,2010,Round of 16
+674,5-3-2,4-3-2-1,2,4,6,False,False,,,2010,Quarter-Final
+675,3-5-2,3-4-3,2,4,6,False,False,,,2010,Quarter-Final
+676,4-3-2-1,4-1-4-1,1,4,6,False,False,,,2010,Quarter-Final
+677,4-3-2-1,4-3-2-1,4,2,6,True,True,4.0,3.0,2010,Semi-Final
+678,3-4-3,3-5-2,3,2,6,False,False,,,2014,Group Stage
+679,3-4-3,5-3-2,0,2,6,False,False,,,2014,Group Stage
+680,4-3-2-1,4-1-4-1,3,2,6,False,False,,,2014,Group Stage
+681,4-1-4-1,4-4-2,0,4,6,False,False,,,2014,Group Stage
+682,3-5-2,4-2-3-1,4,2,6,False,False,,,2014,Group Stage
+683,5-3-2,4-2-3-1,3,0,6,False,False,,,2014,Group Stage
+684,4-3-2-1,4-1-4-1,1,3,6,False,False,,,2014,Group Stage
+685,4-4-2,4-3-2-1,3,0,6,False,False,,,2014,Group Stage
+686,4-3-3,3-5-2,1,1,6,False,False,,,2014,Group Stage
+687,3-5-2,4-2-3-1,7,7,6,False,False,,,2014,Group Stage
+688,3-5-2,4-2-3-1,3,4,6,False,False,,,2014,Group Stage
+689,5-3-2,5-3-2,1,2,6,False,False,,,2014,Group Stage
+690,4-3-3,3-5-2,0,1,6,False,False,,,2014,Group Stage
+691,5-3-2,5-3-2,4,2,6,False,False,,,2014,Group Stage
+692,4-3-3,4-4-2,2,5,6,False,False,,,2014,Group Stage
+693,5-3-2,4-4-2,2,3,6,False,False,,,2014,Group Stage
+694,5-3-2,4-1-4-1,6,5,6,False,False,,,2014,Group Stage
+695,4-2-3-1,4-3-2-1,2,3,6,False,False,,,2014,Group Stage
+696,5-3-2,3-5-2,4,2,6,False,False,,,2014,Group Stage
+697,4-1-4-1,4-2-3-1,1,0,6,False,False,,,2014,Group Stage
+698,4-3-2-1,4-3-3,2,2,6,False,False,,,2014,Group Stage
+699,4-3-2-1,5-3-2,0,3,6,False,False,,,2014,Group Stage
+700,5-3-2,4-2-3-1,2,4,6,False,False,,,2014,Group Stage
+701,4-3-3,5-3-2,4,1,6,False,False,,,2014,Group Stage
+702,3-4-3,5-3-2,1,1,6,False,False,,,2014,Group Stage
+703,4-2-3-1,4-3-2-1,2,3,6,False,False,,,2014,Group Stage
+704,3-5-2,4-4-2,3,3,6,False,False,,,2014,Group Stage
+705,4-3-3,4-1-4-1,3,2,6,False,False,,,2014,Group Stage
+706,4-3-3,4-1-4-1,1,3,6,False,False,,,2014,Group Stage
+707,4-4-2,4-2-3-1,2,4,6,False,False,,,2014,Group Stage
+708,5-3-2,4-2-3-1,2,3,6,False,False,,,2014,Group Stage
+709,4-3-2-1,4-1-4-1,3,2,6,False,False,,,2014,Group Stage
+710,3-4-3,4-2-3-1,2,0,6,False,False,,,2014,Group Stage
+711,4-1-4-1,3-4-3,5,3,6,False,False,,,2014,Group Stage
+712,4-2-3-1,4-4-2,1,5,6,False,False,,,2014,Group Stage
+713,4-3-3,4-2-3-1,0,3,6,False,False,,,2014,Group Stage
+714,4-1-4-1,4-4-2,1,3,6,False,False,,,2014,Group Stage
+715,4-2-3-1,3-4-3,3,1,6,False,False,,,2014,Group Stage
+716,4-2-3-1,4-2-3-1,1,4,6,False,False,,,2014,Group Stage
+717,4-3-3,3-5-2,0,2,6,False,False,,,2014,Group Stage
+718,5-3-2,4-4-2,4,2,6,False,False,,,2014,Group Stage
+719,3-5-2,3-4-3,2,7,6,False,False,,,2014,Group Stage
+720,4-2-3-1,4-3-3,3,5,6,False,False,,,2014,Round of 16
+721,3-5-2,3-5-2,1,3,6,False,False,,,2014,Round of 16
+722,4-2-3-1,3-4-3,3,4,6,False,False,,,2014,Round of 16
+723,5-3-2,3-4-3,3,3,6,False,False,,,2014,Round of 16
+724,3-4-3,4-3-2-1,2,7,6,False,False,,,2014,Round of 16
+725,4-2-3-1,4-4-2,3,4,6,False,False,,,2014,Round of 16
+726,4-1-4-1,4-3-2-1,2,5,6,False,False,,,2014,Round of 16
+727,3-5-2,4-4-2,6,2,6,False,False,,,2014,Quarter-Final
+728,3-5-2,4-1-4-1,1,3,6,False,False,,,2014,Quarter-Final
+729,3-5-2,4-3-3,1,0,6,False,False,,,2014,Quarter-Final
+730,4-3-3,3-4-3,1,1,6,False,False,,,2014,Semi-Final
+731,4-2-3-1,4-3-3,4,5,6,False,False,,,2018,Group Stage
+732,4-3-3,4-1-4-1,4,3,6,False,False,,,2018,Group Stage
+733,5-3-2,4-3-2-1,1,0,6,False,False,,,2018,Group Stage
+734,4-1-4-1,4-1-4-1,1,3,6,False,False,,,2018,Group Stage
+735,3-5-2,3-5-2,0,6,6,False,False,,,2018,Group Stage
+736,4-4-2,3-4-3,5,3,6,False,False,,,2018,Group Stage
+737,4-3-2-1,3-4-3,3,4,6,False,False,,,2018,Group Stage
+738,4-4-2,4-2-3-1,2,1,6,False,False,,,2018,Group Stage
+739,3-4-3,3-5-2,2,2,6,False,False,,,2018,Group Stage
+740,3-5-2,4-3-2-1,2,5,6,False,False,,,2018,Group Stage
+741,4-3-2-1,4-4-2,5,4,6,False,False,,,2018,Group Stage
+742,5-3-2,4-2-3-1,3,5,6,False,False,,,2018,Group Stage
+743,5-3-2,3-5-2,3,3,6,False,False,,,2018,Group Stage
+744,4-3-3,4-4-2,2,5,6,False,False,,,2018,Group Stage
+745,5-3-2,4-1-4-1,3,6,6,False,False,,,2018,Group Stage
+746,4-4-2,5-3-2,3,3,6,False,False,,,2018,Group Stage
+747,4-4-2,3-4-3,4,1,6,False,False,,,2018,Group Stage
+748,3-4-3,4-4-2,1,2,6,False,False,,,2018,Group Stage
+749,3-4-3,4-3-3,5,6,6,False,False,,,2018,Group Stage
+750,4-4-2,4-4-2,2,2,6,False,False,,,2018,Group Stage
+751,3-5-2,5-3-2,1,5,6,False,False,,,2018,Group Stage
+752,4-1-4-1,4-3-3,2,1,6,False,False,,,2018,Group Stage
+753,4-2-3-1,4-3-3,3,4,6,False,False,,,2018,Group Stage
+754,3-4-3,4-4-2,3,5,6,False,False,,,2018,Group Stage
+755,5-3-2,3-4-3,2,1,6,False,False,,,2018,Group Stage
+756,4-2-3-1,3-5-2,2,6,6,False,False,,,2018,Group Stage
+757,4-3-3,3-4-3,2,3,6,False,False,,,2018,Group Stage
+758,4-3-2-1,3-4-3,1,5,6,False,False,,,2018,Group Stage
+759,4-3-2-1,4-4-2,3,5,6,False,False,,,2018,Group Stage
+760,4-4-2,3-5-2,2,4,6,False,False,,,2018,Group Stage
+761,5-3-2,3-5-2,3,4,6,False,False,,,2018,Group Stage
+762,3-5-2,5-3-2,5,3,6,False,False,,,2018,Group Stage
+763,4-3-2-1,4-1-4-1,3,3,6,False,False,,,2018,Group Stage
+764,4-1-4-1,4-3-2-1,2,3,6,False,False,,,2018,Group Stage
+765,3-5-2,5-3-2,1,4,6,False,False,,,2018,Group Stage
+766,4-3-3,4-2-3-1,4,1,6,False,False,,,2018,Group Stage
+767,4-3-3,5-3-2,2,2,6,False,False,,,2018,Group Stage
+768,4-2-3-1,4-4-2,3,3,6,False,False,,,2018,Group Stage
+769,4-2-3-1,4-3-2-1,4,2,6,False,False,,,2018,Group Stage
+770,4-2-3-1,5-3-2,2,2,6,False,False,,,2018,Group Stage
+771,4-3-3,4-2-3-1,5,1,6,False,False,,,2018,Group Stage
+772,4-3-2-1,3-5-2,2,2,6,False,False,,,2018,Group Stage
+773,4-3-3,4-2-3-1,3,4,6,False,False,,,2018,Group Stage
+774,4-2-3-1,4-1-4-1,3,0,6,False,False,,,2018,Group Stage
+775,3-5-2,4-1-4-1,2,2,6,False,False,,,2018,Group Stage
+776,3-5-2,4-4-2,3,4,6,False,False,,,2018,Group Stage
+777,4-3-2-1,4-2-3-1,3,3,6,False,False,,,2018,Group Stage
+778,4-3-3,5-3-2,5,3,6,False,False,,,2018,Group Stage
+779,4-2-3-1,3-5-2,1,3,6,False,False,,,2018,Round of 16
+780,4-2-3-1,4-1-4-1,1,4,6,False,False,,,2018,Round of 16
+781,4-3-2-1,4-3-2-1,3,3,6,False,False,,,2018,Round of 16
+782,5-3-2,4-3-2-1,1,2,6,False,False,,,2018,Round of 16
+783,4-4-2,3-5-2,5,3,6,False,False,,,2018,Round of 16
+784,4-3-2-1,5-3-2,4,1,6,False,False,,,2018,Round of 16
+785,4-1-4-1,4-3-2-1,1,5,6,False,False,,,2018,Round of 16
+786,4-1-4-1,4-2-3-1,3,1,6,True,False,,,2018,Round of 16
+787,5-3-2,4-3-3,4,6,6,False,False,,,2018,Quarter-Final
+788,3-4-3,3-4-3,2,6,6,True,True,3.0,4.0,2018,Quarter-Final
+789,4-4-2,4-3-3,2,5,6,False,False,,,2018,Quarter-Final
+790,4-3-2-1,4-3-3,4,5,6,False,False,,,2018,Quarter-Final
+791,4-3-2-1,4-4-2,1,3,6,False,False,,,2018,Semi-Final
+792,5-3-2,5-3-2,2,1,6,False,False,,,2018,Semi-Final
+793,4-4-2,3-4-3,2,2,6,True,True,5.0,5.0,2018,Third Place
+794,5-3-2,4-1-4-1,1,3,6,False,False,,,2022,Group Stage
+795,4-1-4-1,4-2-3-1,2,4,6,False,False,,,2022,Group Stage
+796,5-3-2,3-5-2,1,7,6,False,False,,,2022,Group Stage
+797,3-4-3,5-3-2,3,0,6,False,False,,,2022,Group Stage
+798,3-5-2,5-3-2,0,2,6,False,False,,,2022,Group Stage
+799,3-5-2,3-4-3,1,2,6,False,False,,,2022,Group Stage
+800,4-1-4-1,4-4-2,4,5,6,False,False,,,2022,Group Stage
+801,3-5-2,4-1-4-1,1,2,6,False,False,,,2022,Group Stage
+802,3-5-2,3-5-2,3,3,6,False,False,,,2022,Group Stage
+803,4-3-3,4-3-2-1,1,1,6,False,False,,,2022,Group Stage
+804,3-4-3,4-3-2-1,4,4,6,False,False,,,2022,Group Stage
+805,5-3-2,4-1-4-1,2,0,6,False,False,,,2022,Group Stage
+806,4-2-3-1,4-2-3-1,2,4,6,False,False,,,2022,Group Stage
+807,4-1-4-1,4-3-3,2,5,6,False,False,,,2022,Group Stage
+808,3-5-2,3-4-3,2,3,6,False,False,,,2022,Group Stage
+809,3-4-3,5-3-2,0,1,6,False,False,,,2022,Group Stage
+810,4-3-3,5-3-2,2,1,6,False,False,,,2022,Group Stage
+811,5-3-2,4-4-2,3,3,6,False,False,,,2022,Group Stage
+812,4-3-2-1,3-4-3,0,0,6,False,False,,,2022,Group Stage
+813,4-1-4-1,4-3-3,4,1,6,False,False,,,2022,Group Stage
+814,3-5-2,4-2-3-1,1,5,6,False,False,,,2022,Group Stage
+815,4-4-2,4-3-3,3,1,6,False,False,,,2022,Group Stage
+816,3-5-2,4-2-3-1,1,4,6,False,False,,,2022,Group Stage
+817,4-2-3-1,4-1-4-1,5,4,6,False,False,,,2022,Group Stage
+818,5-3-2,3-4-3,3,3,6,False,False,,,2022,Group Stage
+819,4-3-3,3-5-2,4,1,6,False,False,,,2022,Group Stage
+820,4-3-3,4-3-3,1,4,6,False,False,,,2022,Group Stage
+821,4-1-4-1,5-3-2,2,3,6,False,False,,,2022,Group Stage
+822,4-2-3-1,4-4-2,2,1,6,False,False,,,2022,Group Stage
+823,4-3-3,3-5-2,3,2,6,False,False,,,2022,Group Stage
+824,4-2-3-1,4-3-3,1,2,6,False,False,,,2022,Group Stage
+825,3-5-2,3-5-2,2,4,6,False,False,,,2022,Group Stage
+826,5-3-2,4-4-2,2,1,6,False,False,,,2022,Group Stage
+827,3-4-3,4-4-2,1,4,6,False,False,,,2022,Group Stage
+828,3-5-2,4-3-2-1,1,4,6,False,False,,,2022,Group Stage
+829,3-5-2,3-4-3,3,6,6,False,False,,,2022,Group Stage
+830,3-5-2,3-4-3,3,2,6,False,False,,,2022,Group Stage
+831,4-1-4-1,5-3-2,1,0,6,False,False,,,2022,Group Stage
+832,4-2-3-1,4-2-3-1,3,3,6,False,False,,,2022,Group Stage
+833,3-5-2,4-2-3-1,2,5,6,False,False,,,2022,Group Stage
+834,4-1-4-1,4-3-2-1,2,6,6,False,False,,,2022,Group Stage
+835,4-1-4-1,3-4-3,1,1,6,False,False,,,2022,Group Stage
+836,3-4-3,4-2-3-1,2,2,6,False,False,,,2022,Group Stage
+837,4-1-4-1,4-3-3,1,2,6,False,False,,,2022,Group Stage
+838,4-2-3-1,5-3-2,1,6,6,False,False,,,2022,Group Stage
+839,4-2-3-1,3-4-3,3,2,6,False,False,,,2022,Group Stage
+840,4-3-2-1,4-4-2,2,1,6,False,False,,,2022,Group Stage
+841,5-3-2,5-3-2,3,3,6,False,False,,,2022,Group Stage
+842,4-1-4-1,4-3-2-1,1,4,6,False,False,,,2022,Round of 16
+843,3-5-2,3-4-3,2,2,6,True,True,4.0,2.0,2022,Round of 16
+844,4-4-2,3-4-3,4,5,6,False,False,,,2022,Round of 16
+845,3-4-3,3-4-3,3,3,6,False,False,,,2022,Round of 16
+846,4-2-3-1,3-4-3,2,0,6,False,False,,,2022,Round of 16
+847,4-3-3,4-3-2-1,1,4,6,False,False,,,2022,Round of 16
+848,4-4-2,4-1-4-1,3,3,6,False,False,,,2022,Round of 16
+849,4-3-3,5-3-2,1,2,6,False,False,,,2022,Round of 16
+850,3-4-3,4-1-4-1,2,4,6,False,False,,,2022,Quarter-Final
+851,4-3-2-1,4-3-3,1,1,6,False,False,,,2022,Quarter-Final
+852,4-1-4-1,4-4-2,2,2,6,True,True,5.0,4.0,2022,Quarter-Final
+853,4-4-2,4-3-3,2,1,6,False,False,,,2022,Quarter-Final
+854,4-3-2-1,5-3-2,4,6,6,False,False,,,2022,Semi-Final
+855,4-2-3-1,4-1-4-1,1,4,6,True,False,,,2022,Semi-Final
+856,3-4-3,4-3-2-1,3,5,6,False,False,,,2022,Third Place

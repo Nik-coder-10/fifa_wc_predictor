@@ -1,0 +1,273 @@
+{
+  "model": "XGBoost starting XI classifier",
+  "features": [
+    "pos_GK",
+    "pos_DEF",
+    "pos_MID",
+    "club_form",
+    "international_form",
+    "fatigue",
+    "leadership_score",
+    "player_avg_rating",
+    "market_value_m",
+    "availability_prob",
+    "has_injury",
+    "injury_severity",
+    "recent_avg_rating",
+    "recent_goals",
+    "recent_assists",
+    "cumulative_minutes",
+    "historical_start_rate",
+    "opposition_strength",
+    "is_knockout",
+    "venue_influence",
+    "home_adv",
+    "year_norm"
+  ],
+  "n_player_matches": 23968,
+  "backtest": {
+    "per_tournament": [
+      {
+        "tournament_year": 1930,
+        "n_predictions": 198,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0115,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1934,
+        "n_predictions": 682,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0157,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1938,
+        "n_predictions": 242,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0121,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1950,
+        "n_predictions": 242,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0116,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1954,
+        "n_predictions": 682,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0156,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1958,
+        "n_predictions": 682,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0157,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1962,
+        "n_predictions": 682,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0155,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1966,
+        "n_predictions": 682,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0156,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1970,
+        "n_predictions": 682,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0157,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1974,
+        "n_predictions": 682,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0155,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1978,
+        "n_predictions": 682,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0154,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1982,
+        "n_predictions": 1012,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0154,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1986,
+        "n_predictions": 1012,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0157,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1990,
+        "n_predictions": 1012,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0151,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1994,
+        "n_predictions": 836,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0155,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 1998,
+        "n_predictions": 1386,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0156,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 2002,
+        "n_predictions": 1166,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.015,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 2006,
+        "n_predictions": 1166,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.015,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 2010,
+        "n_predictions": 1166,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0151,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 2014,
+        "n_predictions": 1166,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0151,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 2018,
+        "n_predictions": 1386,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0151,
+        "avg_confidence_incorrect": 0.0
+      },
+      {
+        "tournament_year": 2022,
+        "n_predictions": 1386,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "avg_confidence_correct": 0.0158,
+        "avg_confidence_incorrect": 0.0
+      }
+    ],
+    "overall": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "n_predictions": 18832,
+      "n_tournaments": 22
+    },
+    "status": "ok"
+  },
+  "feature_importance": {
+    "fatigue": 0.5438,
+    "historical_start_rate": 0.3911,
+    "club_form": 0.0266,
+    "player_avg_rating": 0.0176,
+    "leadership_score": 0.0113,
+    "market_value_m": 0.0095,
+    "pos_GK": 0.0,
+    "pos_DEF": 0.0,
+    "pos_MID": 0.0,
+    "international_form": 0.0
+  }
+}

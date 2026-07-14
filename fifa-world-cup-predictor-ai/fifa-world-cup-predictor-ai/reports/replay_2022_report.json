@@ -1,0 +1,193 @@
+{
+  "tournament": "2022 FIFA World Cup Replay",
+  "teams": 32,
+  "total_matches": 48,
+  "groups": {
+    "A": {
+      "teams": [
+        "Qatar",
+        "Ecuador",
+        "Senegal",
+        "Netherlands"
+      ],
+      "standings": [
+        "Ecuador",
+        "Netherlands",
+        "Senegal",
+        "Qatar"
+      ]
+    },
+    "B": {
+      "teams": [
+        "England",
+        "Iran",
+        "USA",
+        "Wales"
+      ],
+      "standings": [
+        "England",
+        "USA",
+        "Iran",
+        "Wales"
+      ]
+    },
+    "C": {
+      "teams": [
+        "Argentina",
+        "Saudi Arabia",
+        "Mexico",
+        "Poland"
+      ],
+      "standings": [
+        "Poland",
+        "Argentina",
+        "Mexico",
+        "Saudi Arabia"
+      ]
+    },
+    "D": {
+      "teams": [
+        "France",
+        "Australia",
+        "Denmark",
+        "Tunisia"
+      ],
+      "standings": [
+        "France",
+        "Denmark",
+        "Australia",
+        "Tunisia"
+      ]
+    },
+    "E": {
+      "teams": [
+        "Spain",
+        "Costa Rica",
+        "Germany",
+        "Japan"
+      ],
+      "standings": [
+        "Germany",
+        "Spain",
+        "Costa Rica",
+        "Japan"
+      ]
+    },
+    "F": {
+      "teams": [
+        "Belgium",
+        "Canada",
+        "Morocco",
+        "Croatia"
+      ],
+      "standings": [
+        "Croatia",
+        "Canada",
+        "Morocco",
+        "Belgium"
+      ]
+    },
+    "G": {
+      "teams": [
+        "Brazil",
+        "Serbia",
+        "Switzerland",
+        "Cameroon"
+      ],
+      "standings": [
+        "Brazil",
+        "Serbia",
+        "Cameroon",
+        "Switzerland"
+      ]
+    },
+    "H": {
+      "teams": [
+        "Portugal",
+        "Ghana",
+        "Uruguay",
+        "South Korea"
+      ],
+      "standings": [
+        "Ghana",
+        "Uruguay",
+        "South Korea",
+        "Portugal"
+      ]
+    }
+  },
+  "comparison": {
+    "exact_score_accuracy_pct": 6.2,
+    "outcome_accuracy_pct": 43.8,
+    "group_stage_exact_pct": 6.2,
+    "group_stage_outcome_pct": 43.8,
+    "knockout_matches": 0,
+    "simulated_winner": "Argentina",
+    "real_winner": "Argentina",
+    "winner_correct": true
+  },
+  "awards_simulated": {
+    "golden_boot": {
+      "player_id": 103,
+      "player_name": "Ramsdale",
+      "goals": 3,
+      "team": "England"
+    },
+    "most_assists": {
+      "assist_player_id": 562,
+      "assist_name": "Militao",
+      "assists": 3,
+      "team": "Brazil"
+    },
+    "golden_ball": {
+      "player_id": 509,
+      "avg_rating": 8.906666666666666,
+      "mins": 270,
+      "g": 1,
+      "a": 0,
+      "team": "Morocco",
+      "name": "Mazraoui"
+    },
+    "golden_glove": {
+      "player_id": 70,
+      "avg_rating": 8.712,
+      "mins": 450,
+      "team": "Netherlands",
+      "name": "van Dijk"
+    }
+  },
+  "awards_real": {
+    "golden_boot": [
+      {
+        "player_name": "Kylian Mbappe",
+        "team": "France",
+        "goals": 8
+      }
+    ],
+    "golden_ball": [
+      {
+        "player_name": "Lionel Messi",
+        "team": "Argentina"
+      }
+    ],
+    "golden_glove": [
+      {
+        "player_name": "Emiliano Martinez",
+        "team": "Argentina"
+      }
+    ],
+    "best_young_player": [
+      {
+        "player_name": "Enzo Fernandez",
+        "team": "Argentina"
+      }
+    ],
+    "most_assists": [
+      {
+        "player_name": "Lionel Messi",
+        "team": "Argentina",
+        "assists": 3
+      }
+    ]
+  }
+}

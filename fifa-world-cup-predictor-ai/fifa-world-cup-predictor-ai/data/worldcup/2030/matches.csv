@@ -1,0 +1,105 @@
+match_id,tournament_year,stage,home_team,away_team,home_score,away_score,home_team_id,away_team_id
+1,2030,Group Stage,Morocco,Honduras,3,1,1,2
+2,2030,Group Stage,Morocco,Canada,2,1,1,3
+3,2030,Group Stage,Morocco,Mexico,0,0,1,4
+4,2030,Group Stage,Honduras,Canada,1,1,2,3
+5,2030,Group Stage,Honduras,Mexico,2,1,2,4
+6,2030,Group Stage,Canada,Mexico,0,1,3,4
+7,2030,Group Stage,Saudi Arabia,Panama,0,1,5,6
+8,2030,Group Stage,Saudi Arabia,Jamaica,1,1,5,7
+9,2030,Group Stage,Saudi Arabia,Iran,0,2,5,8
+10,2030,Group Stage,Panama,Jamaica,1,0,6,7
+11,2030,Group Stage,Panama,Iran,3,0,6,8
+12,2030,Group Stage,Jamaica,Iran,1,0,7,8
+13,2030,Group Stage,Colombia,Belgium,1,2,9,10
+14,2030,Group Stage,Colombia,Ivory Coast,2,0,9,11
+15,2030,Group Stage,Colombia,Trinidad & Tobago,6,0,9,12
+16,2030,Group Stage,Belgium,Ivory Coast,0,0,10,11
+17,2030,Group Stage,Belgium,Trinidad & Tobago,3,0,10,12
+18,2030,Group Stage,Ivory Coast,Trinidad & Tobago,1,1,11,12
+19,2030,Group Stage,Italy,Brazil,2,0,13,14
+20,2030,Group Stage,Italy,Austria,4,0,13,15
+21,2030,Group Stage,Italy,Norway,2,0,13,16
+22,2030,Group Stage,Brazil,Austria,0,0,14,15
+23,2030,Group Stage,Brazil,Norway,4,0,14,16
+24,2030,Group Stage,Austria,Norway,4,1,15,16
+25,2030,Group Stage,Germany,Japan,0,0,17,18
+26,2030,Group Stage,Germany,Australia,0,0,17,19
+27,2030,Group Stage,Germany,Uruguay,3,0,17,20
+28,2030,Group Stage,Japan,Australia,2,0,18,19
+29,2030,Group Stage,Japan,Uruguay,0,5,18,20
+30,2030,Group Stage,Australia,Uruguay,1,3,19,20
+31,2030,Group Stage,Senegal,Spain,0,3,21,22
+32,2030,Group Stage,Senegal,Egypt,2,0,21,23
+33,2030,Group Stage,Senegal,Qatar,2,0,21,24
+34,2030,Group Stage,Spain,Egypt,4,0,22,23
+35,2030,Group Stage,Spain,Qatar,2,0,22,24
+36,2030,Group Stage,Egypt,Qatar,1,0,23,24
+37,2030,Group Stage,Serbia,Costa Rica,2,2,25,26
+38,2030,Group Stage,Serbia,Netherlands,2,2,25,27
+39,2030,Group Stage,Serbia,Croatia,1,0,25,28
+40,2030,Group Stage,Costa Rica,Netherlands,1,1,26,27
+41,2030,Group Stage,Costa Rica,Croatia,0,1,26,28
+42,2030,Group Stage,Netherlands,Croatia,1,1,27,28
+43,2030,Group Stage,Denmark,South Korea,3,0,29,30
+44,2030,Group Stage,Denmark,Sweden,0,2,29,31
+45,2030,Group Stage,Denmark,Uzbekistan,4,0,29,32
+46,2030,Group Stage,South Korea,Sweden,3,0,30,31
+47,2030,Group Stage,South Korea,Uzbekistan,5,0,30,32
+48,2030,Group Stage,Sweden,Uzbekistan,2,0,31,32
+49,2030,Group Stage,Switzerland,Algeria,1,0,33,34
+50,2030,Group Stage,Switzerland,France,1,1,33,35
+51,2030,Group Stage,Switzerland,Iraq,2,1,33,36
+52,2030,Group Stage,Algeria,France,1,1,34,35
+53,2030,Group Stage,Algeria,Iraq,1,0,34,36
+54,2030,Group Stage,France,Iraq,6,0,35,36
+55,2030,Group Stage,England,Argentina,0,2,37,38
+56,2030,Group Stage,England,Portugal,1,4,37,39
+57,2030,Group Stage,England,El Salvador,6,1,37,40
+58,2030,Group Stage,Argentina,Portugal,0,2,38,39
+59,2030,Group Stage,Argentina,El Salvador,4,0,38,40
+60,2030,Group Stage,Portugal,El Salvador,5,1,39,40
+61,2030,Group Stage,Nigeria,Ghana,3,5,41,42
+62,2030,Group Stage,Nigeria,Cameroon,1,1,41,43
+63,2030,Group Stage,Nigeria,USA,0,1,41,44
+64,2030,Group Stage,Ghana,Cameroon,1,0,42,43
+65,2030,Group Stage,Ghana,USA,1,0,42,44
+66,2030,Group Stage,Cameroon,USA,1,1,43,44
+67,2030,Group Stage,Tunisia,Ecuador,0,0,45,46
+68,2030,Group Stage,Tunisia,Chile,1,4,45,47
+69,2030,Group Stage,Tunisia,Poland,1,1,45,48
+70,2030,Group Stage,Ecuador,Chile,0,3,46,47
+71,2030,Group Stage,Ecuador,Poland,0,0,46,48
+72,2030,Group Stage,Chile,Poland,1,2,47,48
+73,2030,Round of 32,Spain,Senegal,4,0,22,21
+74,2030,Round of 32,South Korea,Panama,2,0,30,6
+75,2030,Round of 32,Switzerland,Belgium,0,1,33,10
+76,2030,Round of 32,Ghana,Chile,2,0,42,47
+77,2030,Round of 32,Croatia,Japan,2,0,28,18
+78,2030,Round of 32,Jamaica,Colombia,0,2,7,9
+79,2030,Round of 32,Morocco,Brazil,0,4,1,14
+80,2030,Round of 32,Poland,Germany,0,1,48,17
+81,2030,Round of 32,Uruguay,Sweden,3,1,20,31
+82,2030,Round of 32,Argentina,Italy,2,2,38,13
+83,2030,Round of 32,Serbia,Algeria,1,0,25,34
+84,2030,Round of 32,Mexico,Iran,0,0,4,8
+85,2030,Round of 32,England,France,1,2,37,35
+86,2030,Round of 32,Denmark,Portugal,1,0,29,39
+87,2030,Round of 32,USA,Honduras,5,0,44,2
+88,2030,Round of 32,Netherlands,Austria,4,1,27,15
+89,2030,Round of 16,Spain,Netherlands,4,0,22,27
+90,2030,Round of 16,South Korea,USA,2,2,30,44
+91,2030,Round of 16,Belgium,Denmark,0,1,10,29
+92,2030,Round of 16,Ghana,France,0,5,42,35
+93,2030,Round of 16,Croatia,Iran,4,0,28,8
+94,2030,Round of 16,Colombia,Serbia,1,1,9,25
+95,2030,Round of 16,Brazil,Argentina,2,0,14,38
+96,2030,Round of 16,Germany,Uruguay,2,0,17,20
+97,2030,Quarter-Final,Spain,Germany,1,2,22,17
+98,2030,Quarter-Final,USA,Brazil,0,3,44,14
+99,2030,Quarter-Final,Denmark,Serbia,4,2,29,25
+100,2030,Quarter-Final,France,Croatia,1,0,35,28
+101,2030,Semi-Final,Germany,France,0,1,17,35
+102,2030,Semi-Final,Brazil,Denmark,1,0,14,29
+103,2030,Final,France,Brazil,2,2,35,14
+104,2030,Third Place,Germany,Denmark,3,1,17,29

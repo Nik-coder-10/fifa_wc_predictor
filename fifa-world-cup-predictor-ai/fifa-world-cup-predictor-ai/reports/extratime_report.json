@@ -1,0 +1,450 @@
+{
+  "model": "XGBoost extra time & penalty predictor",
+  "features": [
+    "home_strength",
+    "away_strength",
+    "strength_diff",
+    "stage_norm",
+    "year_norm",
+    "is_final",
+    "is_semi"
+  ],
+  "n_knockout_matches": 214,
+  "n_extra_time": 54,
+  "n_penalty_shootouts": 40,
+  "backtest": {
+    "et_backtest": {
+      "overall": {
+        "n_matches": 214,
+        "n_extra_time": 54,
+        "et_rate": 0.2523,
+        "accuracy": 0.3598
+      },
+      "per_tournament": [
+        {
+          "tournament_year": 1930,
+          "n_matches": 9,
+          "n_actual_et": 1,
+          "accuracy": 0.5556,
+          "precision": 0.2,
+          "recall": 1.0,
+          "f1_score": 0.3333,
+          "avg_prob": 0.28
+        },
+        {
+          "tournament_year": 1934,
+          "n_matches": 7,
+          "n_actual_et": 1,
+          "accuracy": 0.1429,
+          "precision": 0.1429,
+          "recall": 1.0,
+          "f1_score": 0.25,
+          "avg_prob": 0.3243
+        },
+        {
+          "tournament_year": 1938,
+          "n_matches": 11,
+          "n_actual_et": 1,
+          "accuracy": 0.1818,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "avg_prob": 0.1769
+        },
+        {
+          "tournament_year": 1950,
+          "n_matches": 11,
+          "n_actual_et": 2,
+          "accuracy": 0.4545,
+          "precision": 0.1667,
+          "recall": 0.5,
+          "f1_score": 0.25,
+          "avg_prob": 0.2508
+        },
+        {
+          "tournament_year": 1954,
+          "n_matches": 7,
+          "n_actual_et": 2,
+          "accuracy": 0.2857,
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "avg_prob": 0.337
+        },
+        {
+          "tournament_year": 1958,
+          "n_matches": 7,
+          "n_actual_et": 2,
+          "accuracy": 0.2857,
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "avg_prob": 0.4941
+        },
+        {
+          "tournament_year": 1962,
+          "n_matches": 7,
+          "n_actual_et": 1,
+          "accuracy": 0.1429,
+          "precision": 0.1429,
+          "recall": 1.0,
+          "f1_score": 0.25,
+          "avg_prob": 0.3531
+        },
+        {
+          "tournament_year": 1966,
+          "n_matches": 7,
+          "n_actual_et": 2,
+          "accuracy": 0.1429,
+          "precision": 0.1667,
+          "recall": 0.5,
+          "f1_score": 0.25,
+          "avg_prob": 0.3955
+        },
+        {
+          "tournament_year": 1970,
+          "n_matches": 7,
+          "n_actual_et": 1,
+          "accuracy": 0.2857,
+          "precision": 0.1667,
+          "recall": 1.0,
+          "f1_score": 0.2857,
+          "avg_prob": 0.4177
+        },
+        {
+          "tournament_year": 1974,
+          "n_matches": 7,
+          "n_actual_et": 2,
+          "accuracy": 0.5714,
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1_score": 0.5714,
+          "avg_prob": 0.4856
+        },
+        {
+          "tournament_year": 1978,
+          "n_matches": 7,
+          "n_actual_et": 2,
+          "accuracy": 0.1429,
+          "precision": 0.1667,
+          "recall": 0.5,
+          "f1_score": 0.25,
+          "avg_prob": 0.4345
+        },
+        {
+          "tournament_year": 1982,
+          "n_matches": 10,
+          "n_actual_et": 2,
+          "accuracy": 0.3,
+          "precision": 0.2222,
+          "recall": 1.0,
+          "f1_score": 0.3636,
+          "avg_prob": 0.458
+        },
+        {
+          "tournament_year": 1986,
+          "n_matches": 10,
+          "n_actual_et": 3,
+          "accuracy": 0.4,
+          "precision": 0.2857,
+          "recall": 0.6667,
+          "f1_score": 0.4,
+          "avg_prob": 0.427
+        },
+        {
+          "tournament_year": 1990,
+          "n_matches": 10,
+          "n_actual_et": 3,
+          "accuracy": 0.2,
+          "precision": 0.2222,
+          "recall": 0.6667,
+          "f1_score": 0.3333,
+          "avg_prob": 0.5316
+        },
+        {
+          "tournament_year": 1994,
+          "n_matches": 8,
+          "n_actual_et": 2,
+          "accuracy": 0.25,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1_score": 0.4,
+          "avg_prob": 0.5775
+        },
+        {
+          "tournament_year": 1998,
+          "n_matches": 15,
+          "n_actual_et": 4,
+          "accuracy": 0.3333,
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1_score": 0.4444,
+          "avg_prob": 0.4805
+        },
+        {
+          "tournament_year": 2002,
+          "n_matches": 11,
+          "n_actual_et": 6,
+          "accuracy": 0.6364,
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1_score": 0.75,
+          "avg_prob": 0.4225
+        },
+        {
+          "tournament_year": 2006,
+          "n_matches": 11,
+          "n_actual_et": 3,
+          "accuracy": 0.5455,
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1_score": 0.5455,
+          "avg_prob": 0.5382
+        },
+        {
+          "tournament_year": 2010,
+          "n_matches": 11,
+          "n_actual_et": 2,
+          "accuracy": 0.4545,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1_score": 0.4,
+          "avg_prob": 0.38
+        },
+        {
+          "tournament_year": 2014,
+          "n_matches": 11,
+          "n_actual_et": 1,
+          "accuracy": 0.1818,
+          "precision": 0.1,
+          "recall": 1.0,
+          "f1_score": 0.1818,
+          "avg_prob": 0.5295
+        },
+        {
+          "tournament_year": 2018,
+          "n_matches": 15,
+          "n_actual_et": 6,
+          "accuracy": 0.4667,
+          "precision": 0.4167,
+          "recall": 0.8333,
+          "f1_score": 0.5556,
+          "avg_prob": 0.3128
+        },
+        {
+          "tournament_year": 2022,
+          "n_matches": 15,
+          "n_actual_et": 5,
+          "accuracy": 0.5333,
+          "precision": 0.4,
+          "recall": 0.8,
+          "f1_score": 0.5333,
+          "avg_prob": 0.4853
+        }
+      ],
+      "status": "ok"
+    },
+    "penalty_backtest": {
+      "overall": {
+        "n_tournaments": 22,
+        "n_et_matches": 54
+      },
+      "per_tournament": [
+        {
+          "tournament_year": 1930,
+          "n_et_matches": 1,
+          "n_actual_penalties": 1,
+          "avg_pen_prob": 0.6833
+        },
+        {
+          "tournament_year": 1934,
+          "n_et_matches": 1,
+          "n_actual_penalties": 1,
+          "avg_pen_prob": 0.8747
+        },
+        {
+          "tournament_year": 1938,
+          "n_et_matches": 1,
+          "n_actual_penalties": 0,
+          "avg_pen_prob": 0.955
+        },
+        {
+          "tournament_year": 1950,
+          "n_et_matches": 2,
+          "n_actual_penalties": 2,
+          "avg_pen_prob": 0.9273
+        },
+        {
+          "tournament_year": 1954,
+          "n_et_matches": 2,
+          "n_actual_penalties": 2,
+          "avg_pen_prob": 0.813
+        },
+        {
+          "tournament_year": 1958,
+          "n_et_matches": 2,
+          "n_actual_penalties": 2,
+          "avg_pen_prob": 0.7517
+        },
+        {
+          "tournament_year": 1962,
+          "n_et_matches": 1,
+          "n_actual_penalties": 1,
+          "avg_pen_prob": 0.8022
+        },
+        {
+          "tournament_year": 1966,
+          "n_et_matches": 2,
+          "n_actual_penalties": 2,
+          "avg_pen_prob": 0.8113
+        },
+        {
+          "tournament_year": 1970,
+          "n_et_matches": 1,
+          "n_actual_penalties": 0,
+          "avg_pen_prob": 0.9502
+        },
+        {
+          "tournament_year": 1974,
+          "n_et_matches": 2,
+          "n_actual_penalties": 2,
+          "avg_pen_prob": 0.5383
+        },
+        {
+          "tournament_year": 1978,
+          "n_et_matches": 2,
+          "n_actual_penalties": 1,
+          "avg_pen_prob": 0.6151
+        },
+        {
+          "tournament_year": 1982,
+          "n_et_matches": 2,
+          "n_actual_penalties": 1,
+          "avg_pen_prob": 0.7544
+        },
+        {
+          "tournament_year": 1986,
+          "n_et_matches": 3,
+          "n_actual_penalties": 2,
+          "avg_pen_prob": 0.8289
+        },
+        {
+          "tournament_year": 1990,
+          "n_et_matches": 3,
+          "n_actual_penalties": 1,
+          "avg_pen_prob": 0.8109
+        },
+        {
+          "tournament_year": 1994,
+          "n_et_matches": 2,
+          "n_actual_penalties": 2,
+          "avg_pen_prob": 0.575
+        },
+        {
+          "tournament_year": 1998,
+          "n_et_matches": 4,
+          "n_actual_penalties": 3,
+          "avg_pen_prob": 0.7575
+        },
+        {
+          "tournament_year": 2002,
+          "n_et_matches": 6,
+          "n_actual_penalties": 5,
+          "avg_pen_prob": 0.8799
+        },
+        {
+          "tournament_year": 2006,
+          "n_et_matches": 3,
+          "n_actual_penalties": 2,
+          "avg_pen_prob": 0.6941
+        },
+        {
+          "tournament_year": 2010,
+          "n_et_matches": 2,
+          "n_actual_penalties": 2,
+          "avg_pen_prob": 0.7447
+        },
+        {
+          "tournament_year": 2014,
+          "n_et_matches": 1,
+          "n_actual_penalties": 1,
+          "avg_pen_prob": 0.9431
+        },
+        {
+          "tournament_year": 2018,
+          "n_et_matches": 6,
+          "n_actual_penalties": 3,
+          "avg_pen_prob": 0.8123
+        },
+        {
+          "tournament_year": 2022,
+          "n_et_matches": 5,
+          "n_actual_penalties": 4,
+          "avg_pen_prob": 0.7656
+        }
+      ]
+    }
+  },
+  "feature_importance": {
+    "strength_diff": 0.2126,
+    "stage_norm": 0.1749,
+    "year_norm": 0.1739,
+    "home_strength": 0.155,
+    "away_strength": 0.1513,
+    "is_semi": 0.1322,
+    "is_final": 0.0
+  },
+  "sample_prediction": {
+    "home_team": "Brazil",
+    "away_team": "Argentina",
+    "stage": "Final",
+    "tournament_year": 2026,
+    "team_strengths": {
+      "home": 95,
+      "away": 93
+    },
+    "extra_time_probability": 0.2513,
+    "breakdown": {
+      "draw_in_90min_probability": 0.2513,
+      "per_team_et_goal_probability": 0.1429
+    },
+    "extra_time_outcome_given_draw": {
+      "home_wins_in_et": 0.1327,
+      "away_wins_in_et": 0.1327,
+      "goes_to_penalties": 0.7347
+    },
+    "penalty_shootout": {
+      "probability_given_et": 0.7347,
+      "home_win_probability": 0.52,
+      "away_win_probability": 0.48
+    },
+    "overall_win_probabilities": {
+      "home": 0.5037,
+      "away": 0.4963
+    }
+  },
+  "sample_fatigue": {
+    "avg_total_fatigue": 0.8913,
+    "high_fatigue_count": 22,
+    "total_players": 28,
+    "avg_penalty_ability": 5.7
+  },
+  "sample_bench_depth": {
+    "home": {
+      "avg_bench_form": 3.92,
+      "n_bench_available": 3,
+      "bench_depth_score": 11.82
+    },
+    "away": {
+      "avg_bench_form": 3.92,
+      "n_bench_available": 3,
+      "bench_depth_score": 11.07
+    }
+  },
+  "sample_penalty_simulation": {
+    "home_team": "Belgium",
+    "away_team": "Paraguay",
+    "home_win_probability": 0.474,
+    "away_win_probability": 0.526
+  }
+}

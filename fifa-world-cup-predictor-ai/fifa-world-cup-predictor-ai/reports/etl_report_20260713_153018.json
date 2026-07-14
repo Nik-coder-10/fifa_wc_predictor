@@ -1,0 +1,969 @@
+{
+  "pipeline": "FIFA World Cup Predictor AI - ETL Pipeline",
+  "timestamp": "2026-07-13T15:30:18.706679",
+  "extraction": {
+    "sources_extracted": 5,
+    "source_details": {
+      "fifa": {
+        "rows": 200,
+        "columns": [
+          "player_id",
+          "player_name",
+          "birth_date",
+          "height_cm",
+          "weight_kg",
+          "position",
+          "foot",
+          "club_id",
+          "country_id",
+          "country_name",
+          "appearances",
+          "goals",
+          "assists",
+          "yellow_cards",
+          "red_cards",
+          "minutes_played",
+          "passes_completed",
+          "passes_attempted",
+          "tackles",
+          "interceptions",
+          "shots_on_target",
+          "shots_off_target",
+          "dribbles",
+          "fouls_committed",
+          "fouls_suffered",
+          "rating"
+        ],
+        "status": "ok"
+      },
+      "uefa": {
+        "rows": 50,
+        "columns": [
+          "match_id",
+          "season",
+          "stage",
+          "home_team_id",
+          "home_team_name",
+          "away_team_id",
+          "away_team_name",
+          "home_score",
+          "away_score",
+          "date",
+          "player_id",
+          "team_id",
+          "minutes_played",
+          "goals",
+          "assists",
+          "shots",
+          "shots_on_target",
+          "passes",
+          "pass_accuracy",
+          "tackles",
+          "fouls",
+          "yellow",
+          "red",
+          "rating"
+        ],
+        "status": "ok"
+      },
+      "transfermarkt": {
+        "rows": 150,
+        "columns": [
+          "player_id",
+          "player_name",
+          "club_from_id",
+          "club_from_name",
+          "club_to_id",
+          "club_to_name",
+          "transfer_date",
+          "transfer_fee_eur",
+          "transfer_type",
+          "contract_start",
+          "contract_end",
+          "wage_eur_per_year",
+          "market_value_eur",
+          "currency"
+        ],
+        "status": "ok"
+      },
+      "fbref": {
+        "rows": 300,
+        "columns": [
+          "player_id",
+          "player_name",
+          "match_id",
+          "minutes_played",
+          "goals_per90",
+          "assists_per90",
+          "xg",
+          "xg_assist",
+          "progressive_carries",
+          "progressive_passes",
+          "pressures",
+          "pressures_successful",
+          "defensive_actions",
+          "interceptions",
+          "tackles_won",
+          "aerial_duels_won",
+          "fouls_committed",
+          "fouls_drawn",
+          "cards_yellow",
+          "cards_red"
+        ],
+        "status": "ok"
+      },
+      "understat": {
+        "rows": 250,
+        "columns": [
+          "player_id",
+          "player_name",
+          "match_id",
+          "team_id",
+          "team_name",
+          "xG",
+          "xA",
+          "deep",
+          "ppda",
+          "fld",
+          "faw",
+          "sh",
+          "shots_on_target",
+          "xGChain",
+          "xGBuildup"
+        ],
+        "status": "ok"
+      }
+    }
+  },
+  "transformation": {
+    "tables_produced": 7,
+    "table_details": {
+      "player_stats": {
+        "rows": 550,
+        "columns": [
+          "player_id",
+          "match_id",
+          "season",
+          "competition",
+          "minutes_played",
+          "goals",
+          "assists",
+          "xg",
+          "xg_assist",
+          "shots",
+          "shots_on_target",
+          "passes",
+          "pass_accuracy",
+          "tackles",
+          "interceptions",
+          "fouls",
+          "yellow_cards",
+          "red_cards",
+          "rating"
+        ],
+        "status": "ok"
+      },
+      "team_stats": {
+        "rows": 100,
+        "columns": [
+          "match_id",
+          "team_id",
+          "possession",
+          "shots",
+          "shots_on_target",
+          "passes",
+          "pass_accuracy",
+          "fouls",
+          "corners",
+          "offsides",
+          "xg",
+          "xg_assist"
+        ],
+        "status": "ok"
+      },
+      "injuries": {
+        "rows": 20,
+        "columns": [
+          "player_id",
+          "match_id",
+          "injury_type",
+          "severity",
+          "start_date",
+          "expected_return_date",
+          "description"
+        ],
+        "status": "ok"
+      },
+      "transfers": {
+        "rows": 150,
+        "columns": [
+          "player_id",
+          "club_from_id",
+          "club_to_id",
+          "transfer_date",
+          "transfer_fee_eur",
+          "transfer_type",
+          "contract_start",
+          "contract_end",
+          "wage_eur_per_year"
+        ],
+        "status": "ok"
+      },
+      "contracts": {
+        "rows": 149,
+        "columns": [
+          "player_id",
+          "club_id",
+          "contract_start",
+          "contract_end",
+          "wage_eur_per_year",
+          "release_clause_eur",
+          "bonus_eur"
+        ],
+        "status": "ok"
+      },
+      "market_values": {
+        "rows": 150,
+        "columns": [
+          "player_id",
+          "date",
+          "value_eur",
+          "source"
+        ],
+        "status": "ok"
+      },
+      "youth_players": {
+        "rows": 30,
+        "columns": [
+          "player_id",
+          "club_id",
+          "age",
+          "position",
+          "potential_rating",
+          "source"
+        ],
+        "status": "ok"
+      }
+    }
+  },
+  "validation": {
+    "player_stats": {
+      "dataset": "player_stats",
+      "timestamp": "2026-07-13T15:30:18.706840",
+      "row_count": 550,
+      "column_count": 19,
+      "columns": [
+        "player_id",
+        "match_id",
+        "season",
+        "competition",
+        "minutes_played",
+        "goals",
+        "assists",
+        "xg",
+        "xg_assist",
+        "shots",
+        "shots_on_target",
+        "passes",
+        "pass_accuracy",
+        "tackles",
+        "interceptions",
+        "fouls",
+        "yellow_cards",
+        "red_cards",
+        "rating"
+      ],
+      "missing_values": {
+        "match_id": 306,
+        "season": 500,
+        "xg": 250,
+        "xg_assist": 250,
+        "shots": 500,
+        "shots_on_target": 300,
+        "passes": 300,
+        "pass_accuracy": 500,
+        "interceptions": 50,
+        "fouls": 200,
+        "rating": 300
+      },
+      "missing_pct": {
+        "match_id": 55.64,
+        "season": 90.91,
+        "xg": 45.45,
+        "xg_assist": 45.45,
+        "shots": 90.91,
+        "shots_on_target": 54.55,
+        "passes": 54.55,
+        "pass_accuracy": 90.91,
+        "interceptions": 9.09,
+        "fouls": 36.36,
+        "rating": 54.55
+      },
+      "dtypes": {
+        "player_id": "int64",
+        "match_id": "float64",
+        "season": "float64",
+        "competition": "object",
+        "minutes_played": "int64",
+        "goals": "float64",
+        "assists": "float64",
+        "xg": "float64",
+        "xg_assist": "float64",
+        "shots": "float64",
+        "shots_on_target": "float64",
+        "passes": "float64",
+        "pass_accuracy": "float64",
+        "tackles": "int64",
+        "interceptions": "float64",
+        "fouls": "float64",
+        "yellow_cards": "int64",
+        "red_cards": "int64",
+        "rating": "float64"
+      },
+      "numeric_stats": {
+        "player_id": {
+          "min": 1.0,
+          "max": 482.0,
+          "mean": 140.96,
+          "median": 131.5,
+          "std": 95.0264
+        },
+        "match_id": {
+          "min": 2.0,
+          "max": 1049.0,
+          "mean": 419.5656,
+          "median": 318.5,
+          "std": 328.9445
+        },
+        "season": {
+          "min": 2024.0,
+          "max": 2024.0,
+          "mean": 2024.0,
+          "median": 2024.0,
+          "std": 0.0
+        },
+        "minutes_played": {
+          "min": 21.0,
+          "max": 11815.0,
+          "mean": 2963.7691,
+          "median": 1870.0,
+          "std": 3193.1056
+        },
+        "goals": {
+          "min": 0.0,
+          "max": 60.0,
+          "mean": 15.3715,
+          "median": 6.85,
+          "std": 17.7452
+        },
+        "assists": {
+          "min": 0.0,
+          "max": 40.0,
+          "mean": 10.4776,
+          "median": 5.45,
+          "std": 11.3617
+        },
+        "xg": {
+          "min": 0.0,
+          "max": 46.66,
+          "mean": 7.1845,
+          "median": 2.83,
+          "std": 9.8841
+        },
+        "xg_assist": {
+          "min": 0.0,
+          "max": 30.41,
+          "mean": 5.689,
+          "median": 3.87,
+          "std": 6.2437
+        },
+        "shots": {
+          "min": 0.0,
+          "max": 8.0,
+          "mean": 4.14,
+          "median": 4.5,
+          "std": 2.4662
+        },
+        "shots_on_target": {
+          "min": 0.0,
+          "max": 150.0,
+          "mean": 61.532,
+          "median": 57.0,
+          "std": 47.6237
+        },
+        "passes": {
+          "min": 20.0,
+          "max": 7921.0,
+          "mean": 3145.46,
+          "median": 3006.5,
+          "std": 2500.1188
+        },
+        "pass_accuracy": {
+          "min": 0.6,
+          "max": 0.98,
+          "mean": 0.7692,
+          "median": 0.765,
+          "std": 0.1047
+        },
+        "tackles": {
+          "min": 0.0,
+          "max": 300.0,
+          "mean": 88.0,
+          "median": 67.5,
+          "std": 80.5856
+        },
+        "interceptions": {
+          "min": 0.0,
+          "max": 200.0,
+          "mean": 66.5,
+          "median": 55.0,
+          "std": 52.5879
+        },
+        "fouls": {
+          "min": 0.0,
+          "max": 60.0,
+          "mean": 24.5029,
+          "median": 20.5,
+          "std": 18.541
+        },
+        "yellow_cards": {
+          "min": 0.0,
+          "max": 30.0,
+          "mean": 8.3164,
+          "median": 6.0,
+          "std": 8.0785
+        },
+        "red_cards": {
+          "min": 0.0,
+          "max": 5.0,
+          "mean": 1.5,
+          "median": 1.0,
+          "std": 1.472
+        },
+        "rating": {
+          "min": 5.0,
+          "max": 9.44,
+          "mean": 7.3266,
+          "median": 7.4,
+          "std": 1.2048
+        }
+      },
+      "warnings": [
+        "Unexpected columns: {'pass_accuracy', 'season', 'match_id', 'interceptions', 'shots_on_target', 'competition', 'passes', 'shots', 'yellow_cards', 'fouls', 'tackles', 'red_cards', 'rating'}"
+      ],
+      "errors": [],
+      "missing_warnings": [
+        {
+          "column": "match_id",
+          "missing_pct": 55.64,
+          "threshold": 50.0,
+          "action": "Column match_id has 55.6% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "season",
+          "missing_pct": 90.91,
+          "threshold": 50.0,
+          "action": "Column season has 90.9% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "shots",
+          "missing_pct": 90.91,
+          "threshold": 50.0,
+          "action": "Column shots has 90.9% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "shots_on_target",
+          "missing_pct": 54.55,
+          "threshold": 50.0,
+          "action": "Column shots_on_target has 54.5% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "passes",
+          "missing_pct": 54.55,
+          "threshold": 50.0,
+          "action": "Column passes has 54.5% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "pass_accuracy",
+          "missing_pct": 90.91,
+          "threshold": 50.0,
+          "action": "Column pass_accuracy has 90.9% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "rating",
+          "missing_pct": 54.55,
+          "threshold": 50.0,
+          "action": "Column rating has 54.5% missing values (threshold: 50.0%)"
+        }
+      ],
+      "schema_violations": []
+    },
+    "team_stats": {
+      "dataset": "team_stats",
+      "timestamp": "2026-07-13T15:30:18.723075",
+      "row_count": 100,
+      "column_count": 12,
+      "columns": [
+        "match_id",
+        "team_id",
+        "possession",
+        "shots",
+        "shots_on_target",
+        "passes",
+        "pass_accuracy",
+        "fouls",
+        "corners",
+        "offsides",
+        "xg",
+        "xg_assist"
+      ],
+      "missing_values": {
+        "possession": 100,
+        "shots": 50,
+        "shots_on_target": 100,
+        "passes": 100,
+        "pass_accuracy": 100,
+        "fouls": 100,
+        "corners": 100,
+        "offsides": 100,
+        "xg": 100,
+        "xg_assist": 100
+      },
+      "missing_pct": {
+        "possession": 100.0,
+        "shots": 50.0,
+        "shots_on_target": 100.0,
+        "passes": 100.0,
+        "pass_accuracy": 100.0,
+        "fouls": 100.0,
+        "corners": 100.0,
+        "offsides": 100.0,
+        "xg": 100.0,
+        "xg_assist": 100.0
+      },
+      "dtypes": {
+        "match_id": "int64",
+        "team_id": "object",
+        "possession": "object",
+        "shots": "object",
+        "shots_on_target": "object",
+        "passes": "object",
+        "pass_accuracy": "object",
+        "fouls": "object",
+        "corners": "object",
+        "offsides": "object",
+        "xg": "object",
+        "xg_assist": "object"
+      },
+      "numeric_stats": {
+        "match_id": {
+          "min": 1000.0,
+          "max": 1049.0,
+          "mean": 1024.5,
+          "median": 1024.5,
+          "std": 14.5036
+        }
+      },
+      "warnings": [
+        "Unexpected columns: {'pass_accuracy', 'corners', 'shots_on_target', 'xg_assist', 'passes', 'offsides', 'fouls'}"
+      ],
+      "errors": [],
+      "missing_warnings": [
+        {
+          "column": "possession",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column possession has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "shots_on_target",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column shots_on_target has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "passes",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column passes has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "pass_accuracy",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column pass_accuracy has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "fouls",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column fouls has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "corners",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column corners has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "offsides",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column offsides has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "xg",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column xg has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "xg_assist",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column xg_assist has 100.0% missing values (threshold: 50.0%)"
+        }
+      ],
+      "schema_violations": [
+        "Column team_id: expected numeric, got object",
+        "Column possession: expected numeric, got object",
+        "Column shots: expected numeric, got object",
+        "Column xg: expected numeric, got object"
+      ]
+    },
+    "injuries": {
+      "dataset": "injuries",
+      "timestamp": "2026-07-13T15:30:18.736548",
+      "row_count": 20,
+      "column_count": 7,
+      "columns": [
+        "player_id",
+        "match_id",
+        "injury_type",
+        "severity",
+        "start_date",
+        "expected_return_date",
+        "description"
+      ],
+      "missing_values": {
+        "match_id": 20,
+        "start_date": 20,
+        "expected_return_date": 20,
+        "description": 20
+      },
+      "missing_pct": {
+        "match_id": 100.0,
+        "start_date": 100.0,
+        "expected_return_date": 100.0,
+        "description": 100.0
+      },
+      "dtypes": {
+        "player_id": "int64",
+        "match_id": "object",
+        "injury_type": "object",
+        "severity": "object",
+        "start_date": "object",
+        "expected_return_date": "object",
+        "description": "object"
+      },
+      "numeric_stats": {
+        "player_id": {
+          "min": 60.0,
+          "max": 455.0,
+          "mean": 272.15,
+          "median": 298.5,
+          "std": 140.3755
+        }
+      },
+      "warnings": [
+        "Unexpected columns: {'start_date', 'description', 'match_id', 'expected_return_date'}"
+      ],
+      "errors": [],
+      "missing_warnings": [
+        {
+          "column": "match_id",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column match_id has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "start_date",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column start_date has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "expected_return_date",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column expected_return_date has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "description",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column description has 100.0% missing values (threshold: 50.0%)"
+        }
+      ],
+      "schema_violations": []
+    },
+    "transfers": {
+      "dataset": "transfers",
+      "timestamp": "2026-07-13T15:30:18.739411",
+      "row_count": 150,
+      "column_count": 9,
+      "columns": [
+        "player_id",
+        "club_from_id",
+        "club_to_id",
+        "transfer_date",
+        "transfer_fee_eur",
+        "transfer_type",
+        "contract_start",
+        "contract_end",
+        "wage_eur_per_year"
+      ],
+      "missing_values": {},
+      "missing_pct": {},
+      "dtypes": {
+        "player_id": "int64",
+        "club_from_id": "int64",
+        "club_to_id": "int64",
+        "transfer_date": "object",
+        "transfer_fee_eur": "float64",
+        "transfer_type": "object",
+        "contract_start": "object",
+        "contract_end": "object",
+        "wage_eur_per_year": "float64"
+      },
+      "numeric_stats": {
+        "player_id": {
+          "min": 2.0,
+          "max": 488.0,
+          "mean": 253.5133,
+          "median": 280.5,
+          "std": 142.8975
+        },
+        "club_from_id": {
+          "min": 1.0,
+          "max": 15.0,
+          "mean": 8.14,
+          "median": 8.0,
+          "std": 4.2616
+        },
+        "club_to_id": {
+          "min": 1.0,
+          "max": 15.0,
+          "mean": 8.3533,
+          "median": 9.0,
+          "std": 4.3752
+        },
+        "transfer_fee_eur": {
+          "min": 0.0,
+          "max": 119680430.47,
+          "mean": 32565273.5039,
+          "median": 4395077.45,
+          "std": 40376159.0683
+        },
+        "wage_eur_per_year": {
+          "min": 98333.41,
+          "max": 24936162.89,
+          "mean": 9543250.1476,
+          "median": 8321765.355,
+          "std": 7892767.284
+        }
+      },
+      "warnings": [
+        "Unexpected columns: {'wage_eur_per_year', 'club_from_id', 'contract_end', 'club_to_id', 'contract_start'}"
+      ],
+      "errors": [],
+      "missing_warnings": [],
+      "schema_violations": []
+    },
+    "contracts": {
+      "dataset": "contracts",
+      "timestamp": "2026-07-13T15:30:18.744936",
+      "row_count": 149,
+      "column_count": 7,
+      "columns": [
+        "player_id",
+        "club_id",
+        "contract_start",
+        "contract_end",
+        "wage_eur_per_year",
+        "release_clause_eur",
+        "bonus_eur"
+      ],
+      "missing_values": {
+        "release_clause_eur": 149,
+        "bonus_eur": 149
+      },
+      "missing_pct": {
+        "release_clause_eur": 100.0,
+        "bonus_eur": 100.0
+      },
+      "dtypes": {
+        "player_id": "int64",
+        "club_id": "int64",
+        "contract_start": "object",
+        "contract_end": "object",
+        "wage_eur_per_year": "float64",
+        "release_clause_eur": "object",
+        "bonus_eur": "object"
+      },
+      "numeric_stats": {
+        "player_id": {
+          "min": 2.0,
+          "max": 488.0,
+          "mean": 254.7718,
+          "median": 286.0,
+          "std": 142.543
+        },
+        "club_id": {
+          "min": 1.0,
+          "max": 15.0,
+          "mean": 8.3893,
+          "median": 9.0,
+          "std": 4.3677
+        },
+        "wage_eur_per_year": {
+          "min": 98333.41,
+          "max": 24936162.89,
+          "mean": 9478488.7805,
+          "median": 8302634.32,
+          "std": 7879297.9947
+        }
+      },
+      "warnings": [
+        "Unexpected columns: {'contract_end', 'release_clause_eur', 'contract_start', 'bonus_eur'}"
+      ],
+      "errors": [],
+      "missing_warnings": [
+        {
+          "column": "release_clause_eur",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column release_clause_eur has 100.0% missing values (threshold: 50.0%)"
+        },
+        {
+          "column": "bonus_eur",
+          "missing_pct": 100.0,
+          "threshold": 50.0,
+          "action": "Column bonus_eur has 100.0% missing values (threshold: 50.0%)"
+        }
+      ],
+      "schema_violations": []
+    },
+    "market_values": {
+      "dataset": "market_values",
+      "timestamp": "2026-07-13T15:30:18.748750",
+      "row_count": 150,
+      "column_count": 4,
+      "columns": [
+        "player_id",
+        "date",
+        "value_eur",
+        "source"
+      ],
+      "missing_values": {},
+      "missing_pct": {},
+      "dtypes": {
+        "player_id": "int64",
+        "date": "object",
+        "value_eur": "float64",
+        "source": "object"
+      },
+      "numeric_stats": {
+        "player_id": {
+          "min": 2.0,
+          "max": 488.0,
+          "mean": 253.5133,
+          "median": 280.5,
+          "std": 142.8975
+        },
+        "value_eur": {
+          "min": 233494.28,
+          "max": 162897382.14,
+          "mean": 39583610.7133,
+          "median": 33465496.34,
+          "std": 36990843.5109
+        }
+      },
+      "warnings": [
+        "Unexpected columns: {'date'}"
+      ],
+      "errors": [],
+      "missing_warnings": [],
+      "schema_violations": []
+    },
+    "youth_players": {
+      "dataset": "youth_players",
+      "timestamp": "2026-07-13T15:30:18.750940",
+      "row_count": 30,
+      "column_count": 6,
+      "columns": [
+        "player_id",
+        "club_id",
+        "age",
+        "position",
+        "potential_rating",
+        "source"
+      ],
+      "missing_values": {},
+      "missing_pct": {},
+      "dtypes": {
+        "player_id": "int64",
+        "club_id": "int64",
+        "age": "int64",
+        "position": "object",
+        "potential_rating": "int32",
+        "source": "object"
+      },
+      "numeric_stats": {
+        "player_id": {
+          "min": 4.0,
+          "max": 104.0,
+          "mean": 53.0333,
+          "median": 51.5,
+          "std": 32.5677
+        },
+        "club_id": {
+          "min": 2.0,
+          "max": 49.0,
+          "mean": 23.1667,
+          "median": 22.0,
+          "std": 14.3361
+        },
+        "age": {
+          "min": 20.0,
+          "max": 25.0,
+          "mean": 22.4,
+          "median": 23.0,
+          "std": 1.734
+        },
+        "potential_rating": {
+          "min": 60.0,
+          "max": 94.0,
+          "mean": 76.4333,
+          "median": 76.0,
+          "std": 10.0608
+        }
+      },
+      "warnings": [
+        "Unexpected columns: {'position', 'source'}"
+      ],
+      "errors": [],
+      "missing_warnings": [],
+      "schema_violations": []
+    }
+  },
+  "summary": {
+    "total_sources": 5,
+    "total_extracted_rows": 950,
+    "total_tables": 7,
+    "total_transformed_rows": 1149,
+    "total_warnings": 29,
+    "total_errors": 4,
+    "overall_status": "FAIL"
+  }
+}

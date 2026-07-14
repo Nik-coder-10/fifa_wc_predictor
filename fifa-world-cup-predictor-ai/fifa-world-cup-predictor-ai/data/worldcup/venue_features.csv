@@ -1,0 +1,857 @@
+match_id,tournament_year,stage,home_team,away_team,stadium,city,home_continent,away_continent,host_continent,home_continent_advantage,temperature,humidity,home_travel_km,away_travel_km,travel_fatigue,altitude,stadium_capacity,stadium_size,crowd_capacity,venue_influence_score
+1,1930,Semi-Final,Paraguay,Argentina,Estadio Pocitos,Montevideo,South America,South America,South America,0.0,22,65,1076.0,204.0,-0.0872,40,10000,1.0,0.1463,0.5925
+2,1930,Semi-Final,France,Yugoslavia,Estadio Pocitos,Montevideo,Europe,Europe,South America,0.0,22,65,10963.0,11745.0,0.0782,40,10000,1.0,0.1463,0.5939
+3,1930,Semi-Final,Bolivia,Belgium,Estadio Pocitos,Montevideo,South America,Europe,South America,1.0,22,65,2363.0,11231.0,0.8868,40,10000,1.0,0.1463,0.6226
+4,1930,Semi-Final,Peru,Romania,Estadio Pocitos,Montevideo,South America,Europe,South America,1.0,22,65,3299.0,12095.0,0.8796,40,10000,1.0,0.1463,0.6237
+5,1930,Semi-Final,Mexico,Chile,Estadio Pocitos,Montevideo,North America,South America,South America,-1.0,22,65,7547.0,1341.0,-0.6206,40,10000,1.0,0.1463,0.3625
+6,1930,Semi-Final,Uruguay,Brazil,Estadio Pocitos,Montevideo,South America,South America,South America,0.0,22,65,0.0,2279.0,0.2279,40,10000,1.0,0.1463,0.5714
+7,1930,Final,Brazil,Argentina,Estadio Pocitos,Montevideo,South America,South America,South America,0.0,22,65,2279.0,204.0,-0.2075,40,10000,1.0,0.1463,0.5745
+8,1930,Final,France,Belgium,Estadio Pocitos,Montevideo,Europe,Europe,South America,0.0,22,65,10963.0,11231.0,0.0268,40,10000,1.0,0.1463,0.6016
+9,1930,Final,Peru,Mexico,Estadio Pocitos,Montevideo,South America,North America,South America,1.0,22,65,3299.0,7547.0,0.4248,40,10000,1.0,0.1463,0.6919
+10,1934,Group Stage,France,Hungary,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,1112.0,807.0,-0.0305,21,47300,4.73,0.86,0.7047
+11,1934,Group Stage,France,Argentina,Stadio del Partito Nazionale Fascista,Rome,Europe,South America,Europe,1.0,24,60,1112.0,11152.0,1.004,21,47300,4.73,0.86,0.7092
+12,1934,Group Stage,France,Spain,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,1112.0,1365.0,0.0253,21,47300,4.73,0.86,0.7054
+13,1934,Group Stage,Hungary,Argentina,Stadio del Partito Nazionale Fascista,Rome,Europe,South America,Europe,1.0,24,60,807.0,11152.0,1.0345,21,47300,4.73,0.86,0.7092
+14,1934,Group Stage,Hungary,Spain,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,807.0,1365.0,0.0558,21,47300,4.73,0.86,0.7009
+15,1934,Group Stage,Argentina,Spain,Stadio del Partito Nazionale Fascista,Rome,South America,Europe,Europe,-1.0,24,60,11152.0,1365.0,-0.9787,21,47300,4.73,0.86,0.4124
+16,1934,Group Stage,Egypt,Switzerland,Stadio del Partito Nazionale Fascista,Rome,Africa,Europe,Europe,-1.0,24,60,2133.0,692.0,-0.1441,21,47300,4.73,0.86,0.5376
+17,1934,Group Stage,Egypt,Czechoslovakia,Stadio del Partito Nazionale Fascista,Rome,Africa,Europe,Europe,-1.0,24,60,2133.0,923.0,-0.121,21,47300,4.73,0.86,0.5411
+18,1934,Group Stage,Egypt,Austria,Stadio del Partito Nazionale Fascista,Rome,Africa,Europe,Europe,-1.0,24,60,2133.0,764.0,-0.1369,21,47300,4.73,0.86,0.5387
+19,1934,Group Stage,Switzerland,Czechoslovakia,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,692.0,923.0,0.0231,21,47300,4.73,0.86,0.7058
+20,1934,Group Stage,Switzerland,Austria,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,692.0,764.0,0.0072,21,47300,4.73,0.86,0.7082
+21,1934,Group Stage,Czechoslovakia,Austria,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,923.0,764.0,-0.0159,21,47300,4.73,0.86,0.7069
+22,1934,Group Stage,Belgium,Germany,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,1172.0,1181.0,0.0009,21,47300,4.73,0.86,0.7091
+23,1934,Group Stage,Belgium,Sweden,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,1172.0,1973.0,0.0801,21,47300,4.73,0.86,0.6972
+24,1934,Group Stage,Belgium,Romania,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,1172.0,1136.0,-0.0036,21,47300,4.73,0.86,0.7087
+25,1934,Group Stage,Germany,Sweden,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,1181.0,1973.0,0.0792,21,47300,4.73,0.86,0.6974
+26,1934,Group Stage,Germany,Romania,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,1181.0,1136.0,-0.0045,21,47300,4.73,0.86,0.7086
+27,1934,Group Stage,Sweden,Romania,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,1973.0,1136.0,-0.0837,21,47300,4.73,0.86,0.6967
+28,1934,Group Stage,Italy,USA,Stadio del Partito Nazionale Fascista,Rome,Europe,North America,Europe,1.0,24,60,0.0,7215.0,0.7215,21,47300,4.73,0.86,0.751
+29,1934,Group Stage,Italy,Netherlands,Stadio del Partito Nazionale Fascista,Rome,Europe,Europe,Europe,0.0,24,60,0.0,1300.0,0.13,21,47300,4.73,0.86,0.6897
+30,1934,Group Stage,Italy,Brazil,Stadio del Partito Nazionale Fascista,Rome,Europe,South America,Europe,1.0,24,60,0.0,8907.0,0.8907,21,47300,4.73,0.86,0.7256
+31,1934,Group Stage,USA,Netherlands,Stadio del Partito Nazionale Fascista,Rome,North America,Europe,Europe,-1.0,24,60,7215.0,1300.0,-0.5915,21,47300,4.73,0.86,0.4705
+32,1934,Group Stage,USA,Brazil,Stadio del Partito Nazionale Fascista,Rome,North America,South America,Europe,0.0,24,60,7215.0,8907.0,0.1692,21,47300,4.73,0.86,0.6839
+33,1934,Group Stage,Netherlands,Brazil,Stadio del Partito Nazionale Fascista,Rome,Europe,South America,Europe,1.0,24,60,1300.0,8907.0,0.7607,21,47300,4.73,0.86,0.7451
+34,1934,Round of 16,Sweden,Switzerland,San Siro,Milan,Europe,Europe,Europe,0.0,23,58,1973.0,692.0,-0.1281,122,55000,5.5,1.0,0.7232
+35,1934,Round of 16,France,Italy,San Siro,Milan,Europe,Europe,Europe,0.0,23,58,1112.0,0.0,-0.1112,122,55000,5.5,1.0,0.7257
+36,1934,Round of 16,Germany,Czechoslovakia,San Siro,Milan,Europe,Europe,Europe,0.0,23,58,1181.0,923.0,-0.0258,122,55000,5.5,1.0,0.7385
+37,1934,Round of 16,Brazil,Spain,San Siro,Milan,South America,Europe,Europe,-1.0,23,58,8907.0,1365.0,-0.7542,122,55000,5.5,1.0,0.4792
+38,1934,Quarter-Final,Brazil,France,Stadio Comunale,Florence,South America,Europe,Europe,-1.0,22,62,8907.0,1112.0,-0.7795,50,47290,4.73,0.8598,0.4554
+39,1934,Quarter-Final,Switzerland,Germany,Stadio Comunale,Florence,Europe,Europe,Europe,0.0,22,62,692.0,1181.0,0.0489,50,47290,4.73,0.8598,0.715
+40,1934,Semi-Final,France,Germany,Stadio Littoriale,Bologna,Europe,Europe,Europe,0.0,23,61,1112.0,1181.0,0.0069,54,38100,3.81,0.6927,0.6882
+41,1938,Quarter-Final,Poland,Cuba,Stade Velodrome,Marseille,Europe,North America,Europe,1.0,22,65,1367.0,7719.0,0.6352,35,35000,3.5,0.5833,0.7282
+42,1938,Quarter-Final,Brazil,Netherlands,Stade Velodrome,Marseille,South America,Europe,Europe,-1.0,22,65,8727.0,430.0,-0.8297,35,35000,3.5,0.5833,0.399
+43,1938,Quarter-Final,Italy,Czechoslovakia,Stade Velodrome,Marseille,Europe,Europe,Europe,0.0,22,65,1112.0,883.0,-0.0229,35,35000,3.5,0.5833,0.67
+44,1938,Quarter-Final,Sweden,Hungary,Stade Velodrome,Marseille,Europe,Europe,Europe,0.0,22,65,1541.0,1245.0,-0.0296,35,35000,3.5,0.5833,0.669
+45,1938,Quarter-Final,Romania,France,Stade Velodrome,Marseille,Europe,Europe,Europe,0.0,22,65,1876.0,0.0,-0.1876,35,35000,3.5,0.5833,0.6453
+46,1938,Quarter-Final,Norway,Switzerland,Stade Velodrome,Marseille,Europe,Europe,Europe,0.0,22,65,1336.0,441.0,-0.0895,35,35000,3.5,0.5833,0.66
+47,1938,Quarter-Final,Austria,Belgium,Stade Velodrome,Marseille,Europe,Europe,Europe,0.0,22,65,1039.0,273.0,-0.0766,35,35000,3.5,0.5833,0.6619
+48,1938,Semi-Final,Norway,Brazil,Stade de la Meinau,Strasbourg,Europe,South America,Europe,1.0,19,72,1336.0,8727.0,0.7391,140,29000,2.9,0.4833,0.6771
+49,1938,Semi-Final,Poland,Italy,Stade de la Meinau,Strasbourg,Europe,Europe,Europe,0.0,19,72,1367.0,1112.0,-0.0255,140,29000,2.9,0.4833,0.6342
+50,1938,Semi-Final,France,Belgium,Stade de la Meinau,Strasbourg,Europe,Europe,Europe,0.0,19,72,0.0,273.0,0.0273,140,29000,2.9,0.4833,0.6339
+51,1938,Final,Italy,Belgium,Stade de la Meinau,Strasbourg,Europe,Europe,Europe,0.0,19,72,1112.0,273.0,-0.0839,140,29000,2.9,0.4833,0.6254
+52,1950,Round of 16,Sweden,Paraguay,Estadio do Pacaembu,Sao Paulo,Europe,South America,South America,-1.0,22,70,10226.0,1460.0,-0.8766,760,71000,7.1,0.355,0.3425
+53,1950,Round of 16,Chile,Mexico,Estadio do Pacaembu,Sao Paulo,South America,North America,South America,1.0,22,70,3017.0,6831.0,0.3814,760,71000,7.1,0.355,0.7168
+54,1950,Round of 16,Brazil,England,Estadio do Pacaembu,Sao Paulo,South America,Europe,South America,1.0,22,70,0.0,8794.0,0.8794,760,71000,7.1,0.355,0.6421
+55,1950,Round of 16,Uruguay,Argentina,Estadio do Pacaembu,Sao Paulo,South America,South America,South America,0.0,22,70,2279.0,2339.0,0.006,760,71000,7.1,0.355,0.6231
+56,1950,Round of 16,Switzerland,Italy,Estadio do Pacaembu,Sao Paulo,Europe,Europe,South America,0.0,22,70,8897.0,8907.0,0.001,760,71000,7.1,0.355,0.6239
+57,1950,Round of 16,Bolivia,USA,Estadio do Pacaembu,Sao Paulo,South America,North America,South America,1.0,22,70,2158.0,6794.0,0.4636,760,71000,7.1,0.355,0.7045
+58,1950,Round of 16,France,Spain,Estadio do Pacaembu,Sao Paulo,Europe,Europe,South America,0.0,22,70,8727.0,7737.0,-0.099,760,71000,7.1,0.355,0.6092
+59,1950,Quarter-Final,Italy,England,Estadio Vila Capanema,Curitiba,Europe,Europe,South America,0.0,18,78,8907.0,8794.0,-0.0113,934,15000,1.5,0.075,0.5027
+60,1950,Quarter-Final,Uruguay,Spain,Estadio Vila Capanema,Curitiba,South America,Europe,South America,1.0,18,78,2279.0,7737.0,0.5458,934,15000,1.5,0.075,0.5725
+61,1950,Quarter-Final,Sweden,Mexico,Estadio Vila Capanema,Curitiba,Europe,North America,South America,0.0,18,78,10226.0,6831.0,-0.3395,934,15000,1.5,0.075,0.4535
+62,1950,Semi-Final,Sweden,Spain,Estadio dos Eucaliptos,Porto Alegre,Europe,Europe,South America,0.0,22,72,10226.0,7737.0,-0.2489,10,20000,2.0,0.1,0.5506
+63,1954,Group Stage,Czechoslovakia,Scotland,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,613.0,1234.0,0.0621,540,42000,4.2,0.84,0.6239
+64,1954,Group Stage,Czechoslovakia,Hungary,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,613.0,869.0,0.0256,540,42000,4.2,0.84,0.6294
+65,1954,Group Stage,Czechoslovakia,Belgium,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,613.0,486.0,-0.0127,540,42000,4.2,0.84,0.6314
+66,1954,Group Stage,Scotland,Hungary,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,1234.0,869.0,-0.0365,540,42000,4.2,0.84,0.6278
+67,1954,Group Stage,Scotland,Belgium,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,1234.0,486.0,-0.0748,540,42000,4.2,0.84,0.622
+68,1954,Group Stage,Hungary,Belgium,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,869.0,486.0,-0.0383,540,42000,4.2,0.84,0.6275
+69,1954,Group Stage,England,Brazil,Wankdorf Stadion,Bern,Europe,South America,Europe,1.0,17,74,744.0,8897.0,0.8153,540,42000,4.2,0.84,0.661
+70,1954,Group Stage,England,Yugoslavia,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,744.0,1034.0,0.029,540,42000,4.2,0.84,0.6289
+71,1954,Group Stage,England,Mexico,Wankdorf Stadion,Bern,Europe,North America,Europe,1.0,17,74,744.0,9630.0,0.8886,540,42000,4.2,0.84,0.65
+72,1954,Group Stage,Brazil,Yugoslavia,Wankdorf Stadion,Bern,South America,Europe,Europe,-1.0,17,74,8897.0,1034.0,-0.7863,540,42000,4.2,0.84,0.3653
+73,1954,Group Stage,Brazil,Mexico,Wankdorf Stadion,Bern,South America,North America,Europe,0.0,17,74,8897.0,9630.0,0.0733,540,42000,4.2,0.84,0.6223
+74,1954,Group Stage,Yugoslavia,Mexico,Wankdorf Stadion,Bern,Europe,North America,Europe,1.0,17,74,1034.0,9630.0,0.8596,540,42000,4.2,0.84,0.6543
+75,1954,Group Stage,Spain,West Germany,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,1160.0,744.0,-0.0416,540,42000,4.2,0.84,0.627
+76,1954,Group Stage,Spain,Netherlands,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,1160.0,629.0,-0.0531,540,42000,4.2,0.84,0.6253
+77,1954,Group Stage,Spain,France,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,1160.0,441.0,-0.0719,540,42000,4.2,0.84,0.6225
+78,1954,Group Stage,West Germany,Netherlands,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,744.0,629.0,-0.0115,540,42000,4.2,0.84,0.6315
+79,1954,Group Stage,West Germany,France,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,744.0,441.0,-0.0303,540,42000,4.2,0.84,0.6287
+80,1954,Group Stage,Netherlands,France,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,629.0,441.0,-0.0188,540,42000,4.2,0.84,0.6304
+81,1954,Group Stage,Turkey,South Korea,Wankdorf Stadion,Bern,Europe,Asia,Europe,1.0,17,74,2185.0,8853.0,0.6668,540,42000,4.2,0.84,0.6832
+82,1954,Group Stage,Turkey,Italy,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,2185.0,692.0,-0.1493,540,42000,4.2,0.84,0.6109
+83,1954,Group Stage,Turkey,Switzerland,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,2185.0,0.0,-0.2185,540,42000,4.2,0.84,0.6005
+84,1954,Group Stage,South Korea,Italy,Wankdorf Stadion,Bern,Asia,Europe,Europe,-1.0,17,74,8853.0,692.0,-0.8161,540,42000,4.2,0.84,0.3608
+85,1954,Group Stage,South Korea,Switzerland,Wankdorf Stadion,Bern,Asia,Europe,Europe,-1.0,17,74,8853.0,0.0,-0.8853,540,42000,4.2,0.84,0.3505
+86,1954,Group Stage,Italy,Switzerland,Wankdorf Stadion,Bern,Europe,Europe,Europe,0.0,17,74,692.0,0.0,-0.0692,540,42000,4.2,0.84,0.6229
+87,1954,Round of 16,Spain,Hungary,St. Jakob Stadium,Basel,Europe,Europe,Europe,0.0,18,72,1160.0,869.0,-0.0291,260,42000,4.2,0.84,0.6636
+88,1954,Round of 16,Turkey,England,St. Jakob Stadium,Basel,Europe,Europe,Europe,0.0,18,72,2185.0,744.0,-0.1441,260,42000,4.2,0.84,0.6463
+89,1954,Round of 16,Belgium,Brazil,St. Jakob Stadium,Basel,Europe,South America,Europe,1.0,18,72,486.0,8897.0,0.8411,260,42000,4.2,0.84,0.6918
+90,1954,Round of 16,Italy,Netherlands,St. Jakob Stadium,Basel,Europe,Europe,Europe,0.0,18,72,692.0,629.0,-0.0063,260,42000,4.2,0.84,0.667
+91,1954,Quarter-Final,Italy,Brazil,Stade Olympique de la Pontaise,Lausanne,Europe,South America,Europe,1.0,18,70,692.0,8897.0,0.8205,373,50000,5.0,1.0,0.7186
+92,1954,Quarter-Final,England,Hungary,Stade Olympique de la Pontaise,Lausanne,Europe,Europe,Europe,0.0,18,70,744.0,869.0,0.0125,373,50000,5.0,1.0,0.6898
+93,1954,Semi-Final,Hungary,Italy,Stade des Charmilles,Geneva,Europe,Europe,Europe,0.0,19,68,869.0,692.0,-0.0177,373,35000,3.5,0.7,0.6626
+94,1958,Group Stage,Austria,Paraguay,Rasunda Stadium,Stockholm,Europe,South America,Europe,1.0,16,70,1239.0,11640.0,1.0401,25,50000,5.0,0.9259,0.6834
+95,1958,Group Stage,Austria,Czechoslovakia,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1239.0,1050.0,-0.0189,25,50000,5.0,0.9259,0.6805
+96,1958,Group Stage,Austria,Northern Ireland,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1239.0,1536.0,0.0297,25,50000,5.0,0.9259,0.6789
+97,1958,Group Stage,Paraguay,Czechoslovakia,Rasunda Stadium,Stockholm,South America,Europe,Europe,-1.0,16,70,11640.0,1050.0,-1.059,25,50000,5.0,0.9259,0.3834
+98,1958,Group Stage,Paraguay,Northern Ireland,Rasunda Stadium,Stockholm,South America,Europe,Europe,-1.0,16,70,11640.0,1536.0,-1.0104,25,50000,5.0,0.9259,0.3834
+99,1958,Group Stage,Czechoslovakia,Northern Ireland,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1050.0,1536.0,0.0486,25,50000,5.0,0.9259,0.6761
+100,1958,Group Stage,France,England,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1541.0,1432.0,-0.0109,25,50000,5.0,0.9259,0.6817
+101,1958,Group Stage,France,Hungary,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1541.0,1313.0,-0.0228,25,50000,5.0,0.9259,0.68
+102,1958,Group Stage,France,West Germany,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1541.0,810.0,-0.0731,25,50000,5.0,0.9259,0.6724
+103,1958,Group Stage,England,Hungary,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1432.0,1313.0,-0.0119,25,50000,5.0,0.9259,0.6816
+104,1958,Group Stage,England,West Germany,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1432.0,810.0,-0.0622,25,50000,5.0,0.9259,0.674
+105,1958,Group Stage,Hungary,West Germany,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1313.0,810.0,-0.0503,25,50000,5.0,0.9259,0.6758
+106,1958,Group Stage,Soviet Union,Brazil,Rasunda Stadium,Stockholm,Europe,South America,Europe,1.0,16,70,1222.0,10226.0,0.9004,25,50000,5.0,0.9259,0.6983
+107,1958,Group Stage,Soviet Union,Wales,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1222.0,1590.0,0.0368,25,50000,5.0,0.9259,0.6779
+108,1958,Group Stage,Soviet Union,Sweden,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1222.0,0.0,-0.1222,25,50000,5.0,0.9259,0.665
+109,1958,Group Stage,Brazil,Wales,Rasunda Stadium,Stockholm,South America,Europe,Europe,-1.0,16,70,10226.0,1590.0,-0.8636,25,50000,5.0,0.9259,0.4038
+110,1958,Group Stage,Brazil,Sweden,Rasunda Stadium,Stockholm,South America,Europe,Europe,-1.0,16,70,10226.0,0.0,-1.0226,25,50000,5.0,0.9259,0.3834
+111,1958,Group Stage,Wales,Sweden,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1590.0,0.0,-0.159,25,50000,5.0,0.9259,0.6595
+112,1958,Group Stage,Mexico,Yugoslavia,Rasunda Stadium,Stockholm,North America,Europe,Europe,-1.0,16,70,9590.0,1620.0,-0.797,25,50000,5.0,0.9259,0.4138
+113,1958,Group Stage,Mexico,Argentina,Rasunda Stadium,Stockholm,North America,South America,Europe,0.0,16,70,9590.0,12561.0,0.2971,25,50000,5.0,0.9259,0.6388
+114,1958,Group Stage,Mexico,Scotland,Rasunda Stadium,Stockholm,North America,Europe,Europe,-1.0,16,70,9590.0,1318.0,-0.8272,25,50000,5.0,0.9259,0.4093
+115,1958,Group Stage,Yugoslavia,Argentina,Rasunda Stadium,Stockholm,Europe,South America,Europe,1.0,16,70,1620.0,12561.0,1.0941,25,50000,5.0,0.9259,0.6834
+116,1958,Group Stage,Yugoslavia,Scotland,Rasunda Stadium,Stockholm,Europe,Europe,Europe,0.0,16,70,1620.0,1318.0,-0.0302,25,50000,5.0,0.9259,0.6788
+117,1958,Group Stage,Argentina,Scotland,Rasunda Stadium,Stockholm,South America,Europe,Europe,-1.0,16,70,12561.0,1318.0,-1.1243,25,50000,5.0,0.9259,0.3834
+118,1958,Round of 16,Brazil,Mexico,Ullevi Stadium,Gothenburg,South America,North America,Europe,0.0,15,72,10226.0,9590.0,-0.0636,12,54000,5.4,1.0,0.668
+119,1958,Round of 16,Hungary,Wales,Ullevi Stadium,Gothenburg,Europe,Europe,Europe,0.0,15,72,1313.0,1590.0,0.0277,12,54000,5.4,1.0,0.6734
+120,1958,Round of 16,Austria,France,Ullevi Stadium,Gothenburg,Europe,Europe,Europe,0.0,15,72,1239.0,1541.0,0.0302,12,54000,5.4,1.0,0.673
+121,1958,Round of 16,Yugoslavia,Czechoslovakia,Ullevi Stadium,Gothenburg,Europe,Europe,Europe,0.0,15,72,1620.0,1050.0,-0.057,12,54000,5.4,1.0,0.669
+122,1958,Quarter-Final,Wales,Yugoslavia,Malmo Stadium,Malmo,Europe,Europe,Europe,0.0,15,72,1590.0,1620.0,0.003,10,26000,2.6,0.4815,0.5987
+123,1958,Quarter-Final,Mexico,Austria,Malmo Stadium,Malmo,North America,Europe,Europe,-1.0,15,72,9590.0,1239.0,-0.8351,10,26000,2.6,0.4815,0.3238
+124,1958,Semi-Final,Mexico,Yugoslavia,Olympia Stadium,Helsingborg,North America,Europe,Europe,-1.0,15,74,9590.0,1620.0,-0.797,10,16000,1.6,0.2963,0.2946
+125,1962,Group Stage,Czechoslovakia,France,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,12475.0,11655.0,-0.082,570,66800,6.68,1.0,0.6683
+126,1962,Group Stage,Czechoslovakia,Italy,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,12475.0,11916.0,-0.0559,570,66800,6.68,1.0,0.6722
+127,1962,Group Stage,Czechoslovakia,Switzerland,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,12475.0,11865.0,-0.061,570,66800,6.68,1.0,0.6714
+128,1962,Group Stage,France,Italy,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,11655.0,11916.0,0.0261,570,66800,6.68,1.0,0.6767
+129,1962,Group Stage,France,Switzerland,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,11655.0,11865.0,0.021,570,66800,6.68,1.0,0.6774
+130,1962,Group Stage,Italy,Switzerland,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,11916.0,11865.0,-0.0051,570,66800,6.68,1.0,0.6798
+131,1962,Group Stage,Soviet Union,Hungary,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,14137.0,12657.0,-0.148,570,66800,6.68,1.0,0.6584
+132,1962,Group Stage,Soviet Union,Spain,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,14137.0,10707.0,-0.343,570,66800,6.68,1.0,0.6291
+133,1962,Group Stage,Soviet Union,Brazil,Estadio Nacional,Santiago,Europe,South America,South America,-1.0,15,65,14137.0,3017.0,-1.112,570,66800,6.68,1.0,0.3806
+134,1962,Group Stage,Hungary,Spain,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,12657.0,10707.0,-0.195,570,66800,6.68,1.0,0.6513
+135,1962,Group Stage,Hungary,Brazil,Estadio Nacional,Santiago,Europe,South America,South America,-1.0,15,65,12657.0,3017.0,-0.964,570,66800,6.68,1.0,0.386
+136,1962,Group Stage,Spain,Brazil,Estadio Nacional,Santiago,Europe,South America,South America,-1.0,15,65,10707.0,3017.0,-0.769,570,66800,6.68,1.0,0.4152
+137,1962,Group Stage,Chile,Colombia,Estadio Nacional,Santiago,South America,South America,South America,0.0,15,65,0.0,4263.0,0.4263,570,66800,6.68,1.0,0.6166
+138,1962,Group Stage,Chile,England,Estadio Nacional,Santiago,South America,Europe,South America,1.0,15,65,0.0,11680.0,1.168,570,66800,6.68,1.0,0.6806
+139,1962,Group Stage,Chile,Netherlands,Estadio Nacional,Santiago,South America,Europe,South America,1.0,15,65,0.0,12021.0,1.2021,570,66800,6.68,1.0,0.6806
+140,1962,Group Stage,Colombia,England,Estadio Nacional,Santiago,South America,Europe,South America,1.0,15,65,4263.0,11680.0,0.7417,570,66800,6.68,1.0,0.7193
+141,1962,Group Stage,Colombia,Netherlands,Estadio Nacional,Santiago,South America,Europe,South America,1.0,15,65,4263.0,12021.0,0.7758,570,66800,6.68,1.0,0.7142
+142,1962,Group Stage,England,Netherlands,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,11680.0,12021.0,0.0341,570,66800,6.68,1.0,0.6755
+143,1962,Group Stage,Yugoslavia,Uruguay,Estadio Nacional,Santiago,Europe,South America,South America,-1.0,15,65,12638.0,1341.0,-1.1297,570,66800,6.68,1.0,0.3806
+144,1962,Group Stage,Yugoslavia,West Germany,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,12638.0,12530.0,-0.0108,570,66800,6.68,1.0,0.6789
+145,1962,Group Stage,Yugoslavia,Bulgaria,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,12638.0,12748.0,0.011,570,66800,6.68,1.0,0.6789
+146,1962,Group Stage,Uruguay,West Germany,Estadio Nacional,Santiago,South America,Europe,South America,1.0,15,65,1341.0,12530.0,1.1189,570,66800,6.68,1.0,0.6806
+147,1962,Group Stage,Uruguay,Bulgaria,Estadio Nacional,Santiago,South America,Europe,South America,1.0,15,65,1341.0,12748.0,1.1407,570,66800,6.68,1.0,0.6806
+148,1962,Group Stage,West Germany,Bulgaria,Estadio Nacional,Santiago,Europe,Europe,South America,0.0,15,65,12530.0,12748.0,0.0218,570,66800,6.68,1.0,0.6773
+149,1962,Round of 16,Netherlands,Switzerland,Estadio Sausalito,Vina del Mar,Europe,Europe,South America,0.0,16,72,12021.0,11865.0,-0.0156,2,18000,1.8,0.2695,0.5793
+150,1962,Round of 16,Brazil,West Germany,Estadio Sausalito,Vina del Mar,South America,Europe,South America,1.0,16,72,3017.0,12530.0,0.9513,2,18000,1.8,0.2695,0.589
+151,1962,Round of 16,Colombia,Spain,Estadio Sausalito,Vina del Mar,South America,Europe,South America,1.0,16,72,4263.0,10707.0,0.6444,2,18000,1.8,0.2695,0.635
+152,1962,Round of 16,Yugoslavia,France,Estadio Sausalito,Vina del Mar,Europe,Europe,South America,0.0,16,72,12638.0,11655.0,-0.0983,2,18000,1.8,0.2695,0.5669
+153,1962,Quarter-Final,Spain,Brazil,Estadio Braden,Rancagua,Europe,South America,South America,-1.0,14,66,10707.0,3017.0,-0.769,508,15000,1.5,0.2246,0.2777
+154,1962,Quarter-Final,Netherlands,Yugoslavia,Estadio Braden,Rancagua,Europe,Europe,South America,0.0,14,66,12021.0,12638.0,0.0617,508,15000,1.5,0.2246,0.5338
+155,1962,Semi-Final,Yugoslavia,Brazil,Estadio Carlos Dittborn,Arica,Europe,South America,South America,-1.0,19,68,12638.0,3017.0,-0.9621,55,15000,1.5,0.2246,0.3235
+156,1966,Group Stage,Argentina,Spain,Wembley Stadium,London,South America,Europe,Europe,-1.0,16,72,11129.0,1265.0,-0.9864,24,90000,9.0,1.0,0.424
+157,1966,Group Stage,Argentina,England,Wembley Stadium,London,South America,Europe,Europe,-1.0,16,72,11129.0,0.0,-1.1129,24,90000,9.0,1.0,0.422
+158,1966,Group Stage,Argentina,Hungary,Wembley Stadium,London,South America,Europe,Europe,-1.0,16,72,11129.0,1444.0,-0.9685,24,90000,9.0,1.0,0.4267
+159,1966,Group Stage,Spain,England,Wembley Stadium,London,Europe,Europe,Europe,0.0,16,72,1265.0,0.0,-0.1265,24,90000,9.0,1.0,0.703
+160,1966,Group Stage,Spain,Hungary,Wembley Stadium,London,Europe,Europe,Europe,0.0,16,72,1265.0,1444.0,0.0179,24,90000,9.0,1.0,0.7193
+161,1966,Group Stage,England,Hungary,Wembley Stadium,London,Europe,Europe,Europe,0.0,16,72,0.0,1444.0,0.1444,24,90000,9.0,1.0,0.7003
+162,1966,Group Stage,Italy,Bulgaria,Wembley Stadium,London,Europe,Europe,Europe,0.0,16,72,1432.0,2011.0,0.0579,24,90000,9.0,1.0,0.7133
+163,1966,Group Stage,Italy,Brazil,Wembley Stadium,London,Europe,South America,Europe,1.0,16,72,1432.0,8794.0,0.7362,24,90000,9.0,1.0,0.7616
+164,1966,Group Stage,Italy,Uruguay,Wembley Stadium,London,Europe,South America,Europe,1.0,16,72,1432.0,11051.0,0.9619,24,90000,9.0,1.0,0.7277
+165,1966,Group Stage,Bulgaria,Brazil,Wembley Stadium,London,Europe,South America,Europe,1.0,16,72,2011.0,8794.0,0.6783,24,90000,9.0,1.0,0.7702
+166,1966,Group Stage,Bulgaria,Uruguay,Wembley Stadium,London,Europe,South America,Europe,1.0,16,72,2011.0,11051.0,0.904,24,90000,9.0,1.0,0.7364
+167,1966,Group Stage,Brazil,Uruguay,Wembley Stadium,London,South America,South America,Europe,0.0,16,72,8794.0,11051.0,0.2257,24,90000,9.0,1.0,0.6881
+168,1966,Group Stage,North Korea,Portugal,Wembley Stadium,London,Asia,Europe,Europe,-1.0,16,72,8663.0,1586.0,-0.7077,24,90000,9.0,1.0,0.4658
+169,1966,Group Stage,North Korea,Soviet Union,Wembley Stadium,London,Asia,Europe,Europe,-1.0,16,72,8663.0,2498.0,-0.6165,24,90000,9.0,1.0,0.4795
+170,1966,Group Stage,North Korea,West Germany,Wembley Stadium,London,Asia,Europe,Europe,-1.0,16,72,8663.0,929.0,-0.7734,24,90000,9.0,1.0,0.456
+171,1966,Group Stage,Portugal,Soviet Union,Wembley Stadium,London,Europe,Europe,Europe,0.0,16,72,1586.0,2498.0,0.0912,24,90000,9.0,1.0,0.7083
+172,1966,Group Stage,Portugal,West Germany,Wembley Stadium,London,Europe,Europe,Europe,0.0,16,72,1586.0,929.0,-0.0657,24,90000,9.0,1.0,0.7121
+173,1966,Group Stage,Soviet Union,West Germany,Wembley Stadium,London,Europe,Europe,Europe,0.0,16,72,2498.0,929.0,-0.1569,24,90000,9.0,1.0,0.6984
+174,1966,Group Stage,Chile,Switzerland,Wembley Stadium,London,South America,Europe,Europe,-1.0,16,72,11680.0,744.0,-1.0936,24,90000,9.0,1.0,0.422
+175,1966,Group Stage,Chile,Mexico,Wembley Stadium,London,South America,North America,Europe,0.0,16,72,11680.0,8931.0,-0.2749,24,90000,9.0,1.0,0.6807
+176,1966,Group Stage,Chile,France,Wembley Stadium,London,South America,Europe,Europe,-1.0,16,72,11680.0,336.0,-1.1344,24,90000,9.0,1.0,0.422
+177,1966,Group Stage,Switzerland,Mexico,Wembley Stadium,London,Europe,North America,Europe,1.0,16,72,744.0,8931.0,0.8187,24,90000,9.0,1.0,0.7492
+178,1966,Group Stage,Switzerland,France,Wembley Stadium,London,Europe,Europe,Europe,0.0,16,72,744.0,336.0,-0.0408,24,90000,9.0,1.0,0.7159
+179,1966,Group Stage,Mexico,France,Wembley Stadium,London,North America,Europe,Europe,-1.0,16,72,8931.0,336.0,-0.8595,24,90000,9.0,1.0,0.4431
+180,1966,Round of 16,Brazil,Argentina,Old Trafford,Manchester,South America,South America,Europe,0.0,15,74,8794.0,11129.0,0.2335,40,58000,5.8,0.6444,0.6021
+181,1966,Round of 16,France,Italy,Old Trafford,Manchester,Europe,Europe,Europe,0.0,15,74,336.0,1432.0,0.1096,40,58000,5.8,0.6444,0.6207
+182,1966,Round of 16,Portugal,Mexico,Old Trafford,Manchester,Europe,North America,Europe,1.0,15,74,1586.0,8931.0,0.7345,40,58000,5.8,0.6444,0.6769
+183,1966,Round of 16,Soviet Union,Spain,Old Trafford,Manchester,Europe,Europe,Europe,0.0,15,74,2498.0,1265.0,-0.1233,40,58000,5.8,0.6444,0.6186
+184,1966,Quarter-Final,Soviet Union,Argentina,Hillsborough Stadium,Sheffield,Europe,South America,Europe,1.0,14,75,2498.0,11129.0,0.8631,75,42000,4.2,0.4667,0.6082
+185,1966,Quarter-Final,Italy,Mexico,Hillsborough Stadium,Sheffield,Europe,North America,Europe,1.0,14,75,1432.0,8931.0,0.7499,75,42000,4.2,0.4667,0.6251
+186,1966,Semi-Final,Mexico,Soviet Union,Villa Park,Birmingham,North America,Europe,Europe,-1.0,14,74,8931.0,2498.0,-0.6433,105,42000,4.2,0.4667,0.3428
+187,1970,Group Stage,Uruguay,Romania,Estadio Azteca,Mexico City,South America,Europe,North America,0.0,18,55,7547.0,11006.0,0.3459,2200,115000,11.5,1.0,0.6443
+188,1970,Group Stage,Uruguay,Mexico,Estadio Azteca,Mexico City,South America,North America,North America,-1.0,18,55,7547.0,0.0,-0.7547,2200,115000,11.5,1.0,0.433
+189,1970,Group Stage,Uruguay,England,Estadio Azteca,Mexico City,South America,Europe,North America,0.0,18,55,7547.0,8931.0,0.1384,2200,115000,11.5,1.0,0.6754
+190,1970,Group Stage,Romania,Mexico,Estadio Azteca,Mexico City,Europe,North America,North America,-1.0,18,55,11006.0,0.0,-1.1006,2200,115000,11.5,1.0,0.3962
+191,1970,Group Stage,Romania,England,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,11006.0,8931.0,-0.2075,2200,115000,11.5,1.0,0.6651
+192,1970,Group Stage,Mexico,England,Estadio Azteca,Mexico City,North America,Europe,North America,1.0,18,55,0.0,8931.0,0.8931,2200,115000,11.5,1.0,0.7122
+193,1970,Group Stage,West Germany,Argentina,Estadio Azteca,Mexico City,Europe,South America,North America,0.0,18,55,9728.0,7386.0,-0.2342,2200,115000,11.5,1.0,0.6611
+194,1970,Group Stage,West Germany,Netherlands,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9728.0,9216.0,-0.0512,2200,115000,11.5,1.0,0.6885
+195,1970,Group Stage,West Germany,Sweden,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9728.0,9590.0,-0.0138,2200,115000,11.5,1.0,0.6941
+196,1970,Group Stage,Argentina,Netherlands,Estadio Azteca,Mexico City,South America,Europe,North America,0.0,18,55,7386.0,9216.0,0.183,2200,115000,11.5,1.0,0.6687
+197,1970,Group Stage,Argentina,Sweden,Estadio Azteca,Mexico City,South America,Europe,North America,0.0,18,55,7386.0,9590.0,0.2204,2200,115000,11.5,1.0,0.6631
+198,1970,Group Stage,Netherlands,Sweden,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9216.0,9590.0,0.0374,2200,115000,11.5,1.0,0.6906
+199,1970,Group Stage,Brazil,Israel,Estadio Azteca,Mexico City,South America,Asia,North America,0.0,18,55,6831.0,12524.0,0.5693,2200,115000,11.5,1.0,0.6108
+200,1970,Group Stage,Brazil,Morocco,Estadio Azteca,Mexico City,South America,Africa,North America,0.0,18,55,6831.0,9020.0,0.2189,2200,115000,11.5,1.0,0.6633
+201,1970,Group Stage,Brazil,Italy,Estadio Azteca,Mexico City,South America,Europe,North America,0.0,18,55,6831.0,10241.0,0.341,2200,115000,11.5,1.0,0.645
+202,1970,Group Stage,Israel,Morocco,Estadio Azteca,Mexico City,Asia,Africa,North America,0.0,18,55,12524.0,9020.0,-0.3504,2200,115000,11.5,1.0,0.6436
+203,1970,Group Stage,Israel,Italy,Estadio Azteca,Mexico City,Asia,Europe,North America,0.0,18,55,12524.0,10241.0,-0.2283,2200,115000,11.5,1.0,0.6619
+204,1970,Group Stage,Morocco,Italy,Estadio Azteca,Mexico City,Africa,Europe,North America,0.0,18,55,9020.0,10241.0,0.1221,2200,115000,11.5,1.0,0.6779
+205,1970,Group Stage,El Salvador,France,Estadio Azteca,Mexico City,North America,Europe,North America,1.0,18,55,1230.0,9191.0,0.7961,2200,115000,11.5,1.0,0.7268
+206,1970,Group Stage,El Salvador,Peru,Estadio Azteca,Mexico City,North America,South America,North America,1.0,18,55,1230.0,4249.0,0.3019,2200,115000,11.5,1.0,0.8009
+207,1970,Group Stage,El Salvador,Soviet Union,Estadio Azteca,Mexico City,North America,Europe,North America,1.0,18,55,1230.0,10717.0,0.9487,2200,115000,11.5,1.0,0.7039
+208,1970,Group Stage,France,Peru,Estadio Azteca,Mexico City,Europe,South America,North America,0.0,18,55,9191.0,4249.0,-0.4942,2200,115000,11.5,1.0,0.6221
+209,1970,Group Stage,France,Soviet Union,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9191.0,10717.0,0.1526,2200,115000,11.5,1.0,0.6733
+210,1970,Group Stage,Peru,Soviet Union,Estadio Azteca,Mexico City,South America,Europe,North America,0.0,18,55,4249.0,10717.0,0.6468,2200,115000,11.5,1.0,0.5992
+211,1970,Round of 16,Italy,Netherlands,Estadio Jalisco,Guadalajara,Europe,Europe,North America,0.0,21,50,10241.0,9216.0,-0.1025,1566,56000,5.6,0.487,0.6049
+212,1970,Round of 16,Uruguay,Brazil,Estadio Jalisco,Guadalajara,South America,South America,North America,0.0,21,50,7547.0,6831.0,-0.0716,1566,56000,5.6,0.487,0.6095
+213,1970,Round of 16,England,France,Estadio Jalisco,Guadalajara,Europe,Europe,North America,0.0,21,50,8931.0,9191.0,0.026,1566,56000,5.6,0.487,0.6163
+214,1970,Round of 16,Argentina,Peru,Estadio Jalisco,Guadalajara,South America,South America,North America,0.0,21,50,7386.0,4249.0,-0.3137,1566,56000,5.6,0.487,0.5732
+215,1970,Quarter-Final,France,Peru,Estadio Cuauhtemoc,Puebla,Europe,South America,North America,0.0,17,58,9191.0,4249.0,-0.4942,2175,45000,4.5,0.3913,0.4747
+216,1970,Quarter-Final,Italy,Brazil,Estadio Cuauhtemoc,Puebla,Europe,South America,North America,0.0,17,58,10241.0,6831.0,-0.341,2175,45000,4.5,0.3913,0.4977
+217,1970,Semi-Final,France,Brazil,Estadio Leon,Leon,Europe,South America,North America,0.0,19,55,9191.0,6831.0,-0.236,1815,32000,3.2,0.2783,0.5436
+218,1974,Group Stage,Brazil,Haiti,Olympiastadion,Munich,South America,North America,Europe,0.0,18,68,9591.0,8100.0,-0.1491,519,77000,7.7,0.8953,0.6828
+219,1974,Group Stage,Brazil,Poland,Olympiastadion,Munich,South America,Europe,Europe,-1.0,18,68,9591.0,517.0,-0.9074,519,77000,7.7,0.8953,0.4191
+220,1974,Group Stage,Brazil,Zaire,Olympiastadion,Munich,South America,Africa,Europe,0.0,18,68,9591.0,6318.0,-0.3273,519,77000,7.7,0.8953,0.6561
+221,1974,Group Stage,Haiti,Poland,Olympiastadion,Munich,North America,Europe,Europe,-1.0,18,68,8100.0,517.0,-0.7583,519,77000,7.7,0.8953,0.4414
+222,1974,Group Stage,Haiti,Zaire,Olympiastadion,Munich,North America,Africa,Europe,0.0,18,68,8100.0,6318.0,-0.1782,519,77000,7.7,0.8953,0.6784
+223,1974,Group Stage,Poland,Zaire,Olympiastadion,Munich,Europe,Africa,Europe,1.0,18,68,517.0,6318.0,0.5801,519,77000,7.7,0.8953,0.7681
+224,1974,Group Stage,Uruguay,Scotland,Olympiastadion,Munich,South America,Europe,Europe,-1.0,18,68,11815.0,1141.0,-1.0674,519,77000,7.7,0.8953,0.4052
+225,1974,Group Stage,Uruguay,East Germany,Olympiastadion,Munich,South America,Europe,Europe,-1.0,18,68,11815.0,0.0,-1.1815,519,77000,7.7,0.8953,0.4052
+226,1974,Group Stage,Uruguay,West Germany,Olympiastadion,Munich,South America,Europe,Europe,-1.0,18,68,11815.0,0.0,-1.1815,519,77000,7.7,0.8953,0.4052
+227,1974,Group Stage,Scotland,East Germany,Olympiastadion,Munich,Europe,Europe,Europe,0.0,18,68,1141.0,0.0,-0.1141,519,77000,7.7,0.8953,0.688
+228,1974,Group Stage,Scotland,West Germany,Olympiastadion,Munich,Europe,Europe,Europe,0.0,18,68,1141.0,0.0,-0.1141,519,77000,7.7,0.8953,0.688
+229,1974,Group Stage,East Germany,West Germany,Olympiastadion,Munich,Europe,Europe,Europe,0.0,18,68,0.0,0.0,0.0,519,77000,7.7,0.8953,0.7052
+230,1974,Group Stage,Sweden,Italy,Olympiastadion,Munich,Europe,Europe,Europe,0.0,18,68,810.0,1181.0,0.0371,519,77000,7.7,0.8953,0.6996
+231,1974,Group Stage,Sweden,Netherlands,Olympiastadion,Munich,Europe,Europe,Europe,0.0,18,68,810.0,576.0,-0.0234,519,77000,7.7,0.8953,0.7017
+232,1974,Group Stage,Sweden,Chile,Olympiastadion,Munich,Europe,South America,Europe,1.0,18,68,810.0,12530.0,1.172,519,77000,7.7,0.8953,0.7052
+233,1974,Group Stage,Italy,Netherlands,Olympiastadion,Munich,Europe,Europe,Europe,0.0,18,68,1181.0,576.0,-0.0605,519,77000,7.7,0.8953,0.6961
+234,1974,Group Stage,Italy,Chile,Olympiastadion,Munich,Europe,South America,Europe,1.0,18,68,1181.0,12530.0,1.1349,519,77000,7.7,0.8953,0.7052
+235,1974,Group Stage,Netherlands,Chile,Olympiastadion,Munich,Europe,South America,Europe,1.0,18,68,576.0,12530.0,1.1954,519,77000,7.7,0.8953,0.7052
+236,1974,Group Stage,Argentina,Bulgaria,Olympiastadion,Munich,South America,Europe,Europe,-1.0,18,68,11909.0,1316.0,-1.0593,519,77000,7.7,0.8953,0.4052
+237,1974,Group Stage,Argentina,Yugoslavia,Olympiastadion,Munich,South America,Europe,Europe,-1.0,18,68,11909.0,1001.0,-1.0908,519,77000,7.7,0.8953,0.4052
+238,1974,Group Stage,Argentina,Australia,Olympiastadion,Munich,South America,Oceania,Europe,0.0,18,68,11909.0,16067.0,0.4158,519,77000,7.7,0.8953,0.6428
+239,1974,Group Stage,Bulgaria,Yugoslavia,Olympiastadion,Munich,Europe,Europe,Europe,0.0,18,68,1316.0,1001.0,-0.0315,519,77000,7.7,0.8953,0.7004
+240,1974,Group Stage,Bulgaria,Australia,Olympiastadion,Munich,Europe,Oceania,Europe,1.0,18,68,1316.0,16067.0,1.4751,519,77000,7.7,0.8953,0.7052
+241,1974,Group Stage,Yugoslavia,Australia,Olympiastadion,Munich,Europe,Oceania,Europe,1.0,18,68,1001.0,16067.0,1.5066,519,77000,7.7,0.8953,0.7052
+242,1974,Round of 16,Brazil,Poland,Olympiastadion Berlin,West Berlin,South America,Europe,Europe,-1.0,19,65,9591.0,517.0,-0.9074,34,86000,8.6,1.0,0.4885
+243,1974,Round of 16,Uruguay,Argentina,Olympiastadion Berlin,West Berlin,South America,South America,Europe,0.0,19,65,11815.0,11909.0,0.0094,34,86000,8.6,1.0,0.7732
+244,1974,Round of 16,Scotland,Italy,Olympiastadion Berlin,West Berlin,Europe,Europe,Europe,0.0,19,65,1141.0,1181.0,0.004,34,86000,8.6,1.0,0.774
+245,1974,Round of 16,Netherlands,Yugoslavia,Olympiastadion Berlin,West Berlin,Europe,Europe,Europe,0.0,19,65,576.0,1001.0,0.0425,34,86000,8.6,1.0,0.7683
+246,1974,Quarter-Final,Argentina,Netherlands,Volksparkstadion,Hamburg,South America,Europe,Europe,-1.0,17,72,11909.0,576.0,-1.1333,24,61000,6.1,0.7093,0.3762
+247,1974,Quarter-Final,Brazil,Scotland,Volksparkstadion,Hamburg,South America,Europe,Europe,-1.0,17,72,9591.0,1141.0,-0.845,24,61000,6.1,0.7093,0.3995
+248,1974,Semi-Final,Scotland,Argentina,Waldstadion,Frankfurt,Europe,South America,Europe,1.0,19,66,1141.0,11909.0,1.0768,100,62000,6.2,0.7209,0.7164
+249,1978,Group Stage,Mexico,Sweden,Estadio Monumental,Buenos Aires,North America,Europe,South America,0.0,23,65,7386.0,12561.0,0.5175,12,76000,7.6,1.0,0.667
+250,1978,Group Stage,Mexico,Austria,Estadio Monumental,Buenos Aires,North America,Europe,South America,0.0,23,65,7386.0,11812.0,0.4426,12,76000,7.6,1.0,0.6782
+251,1978,Group Stage,Mexico,France,Estadio Monumental,Buenos Aires,North America,Europe,South America,0.0,23,65,7386.0,11051.0,0.3665,12,76000,7.6,1.0,0.6897
+252,1978,Group Stage,Sweden,Austria,Estadio Monumental,Buenos Aires,Europe,Europe,South America,0.0,23,65,12561.0,11812.0,-0.0749,12,76000,7.6,1.0,0.7334
+253,1978,Group Stage,Sweden,France,Estadio Monumental,Buenos Aires,Europe,Europe,South America,0.0,23,65,12561.0,11051.0,-0.151,12,76000,7.6,1.0,0.722
+254,1978,Group Stage,Austria,France,Estadio Monumental,Buenos Aires,Europe,Europe,South America,0.0,23,65,11812.0,11051.0,-0.0761,12,76000,7.6,1.0,0.7332
+255,1978,Group Stage,Scotland,Italy,Estadio Monumental,Buenos Aires,Europe,Europe,South America,0.0,23,65,11335.0,11152.0,-0.0183,12,76000,7.6,1.0,0.7419
+256,1978,Group Stage,Scotland,Poland,Estadio Monumental,Buenos Aires,Europe,Europe,South America,0.0,23,65,11335.0,12326.0,0.0991,12,76000,7.6,1.0,0.7298
+257,1978,Group Stage,Scotland,Brazil,Estadio Monumental,Buenos Aires,Europe,South America,South America,-1.0,23,65,11335.0,2339.0,-0.8996,12,76000,7.6,1.0,0.4597
+258,1978,Group Stage,Italy,Poland,Estadio Monumental,Buenos Aires,Europe,Europe,South America,0.0,23,65,11152.0,12326.0,0.1174,12,76000,7.6,1.0,0.727
+259,1978,Group Stage,Italy,Brazil,Estadio Monumental,Buenos Aires,Europe,South America,South America,-1.0,23,65,11152.0,2339.0,-0.8813,12,76000,7.6,1.0,0.4624
+260,1978,Group Stage,Poland,Brazil,Estadio Monumental,Buenos Aires,Europe,South America,South America,-1.0,23,65,12326.0,2339.0,-0.9987,12,76000,7.6,1.0,0.4448
+261,1978,Group Stage,Tunisia,West Germany,Estadio Monumental,Buenos Aires,Africa,Europe,South America,0.0,23,65,10644.0,11909.0,0.1265,12,76000,7.6,1.0,0.7257
+262,1978,Group Stage,Tunisia,Hungary,Estadio Monumental,Buenos Aires,Africa,Europe,South America,0.0,23,65,10644.0,11931.0,0.1287,12,76000,7.6,1.0,0.7253
+263,1978,Group Stage,Tunisia,Spain,Estadio Monumental,Buenos Aires,Africa,Europe,South America,0.0,23,65,10644.0,10045.0,-0.0599,12,76000,7.6,1.0,0.7356
+264,1978,Group Stage,West Germany,Hungary,Estadio Monumental,Buenos Aires,Europe,Europe,South America,0.0,23,65,11909.0,11931.0,0.0022,12,76000,7.6,1.0,0.7443
+265,1978,Group Stage,West Germany,Spain,Estadio Monumental,Buenos Aires,Europe,Europe,South America,0.0,23,65,11909.0,10045.0,-0.1864,12,76000,7.6,1.0,0.7167
+266,1978,Group Stage,Hungary,Spain,Estadio Monumental,Buenos Aires,Europe,Europe,South America,0.0,23,65,11931.0,10045.0,-0.1886,12,76000,7.6,1.0,0.7163
+267,1978,Group Stage,Argentina,Peru,Estadio Monumental,Buenos Aires,South America,South America,South America,0.0,23,65,0.0,3138.0,0.3138,12,76000,7.6,1.0,0.6976
+268,1978,Group Stage,Argentina,Netherlands,Estadio Monumental,Buenos Aires,South America,Europe,South America,1.0,23,65,0.0,11448.0,1.1448,12,76000,7.6,1.0,0.7446
+269,1978,Group Stage,Argentina,Iran,Estadio Monumental,Buenos Aires,South America,Asia,South America,1.0,23,65,0.0,13777.0,1.3777,12,76000,7.6,1.0,0.7446
+270,1978,Group Stage,Peru,Netherlands,Estadio Monumental,Buenos Aires,South America,Europe,South America,1.0,23,65,3138.0,11448.0,0.831,12,76000,7.6,1.0,0.77
+271,1978,Group Stage,Peru,Iran,Estadio Monumental,Buenos Aires,South America,Asia,South America,1.0,23,65,3138.0,13777.0,1.0639,12,76000,7.6,1.0,0.7446
+272,1978,Group Stage,Netherlands,Iran,Estadio Monumental,Buenos Aires,Europe,Asia,South America,0.0,23,65,11448.0,13777.0,0.2329,12,76000,7.6,1.0,0.7097
+273,1978,Round of 16,Sweden,France,Estadio Jose Amalfitani,Buenos Aires,Europe,Europe,South America,0.0,23,65,12561.0,11051.0,-0.151,15,49500,4.95,0.6513,0.6617
+274,1978,Round of 16,Hungary,Poland,Estadio Jose Amalfitani,Buenos Aires,Europe,Europe,South America,0.0,23,65,11931.0,12326.0,0.0395,15,49500,4.95,0.6513,0.6784
+275,1978,Round of 16,Argentina,Brazil,Estadio Jose Amalfitani,Buenos Aires,South America,South America,South America,0.0,23,65,0.0,2339.0,0.2339,15,49500,4.95,0.6513,0.6493
+276,1978,Round of 16,Netherlands,Spain,Estadio Jose Amalfitani,Buenos Aires,Europe,Europe,South America,0.0,23,65,11448.0,10045.0,-0.1403,15,49500,4.95,0.6513,0.6633
+277,1978,Quarter-Final,Brazil,Netherlands,Estadio Gigante de Arroyito,Rosario,South America,Europe,South America,1.0,22,68,2339.0,11448.0,0.9109,24,41000,4.1,0.5395,0.6784
+278,1978,Quarter-Final,France,Hungary,Estadio Gigante de Arroyito,Rosario,Europe,Europe,South America,0.0,22,68,11051.0,11931.0,0.088,24,41000,4.1,0.5395,0.6518
+279,1978,Semi-Final,France,Brazil,Estadio Mario Alberto Kempes,Cordoba,Europe,South America,South America,-1.0,18,62,11051.0,2339.0,-0.8712,440,57000,5.7,0.75,0.4165
+280,1982,Group Stage,Kuwait,France,Camp Nou,Barcelona,Asia,Europe,Europe,-1.0,22,68,4797.0,1057.0,-0.374,48,99354,9.94,1.0,0.5591
+281,1982,Group Stage,Kuwait,Czechoslovakia,Camp Nou,Barcelona,Asia,Europe,Europe,-1.0,22,68,4797.0,1773.0,-0.3024,48,99354,9.94,1.0,0.5699
+282,1982,Group Stage,Kuwait,Sweden,Camp Nou,Barcelona,Asia,Europe,Europe,-1.0,22,68,4797.0,2594.0,-0.2203,48,99354,9.94,1.0,0.5822
+283,1982,Group Stage,France,Czechoslovakia,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,1057.0,1773.0,0.0716,48,99354,9.94,1.0,0.7545
+284,1982,Group Stage,France,Sweden,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,1057.0,2594.0,0.1537,48,99354,9.94,1.0,0.7422
+285,1982,Group Stage,Czechoslovakia,Sweden,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,1773.0,2594.0,0.0821,48,99354,9.94,1.0,0.7529
+286,1982,Group Stage,Yugoslavia,El Salvador,Camp Nou,Barcelona,Europe,North America,Europe,1.0,22,68,2032.0,8650.0,0.6618,48,99354,9.94,1.0,0.816
+287,1982,Group Stage,Yugoslavia,Austria,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,2032.0,1812.0,-0.022,48,99354,9.94,1.0,0.7619
+288,1982,Group Stage,Yugoslavia,Chile,Camp Nou,Barcelona,Europe,South America,Europe,1.0,22,68,2032.0,10707.0,0.8675,48,99354,9.94,1.0,0.7851
+289,1982,Group Stage,El Salvador,Austria,Camp Nou,Barcelona,North America,Europe,Europe,-1.0,22,68,8650.0,1812.0,-0.6838,48,99354,9.94,1.0,0.5127
+290,1982,Group Stage,El Salvador,Chile,Camp Nou,Barcelona,North America,South America,Europe,0.0,22,68,8650.0,10707.0,0.2057,48,99354,9.94,1.0,0.7344
+291,1982,Group Stage,Austria,Chile,Camp Nou,Barcelona,Europe,South America,Europe,1.0,22,68,1812.0,10707.0,0.8895,48,99354,9.94,1.0,0.7818
+292,1982,Group Stage,Poland,England,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,2289.0,1265.0,-0.1024,48,99354,9.94,1.0,0.7499
+293,1982,Group Stage,Poland,Scotland,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,2289.0,1724.0,-0.0565,48,99354,9.94,1.0,0.7568
+294,1982,Group Stage,Poland,Brazil,Camp Nou,Barcelona,Europe,South America,Europe,1.0,22,68,2289.0,7737.0,0.5448,48,99354,9.94,1.0,0.8335
+295,1982,Group Stage,England,Scotland,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,1265.0,1724.0,0.0459,48,99354,9.94,1.0,0.7583
+296,1982,Group Stage,England,Brazil,Camp Nou,Barcelona,Europe,South America,Europe,1.0,22,68,1265.0,7737.0,0.6472,48,99354,9.94,1.0,0.8181
+297,1982,Group Stage,Scotland,Brazil,Camp Nou,Barcelona,Europe,South America,Europe,1.0,22,68,1724.0,7737.0,0.6013,48,99354,9.94,1.0,0.825
+298,1982,Group Stage,West Germany,Soviet Union,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,1869.0,3441.0,0.1572,48,99354,9.94,1.0,0.7416
+299,1982,Group Stage,West Germany,Belgium,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,1869.0,1328.0,-0.0541,48,99354,9.94,1.0,0.7571
+300,1982,Group Stage,West Germany,Hungary,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,1869.0,1972.0,0.0103,48,99354,9.94,1.0,0.7637
+301,1982,Group Stage,Soviet Union,Belgium,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,3441.0,1328.0,-0.2113,48,99354,9.94,1.0,0.7335
+302,1982,Group Stage,Soviet Union,Hungary,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,3441.0,1972.0,-0.1469,48,99354,9.94,1.0,0.7432
+303,1982,Group Stage,Belgium,Hungary,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,1328.0,1972.0,0.0644,48,99354,9.94,1.0,0.7556
+304,1982,Group Stage,New Zealand,Argentina,Camp Nou,Barcelona,Oceania,South America,Europe,0.0,22,68,19854.0,10045.0,-0.9809,48,99354,9.94,1.0,0.6181
+305,1982,Group Stage,New Zealand,Northern Ireland,Camp Nou,Barcelona,Oceania,Europe,Europe,-1.0,22,68,19854.0,1587.0,-1.8267,48,99354,9.94,1.0,0.4652
+306,1982,Group Stage,New Zealand,Honduras,Camp Nou,Barcelona,Oceania,North America,Europe,0.0,22,68,19854.0,8454.0,-1.14,48,99354,9.94,1.0,0.6152
+307,1982,Group Stage,Argentina,Northern Ireland,Camp Nou,Barcelona,South America,Europe,Europe,-1.0,22,68,10045.0,1587.0,-0.8458,48,99354,9.94,1.0,0.4884
+308,1982,Group Stage,Argentina,Honduras,Camp Nou,Barcelona,South America,North America,Europe,0.0,22,68,10045.0,8454.0,-0.1591,48,99354,9.94,1.0,0.7414
+309,1982,Group Stage,Northern Ireland,Honduras,Camp Nou,Barcelona,Europe,North America,Europe,1.0,22,68,1587.0,8454.0,0.6867,48,99354,9.94,1.0,0.8122
+310,1982,Group Stage,Peru,Spain,Camp Nou,Barcelona,South America,Europe,Europe,-1.0,22,68,9502.0,0.0,-0.9502,48,99354,9.94,1.0,0.4727
+311,1982,Group Stage,Peru,Cameroon,Camp Nou,Barcelona,South America,Africa,Europe,0.0,22,68,9502.0,4346.0,-0.5156,48,99354,9.94,1.0,0.6879
+312,1982,Group Stage,Peru,Italy,Camp Nou,Barcelona,South America,Europe,Europe,-1.0,22,68,9502.0,1365.0,-0.8137,48,99354,9.94,1.0,0.4932
+313,1982,Group Stage,Spain,Cameroon,Camp Nou,Barcelona,Europe,Africa,Europe,1.0,22,68,0.0,4346.0,0.4346,48,99354,9.94,1.0,0.85
+314,1982,Group Stage,Spain,Italy,Camp Nou,Barcelona,Europe,Europe,Europe,0.0,22,68,0.0,1365.0,0.1365,48,99354,9.94,1.0,0.7448
+315,1982,Group Stage,Cameroon,Italy,Camp Nou,Barcelona,Africa,Europe,Europe,-1.0,22,68,4346.0,1365.0,-0.2981,48,99354,9.94,1.0,0.5705
+316,1982,Round of 16,Hungary,England,Santiago Bernabeu,Madrid,Europe,Europe,Europe,0.0,22,55,1972.0,1265.0,-0.0707,667,90000,9.0,0.9059,0.7443
+317,1982,Round of 16,Czechoslovakia,Belgium,Santiago Bernabeu,Madrid,Europe,Europe,Europe,0.0,22,55,1773.0,1328.0,-0.0445,667,90000,9.0,0.9059,0.7483
+318,1982,Round of 16,Austria,Chile,Santiago Bernabeu,Madrid,Europe,South America,Europe,1.0,22,55,1812.0,10707.0,0.8895,667,90000,9.0,0.9059,0.7715
+319,1982,Round of 16,Argentina,Italy,Santiago Bernabeu,Madrid,South America,Europe,Europe,-1.0,22,55,10045.0,1365.0,-0.868,667,90000,9.0,0.9059,0.4747
+320,1982,Round of 16,Spain,Northern Ireland,Santiago Bernabeu,Madrid,Europe,Europe,Europe,0.0,22,55,0.0,1587.0,0.1587,667,90000,9.0,0.9059,0.7311
+321,1982,Round of 16,France,Poland,Santiago Bernabeu,Madrid,Europe,Europe,Europe,0.0,22,55,1057.0,2289.0,0.1232,667,90000,9.0,0.9059,0.7365
+322,1982,Quarter-Final,Belgium,Austria,Estadio Vicente Calderon,Madrid,Europe,Europe,Europe,0.0,22,55,1328.0,1812.0,0.0484,667,65000,6.5,0.6542,0.6987
+323,1982,Quarter-Final,France,Hungary,Estadio Vicente Calderon,Madrid,Europe,Europe,Europe,0.0,22,55,1057.0,1972.0,0.0915,667,65000,6.5,0.6542,0.6922
+324,1982,Quarter-Final,Spain,Argentina,Estadio Vicente Calderon,Madrid,Europe,South America,Europe,1.0,22,55,0.0,10045.0,1.0045,667,65000,6.5,0.6542,0.706
+325,1982,Semi-Final,Spain,France,Estadio Mestalla,Valencia,Europe,Europe,Europe,0.0,22,65,0.0,1057.0,0.1057,15,55000,5.5,0.5536,0.6749
+326,1986,Group Stage,Soviet Union,Morocco,Estadio Azteca,Mexico City,Europe,Africa,North America,0.0,18,55,10717.0,9020.0,-0.1697,2200,115000,11.5,1.0,0.6707
+327,1986,Group Stage,Soviet Union,Canada,Estadio Azteca,Mexico City,Europe,North America,North America,-1.0,18,55,10717.0,3603.0,-0.7114,2200,115000,11.5,1.0,0.4395
+328,1986,Group Stage,Soviet Union,Iraq,Estadio Azteca,Mexico City,Europe,Asia,North America,0.0,18,55,10717.0,12991.0,0.2274,2200,115000,11.5,1.0,0.6621
+329,1986,Group Stage,Morocco,Canada,Estadio Azteca,Mexico City,Africa,North America,North America,-1.0,18,55,9020.0,3603.0,-0.5417,2200,115000,11.5,1.0,0.4649
+330,1986,Group Stage,Morocco,Iraq,Estadio Azteca,Mexico City,Africa,Asia,North America,0.0,18,55,9020.0,12991.0,0.3971,2200,115000,11.5,1.0,0.6366
+331,1986,Group Stage,Canada,Iraq,Estadio Azteca,Mexico City,North America,Asia,North America,1.0,18,55,3603.0,12991.0,0.9388,2200,115000,11.5,1.0,0.7054
+332,1986,Group Stage,South Korea,Spain,Estadio Azteca,Mexico City,Asia,Europe,North America,0.0,18,55,12053.0,9063.0,-0.299,2200,115000,11.5,1.0,0.6513
+333,1986,Group Stage,South Korea,Northern Ireland,Estadio Azteca,Mexico City,Asia,Europe,North America,0.0,18,55,12053.0,8462.0,-0.3591,2200,115000,11.5,1.0,0.6423
+334,1986,Group Stage,South Korea,Scotland,Estadio Azteca,Mexico City,Asia,Europe,North America,0.0,18,55,12053.0,8590.0,-0.3463,2200,115000,11.5,1.0,0.6442
+335,1986,Group Stage,Spain,Northern Ireland,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9063.0,8462.0,-0.0601,2200,115000,11.5,1.0,0.6872
+336,1986,Group Stage,Spain,Scotland,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9063.0,8590.0,-0.0473,2200,115000,11.5,1.0,0.6891
+337,1986,Group Stage,Northern Ireland,Scotland,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,8462.0,8590.0,0.0128,2200,115000,11.5,1.0,0.6943
+338,1986,Group Stage,England,France,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,8931.0,9191.0,0.026,2200,115000,11.5,1.0,0.6923
+339,1986,Group Stage,England,Uruguay,Estadio Azteca,Mexico City,Europe,South America,North America,0.0,18,55,8931.0,7547.0,-0.1384,2200,115000,11.5,1.0,0.6754
+340,1986,Group Stage,England,Italy,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,8931.0,10241.0,0.131,2200,115000,11.5,1.0,0.6765
+341,1986,Group Stage,France,Uruguay,Estadio Azteca,Mexico City,Europe,South America,North America,0.0,18,55,9191.0,7547.0,-0.1644,2200,115000,11.5,1.0,0.6715
+342,1986,Group Stage,France,Italy,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9191.0,10241.0,0.105,2200,115000,11.5,1.0,0.6804
+343,1986,Group Stage,Uruguay,Italy,Estadio Azteca,Mexico City,South America,Europe,North America,0.0,18,55,7547.0,10241.0,0.2694,2200,115000,11.5,1.0,0.6558
+344,1986,Group Stage,Bulgaria,Mexico,Estadio Azteca,Mexico City,Europe,North America,North America,-1.0,18,55,10942.0,0.0,-1.0942,2200,115000,11.5,1.0,0.3962
+345,1986,Group Stage,Bulgaria,Argentina,Estadio Azteca,Mexico City,Europe,South America,North America,0.0,18,55,10942.0,7386.0,-0.3556,2200,115000,11.5,1.0,0.6428
+346,1986,Group Stage,Bulgaria,Poland,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,10942.0,10183.0,-0.0759,2200,115000,11.5,1.0,0.6848
+347,1986,Group Stage,Mexico,Argentina,Estadio Azteca,Mexico City,North America,South America,North America,1.0,18,55,0.0,7386.0,0.7386,2200,115000,11.5,1.0,0.7354
+348,1986,Group Stage,Mexico,Poland,Estadio Azteca,Mexico City,North America,Europe,North America,1.0,18,55,0.0,10183.0,1.0183,2200,115000,11.5,1.0,0.6962
+349,1986,Group Stage,Argentina,Poland,Estadio Azteca,Mexico City,South America,Europe,North America,0.0,18,55,7386.0,10183.0,0.2797,2200,115000,11.5,1.0,0.6542
+350,1986,Group Stage,Switzerland,Portugal,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9630.0,8675.0,-0.0955,2200,115000,11.5,1.0,0.6819
+351,1986,Group Stage,Switzerland,West Germany,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9630.0,9728.0,0.0098,2200,115000,11.5,1.0,0.6947
+352,1986,Group Stage,Switzerland,Brazil,Estadio Azteca,Mexico City,Europe,South America,North America,0.0,18,55,9630.0,6831.0,-0.2799,2200,115000,11.5,1.0,0.6542
+353,1986,Group Stage,Portugal,West Germany,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,8675.0,9728.0,0.1053,2200,115000,11.5,1.0,0.6804
+354,1986,Group Stage,Portugal,Brazil,Estadio Azteca,Mexico City,Europe,South America,North America,0.0,18,55,8675.0,6831.0,-0.1844,2200,115000,11.5,1.0,0.6685
+355,1986,Group Stage,West Germany,Brazil,Estadio Azteca,Mexico City,Europe,South America,North America,0.0,18,55,9728.0,6831.0,-0.2897,2200,115000,11.5,1.0,0.6527
+356,1986,Group Stage,Belgium,Denmark,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9255.0,9511.0,0.0256,2200,115000,11.5,1.0,0.6923
+357,1986,Group Stage,Belgium,USA,Estadio Azteca,Mexico City,Europe,North America,North America,-1.0,18,55,9255.0,3034.0,-0.6221,2200,115000,11.5,1.0,0.4529
+358,1986,Group Stage,Belgium,Hungary,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9255.0,10360.0,0.1105,2200,115000,11.5,1.0,0.6796
+359,1986,Group Stage,Denmark,USA,Estadio Azteca,Mexico City,Europe,North America,North America,-1.0,18,55,9511.0,3034.0,-0.6477,2200,115000,11.5,1.0,0.449
+360,1986,Group Stage,Denmark,Hungary,Estadio Azteca,Mexico City,Europe,Europe,North America,0.0,18,55,9511.0,10360.0,0.0849,2200,115000,11.5,1.0,0.6834
+361,1986,Group Stage,USA,Hungary,Estadio Azteca,Mexico City,North America,Europe,North America,1.0,18,55,3034.0,10360.0,0.7326,2200,115000,11.5,1.0,0.7363
+362,1986,Round of 16,South Korea,Spain,Estadio Jalisco,Guadalajara,Asia,Europe,North America,0.0,21,50,12053.0,9063.0,-0.299,1566,56000,5.6,0.487,0.5754
+363,1986,Round of 16,Argentina,Mexico,Estadio Jalisco,Guadalajara,South America,North America,North America,-1.0,21,50,7386.0,0.0,-0.7386,1566,56000,5.6,0.487,0.3595
+364,1986,Round of 16,Canada,Portugal,Estadio Jalisco,Guadalajara,North America,Europe,North America,1.0,21,50,3603.0,8675.0,0.5072,1566,56000,5.6,0.487,0.6942
+365,1986,Round of 16,USA,Soviet Union,Estadio Jalisco,Guadalajara,North America,Europe,North America,1.0,21,50,3034.0,10717.0,0.7683,1566,56000,5.6,0.487,0.655
+366,1986,Round of 16,Brazil,France,Estadio Jalisco,Guadalajara,South America,Europe,North America,0.0,21,50,6831.0,9191.0,0.236,1566,56000,5.6,0.487,0.5848
+367,1986,Round of 16,Denmark,England,Estadio Jalisco,Guadalajara,Europe,Europe,North America,0.0,21,50,9511.0,8931.0,-0.058,1566,56000,5.6,0.487,0.6115
+368,1986,Quarter-Final,Soviet Union,Portugal,Estadio Cuauhtemoc,Puebla,Europe,Europe,North America,0.0,17,58,10717.0,8675.0,-0.2042,2175,46000,4.6,0.4,0.52
+369,1986,Quarter-Final,France,Spain,Estadio Cuauhtemoc,Puebla,Europe,Europe,North America,0.0,17,58,9191.0,9063.0,-0.0128,2175,46000,4.6,0.4,0.5487
+370,1986,Quarter-Final,Argentina,Denmark,Estadio Cuauhtemoc,Puebla,South America,Europe,North America,0.0,17,58,7386.0,9511.0,0.2125,2175,46000,4.6,0.4,0.5187
+371,1986,Semi-Final,France,Argentina,Estadio Universitario,Monterrey,Europe,South America,North America,0.0,23,60,9191.0,7386.0,-0.1805,540,44000,4.4,0.3826,0.611
+372,1990,Group Stage,Switzerland,Uruguay,Stadio Olimpico,Rome,Europe,South America,Europe,1.0,24,60,692.0,11034.0,1.0342,21,86000,8.6,1.0,0.7601
+373,1990,Group Stage,Switzerland,Mexico,Stadio Olimpico,Rome,Europe,North America,Europe,1.0,24,60,692.0,10241.0,0.9549,21,86000,8.6,1.0,0.7669
+374,1990,Group Stage,Switzerland,Czechoslovakia,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,692.0,923.0,0.0231,21,86000,8.6,1.0,0.7566
+375,1990,Group Stage,Uruguay,Mexico,Stadio Olimpico,Rome,South America,North America,Europe,0.0,24,60,11034.0,10241.0,-0.0793,21,86000,8.6,1.0,0.7482
+376,1990,Group Stage,Uruguay,Czechoslovakia,Stadio Olimpico,Rome,South America,Europe,Europe,-1.0,24,60,11034.0,923.0,-1.0111,21,86000,8.6,1.0,0.4601
+377,1990,Group Stage,Mexico,Czechoslovakia,Stadio Olimpico,Rome,North America,Europe,Europe,-1.0,24,60,10241.0,923.0,-0.9318,21,86000,8.6,1.0,0.4703
+378,1990,Group Stage,South Korea,USA,Stadio Olimpico,Rome,Asia,North America,Europe,0.0,24,60,8965.0,7215.0,-0.175,21,86000,8.6,1.0,0.7338
+379,1990,Group Stage,South Korea,France,Stadio Olimpico,Rome,Asia,Europe,Europe,-1.0,24,60,8965.0,1112.0,-0.7853,21,86000,8.6,1.0,0.4923
+380,1990,Group Stage,South Korea,Costa Rica,Stadio Olimpico,Rome,Asia,North America,Europe,0.0,24,60,8965.0,9813.0,0.0848,21,86000,8.6,1.0,0.7474
+381,1990,Group Stage,USA,France,Stadio Olimpico,Rome,North America,Europe,Europe,-1.0,24,60,7215.0,1112.0,-0.6103,21,86000,8.6,1.0,0.5185
+382,1990,Group Stage,USA,Costa Rica,Stadio Olimpico,Rome,North America,North America,Europe,0.0,24,60,7215.0,9813.0,0.2598,21,86000,8.6,1.0,0.7211
+383,1990,Group Stage,France,Costa Rica,Stadio Olimpico,Rome,Europe,North America,Europe,1.0,24,60,1112.0,9813.0,0.8701,21,86000,8.6,1.0,0.7796
+384,1990,Group Stage,Sweden,England,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,1973.0,1432.0,-0.0541,21,86000,8.6,1.0,0.752
+385,1990,Group Stage,Sweden,Netherlands,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,1973.0,1300.0,-0.0673,21,86000,8.6,1.0,0.75
+386,1990,Group Stage,Sweden,Egypt,Stadio Olimpico,Rome,Europe,Africa,Europe,1.0,24,60,1973.0,2133.0,0.016,21,86000,8.6,1.0,0.9077
+387,1990,Group Stage,England,Netherlands,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,1432.0,1300.0,-0.0132,21,86000,8.6,1.0,0.7581
+388,1990,Group Stage,England,Egypt,Stadio Olimpico,Rome,Europe,Africa,Europe,1.0,24,60,1432.0,2133.0,0.0701,21,86000,8.6,1.0,0.8996
+389,1990,Group Stage,Netherlands,Egypt,Stadio Olimpico,Rome,Europe,Africa,Europe,1.0,24,60,1300.0,2133.0,0.0833,21,86000,8.6,1.0,0.8976
+390,1990,Group Stage,Soviet Union,Austria,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,2377.0,764.0,-0.1613,21,86000,8.6,1.0,0.7359
+391,1990,Group Stage,Soviet Union,Italy,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,2377.0,0.0,-0.2377,21,86000,8.6,1.0,0.7244
+392,1990,Group Stage,Soviet Union,Argentina,Stadio Olimpico,Rome,Europe,South America,Europe,1.0,24,60,2377.0,11152.0,0.8775,21,86000,8.6,1.0,0.7785
+393,1990,Group Stage,Austria,Italy,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,764.0,0.0,-0.0764,21,86000,8.6,1.0,0.7486
+394,1990,Group Stage,Austria,Argentina,Stadio Olimpico,Rome,Europe,South America,Europe,1.0,24,60,764.0,11152.0,1.0388,21,86000,8.6,1.0,0.7601
+395,1990,Group Stage,Italy,Argentina,Stadio Olimpico,Rome,Europe,South America,Europe,1.0,24,60,0.0,11152.0,1.1152,21,86000,8.6,1.0,0.7601
+396,1990,Group Stage,West Germany,Scotland,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,1181.0,1924.0,0.0743,21,86000,8.6,1.0,0.7489
+397,1990,Group Stage,West Germany,Yugoslavia,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,1181.0,722.0,-0.0459,21,86000,8.6,1.0,0.7532
+398,1990,Group Stage,West Germany,Spain,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,1181.0,1365.0,0.0184,21,86000,8.6,1.0,0.7573
+399,1990,Group Stage,Scotland,Yugoslavia,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,1924.0,722.0,-0.1202,21,86000,8.6,1.0,0.7421
+400,1990,Group Stage,Scotland,Spain,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,1924.0,1365.0,-0.0559,21,86000,8.6,1.0,0.7517
+401,1990,Group Stage,Yugoslavia,Spain,Stadio Olimpico,Rome,Europe,Europe,Europe,0.0,24,60,722.0,1365.0,0.0643,21,86000,8.6,1.0,0.7504
+402,1990,Group Stage,Brazil,Colombia,Stadio Olimpico,Rome,South America,South America,Europe,0.0,24,60,8907.0,9378.0,0.0471,21,86000,8.6,1.0,0.753
+403,1990,Group Stage,Brazil,Cameroon,Stadio Olimpico,Rome,South America,Africa,Europe,0.0,24,60,8907.0,4238.0,-0.4669,21,86000,8.6,1.0,0.6901
+404,1990,Group Stage,Brazil,Romania,Stadio Olimpico,Rome,South America,Europe,Europe,-1.0,24,60,8907.0,1136.0,-0.7771,21,86000,8.6,1.0,0.4935
+405,1990,Group Stage,Colombia,Cameroon,Stadio Olimpico,Rome,South America,Africa,Europe,0.0,24,60,9378.0,4238.0,-0.514,21,86000,8.6,1.0,0.683
+406,1990,Group Stage,Colombia,Romania,Stadio Olimpico,Rome,South America,Europe,Europe,-1.0,24,60,9378.0,1136.0,-0.8242,21,86000,8.6,1.0,0.4865
+407,1990,Group Stage,Cameroon,Romania,Stadio Olimpico,Rome,Africa,Europe,Europe,-1.0,24,60,4238.0,1136.0,-0.3102,21,86000,8.6,1.0,0.5636
+408,1990,Round of 16,France,Brazil,San Siro,Milan,Europe,South America,Europe,1.0,23,58,1112.0,8907.0,0.7795,122,85000,8.5,0.9884,0.8029
+409,1990,Round of 16,England,Italy,San Siro,Milan,Europe,Europe,Europe,0.0,23,58,1432.0,0.0,-0.1432,122,85000,8.5,0.9884,0.7483
+410,1990,Round of 16,Colombia,South Korea,San Siro,Milan,South America,Asia,Europe,0.0,23,58,9378.0,8965.0,-0.0413,122,85000,8.5,0.9884,0.7636
+411,1990,Round of 16,Yugoslavia,Czechoslovakia,San Siro,Milan,Europe,Europe,Europe,0.0,23,58,722.0,923.0,0.0201,122,85000,8.5,0.9884,0.7668
+412,1990,Round of 16,Spain,Sweden,San Siro,Milan,Europe,Europe,Europe,0.0,23,58,1365.0,1973.0,0.0608,122,85000,8.5,0.9884,0.7607
+413,1990,Round of 16,Mexico,Argentina,San Siro,Milan,North America,South America,Europe,0.0,23,58,10241.0,11152.0,0.0911,122,85000,8.5,0.9884,0.7561
+414,1990,Quarter-Final,Spain,South Korea,Stadio San Paolo,Naples,Europe,Asia,Europe,1.0,26,65,1365.0,8965.0,0.76,17,72000,7.2,0.8372,0.7275
+415,1990,Quarter-Final,France,Mexico,Stadio San Paolo,Naples,Europe,North America,Europe,1.0,26,65,1112.0,10241.0,0.9129,17,72000,7.2,0.8372,0.7046
+416,1990,Quarter-Final,Italy,Czechoslovakia,Stadio San Paolo,Naples,Europe,Europe,Europe,0.0,26,65,0.0,923.0,0.0923,17,72000,7.2,0.8372,0.6777
+417,1990,Semi-Final,France,Spain,Stadio delle Alpi,Turin,Europe,Europe,Europe,0.0,22,62,1112.0,1365.0,0.0253,240,67000,6.7,0.7791,0.7178
+418,1994,Group Stage,Cameroon,South Korea,Rose Bowl,Pasadena,Africa,Asia,North America,0.0,22,60,9613.0,11162.0,0.1549,171,94000,9.4,1.0,0.7573
+419,1994,Group Stage,Cameroon,Colombia,Rose Bowl,Pasadena,Africa,South America,North America,0.0,22,60,9613.0,3814.0,-0.5799,171,94000,9.4,1.0,0.6935
+420,1994,Group Stage,Cameroon,Switzerland,Rose Bowl,Pasadena,Africa,Europe,North America,0.0,22,60,9613.0,6597.0,-0.3016,171,94000,9.4,1.0,0.7353
+421,1994,Group Stage,South Korea,Colombia,Rose Bowl,Pasadena,Asia,South America,North America,0.0,22,60,11162.0,3814.0,-0.7348,171,94000,9.4,1.0,0.6703
+422,1994,Group Stage,South Korea,Switzerland,Rose Bowl,Pasadena,Asia,Europe,North America,0.0,22,60,11162.0,6597.0,-0.4565,171,94000,9.4,1.0,0.7121
+423,1994,Group Stage,Colombia,Switzerland,Rose Bowl,Pasadena,South America,Europe,North America,0.0,22,60,3814.0,6597.0,0.2783,171,94000,9.4,1.0,0.7388
+424,1994,Group Stage,Belgium,Netherlands,Rose Bowl,Pasadena,Europe,Europe,North America,0.0,22,60,6222.0,6187.0,-0.0035,171,94000,9.4,1.0,0.78
+425,1994,Group Stage,Belgium,Morocco,Rose Bowl,Pasadena,Europe,Africa,North America,0.0,22,60,6222.0,6146.0,-0.0076,171,94000,9.4,1.0,0.7794
+426,1994,Group Stage,Belgium,Greece,Rose Bowl,Pasadena,Europe,Europe,North America,0.0,22,60,6222.0,8248.0,0.2026,171,94000,9.4,1.0,0.7501
+427,1994,Group Stage,Netherlands,Morocco,Rose Bowl,Pasadena,Europe,Africa,North America,0.0,22,60,6187.0,6146.0,-0.0041,171,94000,9.4,1.0,0.7799
+428,1994,Group Stage,Netherlands,Greece,Rose Bowl,Pasadena,Europe,Europe,North America,0.0,22,60,6187.0,8248.0,0.2061,171,94000,9.4,1.0,0.7496
+429,1994,Group Stage,Morocco,Greece,Rose Bowl,Pasadena,Africa,Europe,North America,0.0,22,60,6146.0,8248.0,0.2102,171,94000,9.4,1.0,0.749
+430,1994,Group Stage,Mexico,USA,Rose Bowl,Pasadena,North America,North America,North America,0.0,22,60,3034.0,0.0,-0.3034,171,94000,9.4,1.0,0.735
+431,1994,Group Stage,Mexico,Russia,Rose Bowl,Pasadena,North America,Europe,North America,1.0,22,60,3034.0,7816.0,0.4782,171,94000,9.4,1.0,0.8588
+432,1994,Group Stage,Mexico,Brazil,Rose Bowl,Pasadena,North America,South America,North America,1.0,22,60,3034.0,6794.0,0.376,171,94000,9.4,1.0,0.8741
+433,1994,Group Stage,USA,Russia,Rose Bowl,Pasadena,North America,Europe,North America,1.0,22,60,0.0,7816.0,0.7816,171,94000,9.4,1.0,0.8133
+434,1994,Group Stage,USA,Brazil,Rose Bowl,Pasadena,North America,South America,North America,1.0,22,60,0.0,6794.0,0.6794,171,94000,9.4,1.0,0.8286
+435,1994,Group Stage,Russia,Brazil,Rose Bowl,Pasadena,Europe,South America,North America,0.0,22,60,7816.0,6794.0,-0.1022,171,94000,9.4,1.0,0.7652
+436,1994,Group Stage,Nigeria,Argentina,Rose Bowl,Pasadena,Africa,South America,North America,0.0,22,60,8724.0,8394.0,-0.033,171,94000,9.4,1.0,0.7756
+437,1994,Group Stage,Nigeria,Sweden,Rose Bowl,Pasadena,Africa,Europe,North America,0.0,22,60,8724.0,6638.0,-0.2086,171,94000,9.4,1.0,0.7492
+438,1994,Group Stage,Nigeria,Norway,Rose Bowl,Pasadena,Africa,Europe,North America,0.0,22,60,8724.0,6229.0,-0.2495,171,94000,9.4,1.0,0.7431
+439,1994,Group Stage,Argentina,Sweden,Rose Bowl,Pasadena,South America,Europe,North America,0.0,22,60,8394.0,6638.0,-0.1756,171,94000,9.4,1.0,0.7542
+440,1994,Group Stage,Argentina,Norway,Rose Bowl,Pasadena,South America,Europe,North America,0.0,22,60,8394.0,6229.0,-0.2165,171,94000,9.4,1.0,0.7481
+441,1994,Group Stage,Sweden,Norway,Rose Bowl,Pasadena,Europe,Europe,North America,0.0,22,60,6638.0,6229.0,-0.0409,171,94000,9.4,1.0,0.7744
+442,1994,Group Stage,Bulgaria,Saudi Arabia,Rose Bowl,Pasadena,Europe,Asia,North America,0.0,22,60,7908.0,10837.0,0.2929,171,94000,9.4,1.0,0.7366
+443,1994,Group Stage,Bulgaria,Spain,Rose Bowl,Pasadena,Europe,Europe,North America,0.0,22,60,7908.0,6087.0,-0.1821,171,94000,9.4,1.0,0.7532
+444,1994,Group Stage,Bulgaria,Romania,Rose Bowl,Pasadena,Europe,Europe,North America,0.0,22,60,7908.0,7977.0,0.0069,171,94000,9.4,1.0,0.7795
+445,1994,Group Stage,Saudi Arabia,Spain,Rose Bowl,Pasadena,Asia,Europe,North America,0.0,22,60,10837.0,6087.0,-0.475,171,94000,9.4,1.0,0.7093
+446,1994,Group Stage,Saudi Arabia,Romania,Rose Bowl,Pasadena,Asia,Europe,North America,0.0,22,60,10837.0,7977.0,-0.286,171,94000,9.4,1.0,0.7376
+447,1994,Group Stage,Spain,Romania,Rose Bowl,Pasadena,Europe,Europe,North America,0.0,22,60,6087.0,7977.0,0.189,171,94000,9.4,1.0,0.7522
+448,1994,Round of 16,Romania,Argentina,Stanford Stadium,Stanford,Europe,South America,North America,0.0,18,65,7977.0,8394.0,0.0417,22,86500,8.65,0.9202,0.7507
+449,1994,Round of 16,Switzerland,Spain,Stanford Stadium,Stanford,Europe,Europe,North America,0.0,18,65,6597.0,6087.0,-0.051,22,86500,8.65,0.9202,0.7493
+450,1994,Round of 16,Brazil,Netherlands,Stanford Stadium,Stanford,South America,Europe,North America,0.0,18,65,6794.0,6187.0,-0.0607,22,86500,8.65,0.9202,0.7479
+451,1994,Round of 16,Colombia,Mexico,Stanford Stadium,Stanford,South America,North America,North America,-1.0,18,65,3814.0,3034.0,-0.078,22,86500,8.65,0.9202,0.5953
+452,1994,Round of 16,Norway,Belgium,Stanford Stadium,Stanford,Europe,Europe,North America,0.0,18,65,6229.0,6222.0,-0.0007,22,86500,8.65,0.9202,0.7569
+453,1994,Quarter-Final,Belgium,Brazil,Pontiac Silverdome,Detroit,Europe,South America,North America,0.0,22,68,6222.0,6794.0,0.0572,183,80300,8.03,0.8543,0.7158
+454,1994,Quarter-Final,Argentina,Spain,Pontiac Silverdome,Detroit,South America,Europe,North America,0.0,22,68,8394.0,6087.0,-0.2307,183,80300,8.03,0.8543,0.6898
+455,1994,Semi-Final,Brazil,Spain,Cotton Bowl,Dallas,South America,Europe,North America,0.0,28,55,6794.0,6087.0,-0.0707,141,72000,7.2,0.766,0.6793
+456,1998,Group Stage,Romania,Scotland,Stade de France,Paris,Europe,Europe,Europe,0.0,20,68,1876.0,863.0,-0.1013,35,80000,8.0,1.0,0.7542
+457,1998,Group Stage,Romania,Spain,Stade de France,Paris,Europe,Europe,Europe,0.0,20,68,1876.0,1057.0,-0.0819,35,80000,8.0,1.0,0.7571
+458,1998,Group Stage,Romania,England,Stade de France,Paris,Europe,Europe,Europe,0.0,20,68,1876.0,336.0,-0.154,35,80000,8.0,1.0,0.7462
+459,1998,Group Stage,Scotland,Spain,Stade de France,Paris,Europe,Europe,Europe,0.0,20,68,863.0,1057.0,0.0194,35,80000,8.0,1.0,0.7664
+460,1998,Group Stage,Scotland,England,Stade de France,Paris,Europe,Europe,Europe,0.0,20,68,863.0,336.0,-0.0527,35,80000,8.0,1.0,0.7614
+461,1998,Group Stage,Spain,England,Stade de France,Paris,Europe,Europe,Europe,0.0,20,68,1057.0,336.0,-0.0721,35,80000,8.0,1.0,0.7585
+462,1998,Group Stage,USA,Argentina,Stade de France,Paris,North America,South America,Europe,0.0,20,68,6157.0,11051.0,0.4894,35,80000,8.0,1.0,0.6959
+463,1998,Group Stage,USA,Bulgaria,Stade de France,Paris,North America,Europe,Europe,-1.0,20,68,6157.0,1761.0,-0.4396,35,80000,8.0,1.0,0.5534
+464,1998,Group Stage,USA,Chile,Stade de France,Paris,North America,South America,Europe,0.0,20,68,6157.0,11655.0,0.5498,35,80000,8.0,1.0,0.6869
+465,1998,Group Stage,Argentina,Bulgaria,Stade de France,Paris,South America,Europe,Europe,-1.0,20,68,11051.0,1761.0,-0.929,35,80000,8.0,1.0,0.48
+466,1998,Group Stage,Argentina,Chile,Stade de France,Paris,South America,South America,Europe,0.0,20,68,11051.0,11655.0,0.0604,35,80000,8.0,1.0,0.7603
+467,1998,Group Stage,Bulgaria,Chile,Stade de France,Paris,Europe,South America,Europe,1.0,20,68,1761.0,11655.0,0.9894,35,80000,8.0,1.0,0.7709
+468,1998,Group Stage,Italy,Paraguay,Stade de France,Paris,Europe,South America,Europe,1.0,20,68,1112.0,10160.0,0.9048,35,80000,8.0,1.0,0.7836
+469,1998,Group Stage,Italy,Yugoslavia,Stade de France,Paris,Europe,Europe,Europe,0.0,20,68,1112.0,1453.0,0.0341,35,80000,8.0,1.0,0.7642
+470,1998,Group Stage,Italy,Japan,Stade de France,Paris,Europe,Asia,Europe,1.0,20,68,1112.0,9709.0,0.8597,35,80000,8.0,1.0,0.7904
+471,1998,Group Stage,Paraguay,Yugoslavia,Stade de France,Paris,South America,Europe,Europe,-1.0,20,68,10160.0,1453.0,-0.8707,35,80000,8.0,1.0,0.4887
+472,1998,Group Stage,Paraguay,Japan,Stade de France,Paris,South America,Asia,Europe,0.0,20,68,10160.0,9709.0,-0.0451,35,80000,8.0,1.0,0.7626
+473,1998,Group Stage,Yugoslavia,Japan,Stade de France,Paris,Europe,Asia,Europe,1.0,20,68,1453.0,9709.0,0.8256,35,80000,8.0,1.0,0.7955
+474,1998,Group Stage,Brazil,Nigeria,Stade de France,Paris,South America,Africa,Europe,0.0,20,68,8727.0,4716.0,-0.4011,35,80000,8.0,1.0,0.7092
+475,1998,Group Stage,Brazil,France,Stade de France,Paris,South America,Europe,Europe,-1.0,20,68,8727.0,0.0,-0.8727,35,80000,8.0,1.0,0.4884
+476,1998,Group Stage,Brazil,Colombia,Stade de France,Paris,South America,South America,Europe,0.0,20,68,8727.0,8622.0,-0.0105,35,80000,8.0,1.0,0.7678
+477,1998,Group Stage,Nigeria,France,Stade de France,Paris,Africa,Europe,Europe,-1.0,20,68,4716.0,0.0,-0.4716,35,80000,8.0,1.0,0.5486
+478,1998,Group Stage,Nigeria,Colombia,Stade de France,Paris,Africa,South America,Europe,0.0,20,68,4716.0,8622.0,0.3906,35,80000,8.0,1.0,0.7108
+479,1998,Group Stage,France,Colombia,Stade de France,Paris,Europe,South America,Europe,1.0,20,68,0.0,8622.0,0.8622,35,80000,8.0,1.0,0.79
+480,1998,Group Stage,Belgium,South Africa,Stade de France,Paris,Europe,Africa,Europe,1.0,20,68,273.0,8685.0,0.8412,35,80000,8.0,1.0,0.7932
+481,1998,Group Stage,Belgium,Mexico,Stade de France,Paris,Europe,North America,Europe,1.0,20,68,273.0,9191.0,0.8918,35,80000,8.0,1.0,0.7856
+482,1998,Group Stage,Belgium,Jamaica,Stade de France,Paris,Europe,North America,Europe,1.0,20,68,273.0,7722.0,0.7449,35,80000,8.0,1.0,0.8076
+483,1998,Group Stage,South Africa,Mexico,Stade de France,Paris,Africa,North America,Europe,0.0,20,68,8685.0,9191.0,0.0506,35,80000,8.0,1.0,0.7618
+484,1998,Group Stage,South Africa,Jamaica,Stade de France,Paris,Africa,North America,Europe,0.0,20,68,8685.0,7722.0,-0.0963,35,80000,8.0,1.0,0.7549
+485,1998,Group Stage,Mexico,Jamaica,Stade de France,Paris,North America,North America,Europe,0.0,20,68,9191.0,7722.0,-0.1469,35,80000,8.0,1.0,0.7473
+486,1998,Group Stage,Morocco,South Korea,Stade de France,Paris,Africa,Asia,Europe,0.0,20,68,1819.0,8963.0,0.7144,35,80000,8.0,1.0,0.6622
+487,1998,Group Stage,Morocco,Iran,Stade de France,Paris,Africa,Asia,Europe,0.0,20,68,1819.0,4212.0,0.2393,35,80000,8.0,1.0,0.7335
+488,1998,Group Stage,Morocco,Germany,Stade de France,Paris,Africa,Europe,Europe,-1.0,20,68,1819.0,877.0,-0.0942,35,80000,8.0,1.0,0.6052
+489,1998,Group Stage,South Korea,Iran,Stade de France,Paris,Asia,Asia,Europe,0.0,20,68,8963.0,4212.0,-0.4751,35,80000,8.0,1.0,0.6981
+490,1998,Group Stage,South Korea,Germany,Stade de France,Paris,Asia,Europe,Europe,-1.0,20,68,8963.0,877.0,-0.8086,35,80000,8.0,1.0,0.4981
+491,1998,Group Stage,Iran,Germany,Stade de France,Paris,Asia,Europe,Europe,-1.0,20,68,4212.0,877.0,-0.3335,35,80000,8.0,1.0,0.5693
+492,1998,Group Stage,Netherlands,Croatia,Stade de France,Paris,Europe,Europe,Europe,0.0,20,68,430.0,1086.0,0.0656,35,80000,8.0,1.0,0.7595
+493,1998,Group Stage,Netherlands,Cameroon,Stade de France,Paris,Europe,Africa,Europe,1.0,20,68,430.0,5090.0,0.466,35,80000,8.0,1.0,0.8494
+494,1998,Group Stage,Netherlands,Saudi Arabia,Stade de France,Paris,Europe,Asia,Europe,1.0,20,68,430.0,4685.0,0.4255,35,80000,8.0,1.0,0.8555
+495,1998,Group Stage,Croatia,Cameroon,Stade de France,Paris,Europe,Africa,Europe,1.0,20,68,1086.0,5090.0,0.4004,35,80000,8.0,1.0,0.8593
+496,1998,Group Stage,Croatia,Saudi Arabia,Stade de France,Paris,Europe,Asia,Europe,1.0,20,68,1086.0,4685.0,0.3599,35,80000,8.0,1.0,0.8654
+497,1998,Group Stage,Cameroon,Saudi Arabia,Stade de France,Paris,Africa,Asia,Europe,0.0,20,68,5090.0,4685.0,-0.0405,35,80000,8.0,1.0,0.7633
+498,1998,Group Stage,Norway,Denmark,Stade de France,Paris,Europe,Europe,Europe,0.0,20,68,1336.0,1029.0,-0.0307,35,80000,8.0,1.0,0.7647
+499,1998,Group Stage,Norway,Sweden,Stade de France,Paris,Europe,Europe,Europe,0.0,20,68,1336.0,1541.0,0.0205,35,80000,8.0,1.0,0.7663
+500,1998,Group Stage,Norway,Tunisia,Stade de France,Paris,Europe,Africa,Europe,1.0,20,68,1336.0,1490.0,0.0154,35,80000,8.0,1.0,0.917
+501,1998,Group Stage,Denmark,Sweden,Stade de France,Paris,Europe,Europe,Europe,0.0,20,68,1029.0,1541.0,0.0512,35,80000,8.0,1.0,0.7617
+502,1998,Group Stage,Denmark,Tunisia,Stade de France,Paris,Europe,Africa,Europe,1.0,20,68,1029.0,1490.0,0.0461,35,80000,8.0,1.0,0.9124
+503,1998,Group Stage,Sweden,Tunisia,Stade de France,Paris,Europe,Africa,Europe,1.0,20,68,1541.0,1490.0,-0.0051,35,80000,8.0,1.0,0.9186
+504,1998,Round of 16,Cameroon,Italy,Stade Velodrome,Marseille,Africa,Europe,Europe,-1.0,22,65,5090.0,1112.0,-0.3978,35,60000,6.0,0.75,0.5042
+505,1998,Round of 16,Norway,Spain,Stade Velodrome,Marseille,Europe,Europe,Europe,0.0,22,65,1336.0,1057.0,-0.0279,35,60000,6.0,0.75,0.7097
+506,1998,Round of 16,Mexico,Paraguay,Stade Velodrome,Marseille,North America,South America,Europe,0.0,22,65,9191.0,10160.0,0.0969,35,60000,6.0,0.75,0.6994
+507,1998,Round of 16,France,Iran,Stade Velodrome,Marseille,Europe,Asia,Europe,1.0,22,65,0.0,4212.0,0.4212,35,60000,6.0,0.75,0.8007
+508,1998,Round of 16,Brazil,England,Stade Velodrome,Marseille,South America,Europe,Europe,-1.0,22,65,8727.0,336.0,-0.8391,35,60000,6.0,0.75,0.4381
+509,1998,Round of 16,Argentina,Sweden,Stade Velodrome,Marseille,South America,Europe,Europe,-1.0,22,65,11051.0,1541.0,-0.951,35,60000,6.0,0.75,0.4213
+510,1998,Round of 16,Germany,Belgium,Stade Velodrome,Marseille,Europe,Europe,Europe,0.0,22,65,877.0,273.0,-0.0604,35,60000,6.0,0.75,0.7049
+511,1998,Round of 16,Netherlands,USA,Stade Velodrome,Marseille,Europe,North America,Europe,1.0,22,65,430.0,6157.0,0.5727,35,60000,6.0,0.75,0.778
+512,1998,Quarter-Final,Argentina,Italy,Parc des Princes,Paris,South America,Europe,Europe,-1.0,20,68,11051.0,1112.0,-0.9939,32,48000,4.8,0.6,0.4
+513,1998,Quarter-Final,Spain,Germany,Parc des Princes,Paris,Europe,Europe,Europe,0.0,20,68,1057.0,877.0,-0.018,32,48000,4.8,0.6,0.6964
+514,1998,Quarter-Final,Mexico,France,Parc des Princes,Paris,North America,Europe,Europe,-1.0,20,68,9191.0,0.0,-0.9191,32,48000,4.8,0.6,0.4112
+515,1998,Quarter-Final,Brazil,Netherlands,Parc des Princes,Paris,South America,Europe,Europe,-1.0,20,68,8727.0,430.0,-0.8297,32,48000,4.8,0.6,0.4246
+516,1998,Semi-Final,France,Netherlands,Stade Gerland,Lyon,Europe,Europe,Europe,0.0,19,70,0.0,430.0,0.043,175,44000,4.4,0.55,0.6573
+517,1998,Semi-Final,Italy,Germany,Stade Gerland,Lyon,Europe,Europe,Europe,0.0,19,70,1112.0,877.0,-0.0235,175,44000,4.4,0.55,0.6603
+518,1998,Third Place,France,Germany,Stade Gerland,Lyon,Europe,Europe,Europe,0.0,19,70,0.0,877.0,0.0877,175,44000,4.4,0.55,0.6506
+519,2002,Group Stage,Russia,South Africa,Seoul World Cup Stadium,Seoul,Europe,Africa,Asia,0.0,17,65,6603.0,12448.0,0.5845,85,66704,6.67,0.9223,0.6359
+520,2002,Group Stage,Russia,Poland,Seoul World Cup Stadium,Seoul,Europe,Europe,Asia,0.0,17,65,6603.0,7741.0,0.1138,85,66704,6.67,0.9223,0.7066
+521,2002,Group Stage,Russia,Italy,Seoul World Cup Stadium,Seoul,Europe,Europe,Asia,0.0,17,65,6603.0,8965.0,0.2362,85,66704,6.67,0.9223,0.6882
+522,2002,Group Stage,South Africa,Poland,Seoul World Cup Stadium,Seoul,Africa,Europe,Asia,0.0,17,65,12448.0,7741.0,-0.4707,85,66704,6.67,0.9223,0.653
+523,2002,Group Stage,South Africa,Italy,Seoul World Cup Stadium,Seoul,Africa,Europe,Asia,0.0,17,65,12448.0,8965.0,-0.3483,85,66704,6.67,0.9223,0.6714
+524,2002,Group Stage,Poland,Italy,Seoul World Cup Stadium,Seoul,Europe,Europe,Asia,0.0,17,65,7741.0,8965.0,0.1224,85,66704,6.67,0.9223,0.7053
+525,2002,Group Stage,Denmark,Mexico,Seoul World Cup Stadium,Seoul,Europe,North America,Asia,0.0,17,65,7935.0,12053.0,0.4118,85,66704,6.67,0.9223,0.6619
+526,2002,Group Stage,Denmark,Croatia,Seoul World Cup Stadium,Seoul,Europe,Europe,Asia,0.0,17,65,7935.0,8467.0,0.0532,85,66704,6.67,0.9223,0.7156
+527,2002,Group Stage,Denmark,Tunisia,Seoul World Cup Stadium,Seoul,Europe,Africa,Asia,0.0,17,65,7935.0,9501.0,0.1566,85,66704,6.67,0.9223,0.7001
+528,2002,Group Stage,Mexico,Croatia,Seoul World Cup Stadium,Seoul,North America,Europe,Asia,0.0,17,65,12053.0,8467.0,-0.3586,85,66704,6.67,0.9223,0.6698
+529,2002,Group Stage,Mexico,Tunisia,Seoul World Cup Stadium,Seoul,North America,Africa,Asia,0.0,17,65,12053.0,9501.0,-0.2552,85,66704,6.67,0.9223,0.6853
+530,2002,Group Stage,Croatia,Tunisia,Seoul World Cup Stadium,Seoul,Europe,Africa,Asia,0.0,17,65,8467.0,9501.0,0.1034,85,66704,6.67,0.9223,0.7081
+531,2002,Group Stage,Costa Rica,Turkey,Seoul World Cup Stadium,Seoul,North America,Europe,Asia,0.0,17,65,13821.0,7744.0,-0.6077,85,66704,6.67,0.9223,0.6325
+532,2002,Group Stage,Costa Rica,Senegal,Seoul World Cup Stadium,Seoul,North America,Africa,Asia,0.0,17,65,13821.0,13118.0,-0.0703,85,66704,6.67,0.9223,0.7131
+533,2002,Group Stage,Costa Rica,Japan,Seoul World Cup Stadium,Seoul,North America,Asia,Asia,-1.0,17,65,13821.0,1152.0,-1.2669,85,66704,6.67,0.9223,0.4236
+534,2002,Group Stage,Turkey,Senegal,Seoul World Cup Stadium,Seoul,Europe,Africa,Asia,0.0,17,65,7744.0,13118.0,0.5374,85,66704,6.67,0.9223,0.643
+535,2002,Group Stage,Turkey,Japan,Seoul World Cup Stadium,Seoul,Europe,Asia,Asia,-1.0,17,65,7744.0,1152.0,-0.6592,85,66704,6.67,0.9223,0.4747
+536,2002,Group Stage,Senegal,Japan,Seoul World Cup Stadium,Seoul,Africa,Asia,Asia,-1.0,17,65,13118.0,1152.0,-1.1966,85,66704,6.67,0.9223,0.4236
+537,2002,Group Stage,USA,Saudi Arabia,Seoul World Cup Stadium,Seoul,North America,Asia,Asia,-1.0,17,65,11162.0,7550.0,-0.3612,85,66704,6.67,0.9223,0.5194
+538,2002,Group Stage,USA,Paraguay,Seoul World Cup Stadium,Seoul,North America,South America,Asia,0.0,17,65,11162.0,18580.0,0.7418,85,66704,6.67,0.9223,0.6124
+539,2002,Group Stage,USA,Uruguay,Seoul World Cup Stadium,Seoul,North America,South America,Asia,0.0,17,65,11162.0,19600.0,0.8438,85,66704,6.67,0.9223,0.5971
+540,2002,Group Stage,Saudi Arabia,Paraguay,Seoul World Cup Stadium,Seoul,Asia,South America,Asia,1.0,17,65,7550.0,18580.0,1.103,85,66704,6.67,0.9223,0.7236
+541,2002,Group Stage,Saudi Arabia,Uruguay,Seoul World Cup Stadium,Seoul,Asia,South America,Asia,1.0,17,65,7550.0,19600.0,1.205,85,66704,6.67,0.9223,0.7236
+542,2002,Group Stage,Paraguay,Uruguay,Seoul World Cup Stadium,Seoul,South America,South America,Asia,0.0,17,65,18580.0,19600.0,0.102,85,66704,6.67,0.9223,0.7083
+543,2002,Group Stage,South Korea,Nigeria,Seoul World Cup Stadium,Seoul,Asia,Africa,Asia,1.0,17,65,0.0,12399.0,1.2399,85,66704,6.67,0.9223,0.7236
+544,2002,Group Stage,South Korea,China,Seoul World Cup Stadium,Seoul,Asia,Asia,Asia,0.0,17,65,0.0,953.0,0.0953,85,66704,6.67,0.9223,0.7093
+545,2002,Group Stage,South Korea,Spain,Seoul World Cup Stadium,Seoul,Asia,Europe,Asia,1.0,17,65,0.0,9995.0,0.9995,85,66704,6.67,0.9223,0.7237
+546,2002,Group Stage,Nigeria,China,Seoul World Cup Stadium,Seoul,Africa,Asia,Asia,-1.0,17,65,12399.0,953.0,-1.1446,85,66704,6.67,0.9223,0.4236
+547,2002,Group Stage,Nigeria,Spain,Seoul World Cup Stadium,Seoul,Africa,Europe,Asia,0.0,17,65,12399.0,9995.0,-0.2404,85,66704,6.67,0.9223,0.6876
+548,2002,Group Stage,China,Spain,Seoul World Cup Stadium,Seoul,Asia,Europe,Asia,1.0,17,65,953.0,9995.0,0.9042,85,66704,6.67,0.9223,0.738
+549,2002,Group Stage,Portugal,Argentina,Seoul World Cup Stadium,Seoul,Europe,South America,Asia,0.0,17,65,10416.0,19426.0,0.901,85,66704,6.67,0.9223,0.5885
+550,2002,Group Stage,Portugal,Sweden,Seoul World Cup Stadium,Seoul,Europe,Europe,Asia,0.0,17,65,10416.0,7430.0,-0.2986,85,66704,6.67,0.9223,0.6788
+551,2002,Group Stage,Portugal,Germany,Seoul World Cup Stadium,Seoul,Europe,Europe,Asia,0.0,17,65,10416.0,8127.0,-0.2289,85,66704,6.67,0.9223,0.6893
+552,2002,Group Stage,Argentina,Sweden,Seoul World Cup Stadium,Seoul,South America,Europe,Asia,0.0,17,65,19426.0,7430.0,-1.1996,85,66704,6.67,0.9223,0.5736
+553,2002,Group Stage,Argentina,Germany,Seoul World Cup Stadium,Seoul,South America,Europe,Asia,0.0,17,65,19426.0,8127.0,-1.1299,85,66704,6.67,0.9223,0.5736
+554,2002,Group Stage,Sweden,Germany,Seoul World Cup Stadium,Seoul,Europe,Europe,Asia,0.0,17,65,7430.0,8127.0,0.0697,85,66704,6.67,0.9223,0.7132
+555,2002,Group Stage,England,Ecuador,Seoul World Cup Stadium,Seoul,Europe,South America,Asia,0.0,17,65,8855.0,15103.0,0.6248,85,66704,6.67,0.9223,0.6299
+556,2002,Group Stage,England,Slovenia,Seoul World Cup Stadium,Seoul,Europe,Europe,Asia,0.0,17,65,8855.0,8533.0,-0.0322,85,66704,6.67,0.9223,0.7188
+557,2002,Group Stage,England,Cameroon,Seoul World Cup Stadium,Seoul,Europe,Africa,Asia,0.0,17,65,8855.0,11948.0,0.3093,85,66704,6.67,0.9223,0.6772
+558,2002,Group Stage,Ecuador,Slovenia,Seoul World Cup Stadium,Seoul,South America,Europe,Asia,0.0,17,65,15103.0,8533.0,-0.657,85,66704,6.67,0.9223,0.6251
+559,2002,Group Stage,Ecuador,Cameroon,Seoul World Cup Stadium,Seoul,South America,Africa,Asia,0.0,17,65,15103.0,11948.0,-0.3155,85,66704,6.67,0.9223,0.6763
+560,2002,Group Stage,Slovenia,Cameroon,Seoul World Cup Stadium,Seoul,Europe,Africa,Asia,0.0,17,65,8533.0,11948.0,0.3415,85,66704,6.67,0.9223,0.6724
+561,2002,Round of 16,Spain,South Korea,Daegu World Cup Stadium,Daegu,Europe,Asia,Asia,-1.0,18,62,9995.0,0.0,-0.9995,35,66622,6.66,0.9211,0.4478
+562,2002,Round of 16,USA,Portugal,Daegu World Cup Stadium,Daegu,North America,Europe,Asia,0.0,18,62,11162.0,10416.0,-0.0746,35,66622,6.66,0.9211,0.7366
+563,2002,Round of 16,Ecuador,Denmark,Daegu World Cup Stadium,Daegu,South America,Europe,Asia,0.0,18,62,15103.0,7935.0,-0.7168,35,66622,6.66,0.9211,0.6402
+564,2002,Round of 16,Argentina,Turkey,Daegu World Cup Stadium,Daegu,South America,Europe,Asia,0.0,18,62,19426.0,7744.0,-1.1682,35,66622,6.66,0.9211,0.5977
+565,2002,Round of 16,Costa Rica,England,Daegu World Cup Stadium,Daegu,North America,Europe,Asia,0.0,18,62,13821.0,8855.0,-0.4966,35,66622,6.66,0.9211,0.6733
+566,2002,Round of 16,Poland,Croatia,Daegu World Cup Stadium,Daegu,Europe,Europe,Asia,0.0,18,62,7741.0,8467.0,0.0726,35,66622,6.66,0.9211,0.7369
+567,2002,Round of 16,Uruguay,Italy,Daegu World Cup Stadium,Daegu,South America,Europe,Asia,0.0,18,62,19600.0,8965.0,-1.0635,35,66622,6.66,0.9211,0.5977
+568,2002,Quarter-Final,England,South Korea,Jeju World Cup Stadium,Seogwipo,Europe,Asia,Asia,-1.0,18,70,8855.0,0.0,-0.8855,15,35657,3.57,0.493,0.3661
+569,2002,Quarter-Final,Denmark,USA,Jeju World Cup Stadium,Seogwipo,Europe,North America,Asia,0.0,18,70,7935.0,11162.0,0.3227,15,35657,3.57,0.493,0.6005
+570,2002,Quarter-Final,Italy,Poland,Jeju World Cup Stadium,Seogwipo,Europe,Europe,Asia,0.0,18,70,8965.0,7741.0,-0.1224,15,35657,3.57,0.493,0.6305
+571,2002,Semi-Final,Denmark,Italy,Daejeon World Cup Stadium,Daejeon,Europe,Europe,Asia,0.0,17,65,7935.0,8965.0,0.103,78,41000,4.1,0.5669,0.6486
+572,2006,Group Stage,Costa Rica,Germany,Olympiastadion,Berlin,North America,Europe,Europe,-1.0,19,65,9637.0,0.0,-0.9637,34,74000,7.4,1.0,0.4687
+573,2006,Group Stage,Costa Rica,Saudi Arabia,Olympiastadion,Berlin,North America,Asia,Europe,0.0,19,65,9637.0,4165.0,-0.5472,34,74000,7.4,1.0,0.6811
+574,2006,Group Stage,Costa Rica,Poland,Olympiastadion,Berlin,North America,Europe,Europe,-1.0,19,65,9637.0,517.0,-0.912,34,74000,7.4,1.0,0.4764
+575,2006,Group Stage,Germany,Saudi Arabia,Olympiastadion,Berlin,Europe,Asia,Europe,1.0,19,65,0.0,4165.0,0.4165,34,74000,7.4,1.0,0.8507
+576,2006,Group Stage,Germany,Poland,Olympiastadion,Berlin,Europe,Europe,Europe,0.0,19,65,0.0,517.0,0.0517,34,74000,7.4,1.0,0.7555
+577,2006,Group Stage,Saudi Arabia,Poland,Olympiastadion,Berlin,Asia,Europe,Europe,-1.0,19,65,4165.0,517.0,-0.3648,34,74000,7.4,1.0,0.5585
+578,2006,Group Stage,Paraguay,Portugal,Olympiastadion,Berlin,South America,Europe,Europe,-1.0,19,65,11030.0,2310.0,-0.872,34,74000,7.4,1.0,0.4824
+579,2006,Group Stage,Paraguay,Tunisia,Olympiastadion,Berlin,South America,Africa,Europe,0.0,19,65,11030.0,1764.0,-0.9266,34,74000,7.4,1.0,0.6242
+580,2006,Group Stage,Paraguay,Czech Republic,Olympiastadion,Berlin,South America,Europe,Europe,-1.0,19,65,11030.0,276.0,-1.0754,34,74000,7.4,1.0,0.4632
+581,2006,Group Stage,Portugal,Tunisia,Olympiastadion,Berlin,Europe,Africa,Europe,1.0,19,65,2310.0,1764.0,-0.0546,34,74000,7.4,1.0,0.905
+582,2006,Group Stage,Portugal,Czech Republic,Olympiastadion,Berlin,Europe,Europe,Europe,0.0,19,65,2310.0,276.0,-0.2034,34,74000,7.4,1.0,0.7327
+583,2006,Group Stage,Tunisia,Czech Republic,Olympiastadion,Berlin,Africa,Europe,Europe,-1.0,19,65,1764.0,276.0,-0.1488,34,74000,7.4,1.0,0.5909
+584,2006,Group Stage,Spain,Sweden,Olympiastadion,Berlin,Europe,Europe,Europe,0.0,19,65,1869.0,810.0,-0.1059,34,74000,7.4,1.0,0.7473
+585,2006,Group Stage,Spain,USA,Olympiastadion,Berlin,Europe,North America,Europe,1.0,19,65,1869.0,6709.0,0.484,34,74000,7.4,1.0,0.8406
+586,2006,Group Stage,Spain,Brazil,Olympiastadion,Berlin,Europe,South America,Europe,1.0,19,65,1869.0,9591.0,0.7722,34,74000,7.4,1.0,0.7974
+587,2006,Group Stage,Sweden,USA,Olympiastadion,Berlin,Europe,North America,Europe,1.0,19,65,810.0,6709.0,0.5899,34,74000,7.4,1.0,0.8247
+588,2006,Group Stage,Sweden,Brazil,Olympiastadion,Berlin,Europe,South America,Europe,1.0,19,65,810.0,9591.0,0.8781,34,74000,7.4,1.0,0.7815
+589,2006,Group Stage,USA,Brazil,Olympiastadion,Berlin,North America,South America,Europe,0.0,19,65,6709.0,9591.0,0.2882,34,74000,7.4,1.0,0.72
+590,2006,Group Stage,Netherlands,France,Olympiastadion,Berlin,Europe,Europe,Europe,0.0,19,65,576.0,877.0,0.0301,34,74000,7.4,1.0,0.7587
+591,2006,Group Stage,Netherlands,Ecuador,Olympiastadion,Berlin,Europe,South America,Europe,1.0,19,65,576.0,10154.0,0.9578,34,74000,7.4,1.0,0.7696
+592,2006,Group Stage,Netherlands,South Korea,Olympiastadion,Berlin,Europe,Asia,Europe,1.0,19,65,576.0,8127.0,0.7551,34,74000,7.4,1.0,0.8
+593,2006,Group Stage,France,Ecuador,Olympiastadion,Berlin,Europe,South America,Europe,1.0,19,65,877.0,10154.0,0.9277,34,74000,7.4,1.0,0.7741
+594,2006,Group Stage,France,South Korea,Olympiastadion,Berlin,Europe,Asia,Europe,1.0,19,65,877.0,8127.0,0.725,34,74000,7.4,1.0,0.8045
+595,2006,Group Stage,Ecuador,South Korea,Olympiastadion,Berlin,South America,Asia,Europe,0.0,19,65,10154.0,8127.0,-0.2027,34,74000,7.4,1.0,0.7328
+596,2006,Group Stage,Switzerland,Ukraine,Olympiastadion,Berlin,Europe,Europe,Europe,0.0,19,65,744.0,1201.0,0.0457,34,74000,7.4,1.0,0.7564
+597,2006,Group Stage,Switzerland,England,Olympiastadion,Berlin,Europe,Europe,Europe,0.0,19,65,744.0,929.0,0.0185,34,74000,7.4,1.0,0.7604
+598,2006,Group Stage,Switzerland,Ivory Coast,Olympiastadion,Berlin,Europe,Africa,Europe,1.0,19,65,744.0,5485.0,0.4741,34,74000,7.4,1.0,0.8421
+599,2006,Group Stage,Ukraine,England,Olympiastadion,Berlin,Europe,Europe,Europe,0.0,19,65,1201.0,929.0,-0.0272,34,74000,7.4,1.0,0.7591
+600,2006,Group Stage,Ukraine,Ivory Coast,Olympiastadion,Berlin,Europe,Africa,Europe,1.0,19,65,1201.0,5485.0,0.4284,34,74000,7.4,1.0,0.849
+601,2006,Group Stage,England,Ivory Coast,Olympiastadion,Berlin,Europe,Africa,Europe,1.0,19,65,929.0,5485.0,0.4556,34,74000,7.4,1.0,0.8449
+602,2006,Group Stage,Ghana,Australia,Olympiastadion,Berlin,Africa,Oceania,Europe,0.0,19,65,5362.0,16067.0,1.0705,34,74000,7.4,1.0,0.6132
+603,2006,Group Stage,Ghana,Argentina,Olympiastadion,Berlin,Africa,South America,Europe,0.0,19,65,5362.0,11909.0,0.6547,34,74000,7.4,1.0,0.665
+604,2006,Group Stage,Ghana,Italy,Olympiastadion,Berlin,Africa,Europe,Europe,-1.0,19,65,5362.0,1181.0,-0.4181,34,74000,7.4,1.0,0.5505
+605,2006,Group Stage,Australia,Argentina,Olympiastadion,Berlin,Oceania,South America,Europe,0.0,19,65,16067.0,11909.0,-0.4158,34,74000,7.4,1.0,0.7009
+606,2006,Group Stage,Australia,Italy,Olympiastadion,Berlin,Oceania,Europe,Europe,-1.0,19,65,16067.0,1181.0,-1.4886,34,74000,7.4,1.0,0.4632
+607,2006,Group Stage,Argentina,Italy,Olympiastadion,Berlin,South America,Europe,Europe,-1.0,19,65,11909.0,1181.0,-1.0728,34,74000,7.4,1.0,0.4632
+608,2006,Group Stage,Croatia,Mexico,Olympiastadion,Berlin,Europe,North America,Europe,1.0,19,65,768.0,9728.0,0.896,34,74000,7.4,1.0,0.7788
+609,2006,Group Stage,Croatia,Iran,Olympiastadion,Berlin,Europe,Asia,Europe,1.0,19,65,768.0,3504.0,0.2736,34,74000,7.4,1.0,0.8722
+610,2006,Group Stage,Croatia,Japan,Olympiastadion,Berlin,Europe,Asia,Europe,1.0,19,65,768.0,8917.0,0.8149,34,74000,7.4,1.0,0.791
+611,2006,Group Stage,Mexico,Iran,Olympiastadion,Berlin,North America,Asia,Europe,0.0,19,65,9728.0,3504.0,-0.6224,34,74000,7.4,1.0,0.6699
+612,2006,Group Stage,Mexico,Japan,Olympiastadion,Berlin,North America,Asia,Europe,0.0,19,65,9728.0,8917.0,-0.0811,34,74000,7.4,1.0,0.7511
+613,2006,Group Stage,Iran,Japan,Olympiastadion,Berlin,Asia,Asia,Europe,0.0,19,65,3504.0,8917.0,0.5413,34,74000,7.4,1.0,0.682
+614,2006,Round of 16,France,Brazil,Allianz Arena,Munich,Europe,South America,Europe,1.0,18,68,877.0,9591.0,0.8714,519,66000,6.6,0.8919,0.7136
+615,2006,Round of 16,Netherlands,Germany,Allianz Arena,Munich,Europe,Europe,Europe,0.0,18,68,576.0,0.0,-0.0576,519,66000,6.6,0.8919,0.6857
+616,2006,Round of 16,Mexico,Spain,Allianz Arena,Munich,North America,Europe,Europe,-1.0,18,68,9728.0,1869.0,-0.7859,519,66000,6.6,0.8919,0.4265
+617,2006,Round of 16,Croatia,Paraguay,Allianz Arena,Munich,Europe,South America,Europe,1.0,18,68,768.0,11030.0,1.0262,519,66000,6.6,0.8919,0.6943
+618,2006,Round of 16,Switzerland,Portugal,Allianz Arena,Munich,Europe,Europe,Europe,0.0,18,68,744.0,2310.0,0.1566,519,66000,6.6,0.8919,0.6709
+619,2006,Round of 16,Poland,Argentina,Allianz Arena,Munich,Europe,South America,Europe,1.0,18,68,517.0,11909.0,1.1392,519,66000,6.6,0.8919,0.6943
+620,2006,Round of 16,England,Italy,Allianz Arena,Munich,Europe,Europe,Europe,0.0,18,68,929.0,1181.0,0.0252,519,66000,6.6,0.8919,0.6906
+621,2006,Quarter-Final,England,Paraguay,Westfalenstadion,Dortmund,Europe,South America,Europe,1.0,18,70,929.0,11030.0,1.0101,75,67000,6.7,0.9054,0.7163
+622,2006,Quarter-Final,Argentina,Spain,Westfalenstadion,Dortmund,South America,Europe,Europe,-1.0,18,70,11909.0,1869.0,-1.004,75,67000,6.7,0.9054,0.4163
+623,2006,Quarter-Final,Netherlands,Brazil,Westfalenstadion,Dortmund,Europe,South America,Europe,1.0,18,70,576.0,9591.0,0.9015,75,67000,6.7,0.9054,0.7311
+624,2006,Semi-Final,Argentina,Netherlands,MHPArena,Stuttgart,South America,Europe,Europe,-1.0,18,68,11909.0,576.0,-1.1333,255,53200,5.32,0.7189,0.3807
+625,2010,Group Stage,Brazil,South Africa,Soccer City,Johannesburg,South America,Africa,Africa,-1.0,16,55,7889.0,0.0,-0.7889,1753,94700,9.47,1.0,0.4135
+626,2010,Group Stage,Brazil,Mexico,Soccer City,Johannesburg,South America,North America,Africa,0.0,16,55,7889.0,14592.0,0.6703,1753,94700,9.47,1.0,0.5813
+627,2010,Group Stage,Brazil,Ghana,Soccer City,Johannesburg,South America,Africa,Africa,-1.0,16,55,7889.0,4638.0,-0.3251,1753,94700,9.47,1.0,0.4831
+628,2010,Group Stage,South Africa,Mexico,Soccer City,Johannesburg,Africa,North America,Africa,1.0,16,55,0.0,14592.0,1.4592,1753,94700,9.47,1.0,0.6819
+629,2010,Group Stage,South Africa,Ghana,Soccer City,Johannesburg,Africa,Africa,Africa,0.0,16,55,0.0,4638.0,0.4638,1753,94700,9.47,1.0,0.6123
+630,2010,Group Stage,Mexico,Ghana,Soccer City,Johannesburg,North America,Africa,Africa,-1.0,16,55,14592.0,4638.0,-0.9954,1753,94700,9.47,1.0,0.3825
+631,2010,Group Stage,Slovakia,Japan,Soccer City,Johannesburg,Europe,Asia,Africa,0.0,16,55,8281.0,13501.0,0.522,1753,94700,9.47,1.0,0.6036
+632,2010,Group Stage,Slovakia,Germany,Soccer City,Johannesburg,Europe,Europe,Africa,0.0,16,55,8281.0,8814.0,0.0533,1753,94700,9.47,1.0,0.6739
+633,2010,Group Stage,Slovakia,Uruguay,Soccer City,Johannesburg,Europe,South America,Africa,0.0,16,55,8281.0,7931.0,-0.035,1753,94700,9.47,1.0,0.6766
+634,2010,Group Stage,Japan,Germany,Soccer City,Johannesburg,Asia,Europe,Africa,0.0,16,55,13501.0,8814.0,-0.4687,1753,94700,9.47,1.0,0.6115
+635,2010,Group Stage,Japan,Uruguay,Soccer City,Johannesburg,Asia,South America,Africa,0.0,16,55,13501.0,7931.0,-0.557,1753,94700,9.47,1.0,0.5983
+636,2010,Group Stage,Germany,Uruguay,Soccer City,Johannesburg,Europe,South America,Africa,0.0,16,55,8814.0,7931.0,-0.0883,1753,94700,9.47,1.0,0.6686
+637,2010,Group Stage,Portugal,Slovenia,Soccer City,Johannesburg,Europe,Europe,Africa,0.0,16,55,8145.0,8103.0,-0.0042,1753,94700,9.47,1.0,0.6812
+638,2010,Group Stage,Portugal,Denmark,Soccer City,Johannesburg,Europe,Europe,Africa,0.0,16,55,8145.0,9172.0,0.1027,1753,94700,9.47,1.0,0.6664
+639,2010,Group Stage,Portugal,Argentina,Soccer City,Johannesburg,Europe,South America,Africa,0.0,16,55,8145.0,8131.0,-0.0014,1753,94700,9.47,1.0,0.6816
+640,2010,Group Stage,Slovenia,Denmark,Soccer City,Johannesburg,Europe,Europe,Africa,0.0,16,55,8103.0,9172.0,0.1069,1753,94700,9.47,1.0,0.6658
+641,2010,Group Stage,Slovenia,Argentina,Soccer City,Johannesburg,Europe,South America,Africa,0.0,16,55,8103.0,8131.0,0.0028,1753,94700,9.47,1.0,0.6814
+642,2010,Group Stage,Denmark,Argentina,Soccer City,Johannesburg,Europe,South America,Africa,0.0,16,55,9172.0,8131.0,-0.1041,1753,94700,9.47,1.0,0.6662
+643,2010,Group Stage,New Zealand,Italy,Soccer City,Johannesburg,Oceania,Europe,Africa,0.0,16,55,11809.0,7688.0,-0.4121,1753,94700,9.47,1.0,0.62
+644,2010,Group Stage,New Zealand,Cameroon,Soccer City,Johannesburg,Oceania,Africa,Africa,-1.0,16,55,11809.0,3742.0,-0.8067,1753,94700,9.47,1.0,0.4108
+645,2010,Group Stage,New Zealand,Netherlands,Soccer City,Johannesburg,Oceania,Europe,Africa,0.0,16,55,11809.0,8975.0,-0.2834,1753,94700,9.47,1.0,0.6393
+646,2010,Group Stage,Italy,Cameroon,Soccer City,Johannesburg,Europe,Africa,Africa,-1.0,16,55,7688.0,3742.0,-0.3946,1753,94700,9.47,1.0,0.4727
+647,2010,Group Stage,Italy,Netherlands,Soccer City,Johannesburg,Europe,Europe,Africa,0.0,16,55,7688.0,8975.0,0.1287,1753,94700,9.47,1.0,0.6625
+648,2010,Group Stage,Cameroon,Netherlands,Soccer City,Johannesburg,Africa,Europe,Africa,1.0,16,55,3742.0,8975.0,0.5233,1753,94700,9.47,1.0,0.7534
+649,2010,Group Stage,Nigeria,North Korea,Soccer City,Johannesburg,Africa,Asia,Africa,1.0,16,55,4472.0,12383.0,0.7911,1753,94700,9.47,1.0,0.7132
+650,2010,Group Stage,Nigeria,England,Soccer City,Johannesburg,Africa,Europe,Africa,1.0,16,55,4472.0,9019.0,0.4547,1753,94700,9.47,1.0,0.7636
+651,2010,Group Stage,Nigeria,Greece,Soccer City,Johannesburg,Africa,Europe,Africa,1.0,16,55,4472.0,7099.0,0.2627,1753,94700,9.47,1.0,0.7924
+652,2010,Group Stage,North Korea,England,Soccer City,Johannesburg,Asia,Europe,Africa,0.0,16,55,12383.0,9019.0,-0.3364,1753,94700,9.47,1.0,0.6314
+653,2010,Group Stage,North Korea,Greece,Soccer City,Johannesburg,Asia,Europe,Africa,0.0,16,55,12383.0,7099.0,-0.5284,1753,94700,9.47,1.0,0.6026
+654,2010,Group Stage,England,Greece,Soccer City,Johannesburg,Europe,Europe,Africa,0.0,16,55,9019.0,7099.0,-0.192,1753,94700,9.47,1.0,0.6531
+655,2010,Group Stage,South Korea,Serbia,Soccer City,Johannesburg,Asia,Europe,Africa,0.0,16,55,12448.0,7878.0,-0.457,1753,94700,9.47,1.0,0.6133
+656,2010,Group Stage,South Korea,Switzerland,Soccer City,Johannesburg,Asia,Europe,Africa,0.0,16,55,12448.0,8347.0,-0.4101,1753,94700,9.47,1.0,0.6203
+657,2010,Group Stage,South Korea,Honduras,Soccer City,Johannesburg,Asia,North America,Africa,0.0,16,55,12448.0,13201.0,0.0753,1753,94700,9.47,1.0,0.6706
+658,2010,Group Stage,Serbia,Switzerland,Soccer City,Johannesburg,Europe,Europe,Africa,0.0,16,55,7878.0,8347.0,0.0469,1753,94700,9.47,1.0,0.6748
+659,2010,Group Stage,Serbia,Honduras,Soccer City,Johannesburg,Europe,North America,Africa,0.0,16,55,7878.0,13201.0,0.5323,1753,94700,9.47,1.0,0.602
+660,2010,Group Stage,Switzerland,Honduras,Soccer City,Johannesburg,Europe,North America,Africa,0.0,16,55,8347.0,13201.0,0.4854,1753,94700,9.47,1.0,0.609
+661,2010,Group Stage,USA,Ivory Coast,Soccer City,Johannesburg,North America,Africa,Africa,-1.0,16,55,13025.0,4894.0,-0.8131,1753,94700,9.47,1.0,0.4099
+662,2010,Group Stage,USA,France,Soccer City,Johannesburg,North America,Europe,Africa,0.0,16,55,13025.0,8685.0,-0.434,1753,94700,9.47,1.0,0.6168
+663,2010,Group Stage,USA,Paraguay,Soccer City,Johannesburg,North America,South America,Africa,0.0,16,55,13025.0,8431.0,-0.4594,1753,94700,9.47,1.0,0.6129
+664,2010,Group Stage,Ivory Coast,France,Soccer City,Johannesburg,Africa,Europe,Africa,1.0,16,55,4894.0,8685.0,0.3791,1753,94700,9.47,1.0,0.775
+665,2010,Group Stage,Ivory Coast,Paraguay,Soccer City,Johannesburg,Africa,South America,Africa,1.0,16,55,4894.0,8431.0,0.3537,1753,94700,9.47,1.0,0.7788
+666,2010,Group Stage,France,Paraguay,Soccer City,Johannesburg,Europe,South America,Africa,0.0,16,55,8685.0,8431.0,-0.0254,1753,94700,9.47,1.0,0.678
+667,2010,Round of 16,Switzerland,Germany,Cape Town Stadium,Cape Town,Europe,Europe,Africa,0.0,18,72,8347.0,8814.0,0.0467,5,55000,5.5,0.5808,0.6627
+668,2010,Round of 16,Paraguay,Italy,Cape Town Stadium,Cape Town,South America,Europe,Africa,0.0,18,72,8431.0,7688.0,-0.0743,5,55000,5.5,0.5808,0.6585
+669,2010,Round of 16,Argentina,Netherlands,Cape Town Stadium,Cape Town,South America,Europe,Africa,0.0,18,72,8131.0,8975.0,0.0844,5,55000,5.5,0.5808,0.657
+670,2010,Round of 16,Uruguay,South Korea,Cape Town Stadium,Cape Town,South America,Asia,Africa,0.0,18,72,7931.0,12448.0,0.4517,5,55000,5.5,0.5808,0.6019
+671,2010,Round of 16,Nigeria,Brazil,Cape Town Stadium,Cape Town,Africa,South America,Africa,1.0,18,72,4472.0,7889.0,0.3417,5,55000,5.5,0.5808,0.7684
+672,2010,Round of 16,England,Portugal,Cape Town Stadium,Cape Town,Europe,Europe,Africa,0.0,18,72,9019.0,8145.0,-0.0874,5,55000,5.5,0.5808,0.6566
+673,2010,Round of 16,France,Mexico,Cape Town Stadium,Cape Town,Europe,North America,Africa,0.0,18,72,8685.0,14592.0,0.5907,5,55000,5.5,0.5808,0.5811
+674,2010,Quarter-Final,Netherlands,Paraguay,Moses Mabhida Stadium,Durban,Europe,South America,Africa,0.0,22,70,8975.0,8431.0,-0.0544,10,54000,5.4,0.5702,0.6662
+675,2010,Quarter-Final,Brazil,Switzerland,Moses Mabhida Stadium,Durban,South America,Europe,Africa,0.0,22,70,7889.0,8347.0,0.0458,10,54000,5.4,0.5702,0.6675
+676,2010,Quarter-Final,England,Mexico,Moses Mabhida Stadium,Durban,Europe,North America,Africa,0.0,22,70,9019.0,14592.0,0.5573,10,54000,5.4,0.5702,0.5907
+677,2010,Semi-Final,Netherlands,Brazil,Ellis Park Stadium,Johannesburg,Europe,South America,Africa,0.0,16,55,8975.0,7889.0,-0.1086,1748,62000,6.2,0.6547,0.6002
+678,2014,Group Stage,Cameroon,Spain,Estadio do Maracanã,Rio de Janeiro,Africa,Europe,South America,0.0,25,75,6885.0,7737.0,0.0852,8,78838,7.88,1.0,0.6782
+679,2014,Group Stage,Cameroon,France,Estadio do Maracanã,Rio de Janeiro,Africa,Europe,South America,0.0,25,75,6885.0,8727.0,0.1842,8,78838,7.88,1.0,0.6633
+680,2014,Group Stage,Cameroon,Costa Rica,Estadio do Maracanã,Rio de Janeiro,Africa,North America,South America,0.0,25,75,6885.0,4904.0,-0.1981,8,78838,7.88,1.0,0.6612
+681,2014,Group Stage,Spain,France,Estadio do Maracanã,Rio de Janeiro,Europe,Europe,South America,0.0,25,75,7737.0,8727.0,0.099,8,78838,7.88,1.0,0.6761
+682,2014,Group Stage,Spain,Costa Rica,Estadio do Maracanã,Rio de Janeiro,Europe,North America,South America,0.0,25,75,7737.0,4904.0,-0.2833,8,78838,7.88,1.0,0.6484
+683,2014,Group Stage,France,Costa Rica,Estadio do Maracanã,Rio de Janeiro,Europe,North America,South America,0.0,25,75,8727.0,4904.0,-0.3823,8,78838,7.88,1.0,0.6336
+684,2014,Group Stage,Brazil,Iran,Estadio do Maracanã,Rio de Janeiro,South America,Asia,South America,1.0,25,75,0.0,11850.0,1.185,8,78838,7.88,1.0,0.6909
+685,2014,Group Stage,Brazil,Chile,Estadio do Maracanã,Rio de Janeiro,South America,South America,South America,0.0,25,75,0.0,3017.0,0.3017,8,78838,7.88,1.0,0.6457
+686,2014,Group Stage,Brazil,Argentina,Estadio do Maracanã,Rio de Janeiro,South America,South America,South America,0.0,25,75,0.0,2339.0,0.2339,8,78838,7.88,1.0,0.6558
+687,2014,Group Stage,Iran,Chile,Estadio do Maracanã,Rio de Janeiro,Asia,South America,South America,-1.0,25,75,11850.0,3017.0,-0.8833,8,78838,7.88,1.0,0.4084
+688,2014,Group Stage,Iran,Argentina,Estadio do Maracanã,Rio de Janeiro,Asia,South America,South America,-1.0,25,75,11850.0,2339.0,-0.9511,8,78838,7.88,1.0,0.3983
+689,2014,Group Stage,Chile,Argentina,Estadio do Maracanã,Rio de Janeiro,South America,South America,South America,0.0,25,75,3017.0,2339.0,-0.0678,8,78838,7.88,1.0,0.6808
+690,2014,Group Stage,Italy,South Korea,Estadio do Maracanã,Rio de Janeiro,Europe,Asia,South America,0.0,25,75,8907.0,17540.0,0.8633,8,78838,7.88,1.0,0.5614
+691,2014,Group Stage,Italy,Ivory Coast,Estadio do Maracanã,Rio de Janeiro,Europe,Africa,South America,0.0,25,75,8907.0,5371.0,-0.3536,8,78838,7.88,1.0,0.6379
+692,2014,Group Stage,Italy,Ecuador,Estadio do Maracanã,Rio de Janeiro,Europe,South America,South America,-1.0,25,75,8907.0,3779.0,-0.5128,8,78838,7.88,1.0,0.464
+693,2014,Group Stage,South Korea,Ivory Coast,Estadio do Maracanã,Rio de Janeiro,Asia,Africa,South America,0.0,25,75,17540.0,5371.0,-1.2169,8,78838,7.88,1.0,0.5409
+694,2014,Group Stage,South Korea,Ecuador,Estadio do Maracanã,Rio de Janeiro,Asia,South America,South America,-1.0,25,75,17540.0,3779.0,-1.3761,8,78838,7.88,1.0,0.3909
+695,2014,Group Stage,Ivory Coast,Ecuador,Estadio do Maracanã,Rio de Janeiro,Africa,South America,South America,-1.0,25,75,5371.0,3779.0,-0.1592,8,78838,7.88,1.0,0.5171
+696,2014,Group Stage,Netherlands,Colombia,Estadio do Maracanã,Rio de Janeiro,Europe,South America,South America,-1.0,25,75,9118.0,3676.0,-0.5442,8,78838,7.88,1.0,0.4593
+697,2014,Group Stage,Netherlands,Honduras,Estadio do Maracanã,Rio de Janeiro,Europe,North America,South America,0.0,25,75,9118.0,5450.0,-0.3668,8,78838,7.88,1.0,0.6359
+698,2014,Group Stage,Netherlands,Ghana,Estadio do Maracanã,Rio de Janeiro,Europe,Africa,South America,0.0,25,75,9118.0,5764.0,-0.3354,8,78838,7.88,1.0,0.6406
+699,2014,Group Stage,Colombia,Honduras,Estadio do Maracanã,Rio de Janeiro,South America,North America,South America,1.0,25,75,3676.0,5450.0,0.1774,8,78838,7.88,1.0,0.8143
+700,2014,Group Stage,Colombia,Ghana,Estadio do Maracanã,Rio de Janeiro,South America,Africa,South America,1.0,25,75,3676.0,5764.0,0.2088,8,78838,7.88,1.0,0.8096
+701,2014,Group Stage,Honduras,Ghana,Estadio do Maracanã,Rio de Janeiro,North America,Africa,South America,0.0,25,75,5450.0,5764.0,0.0314,8,78838,7.88,1.0,0.6862
+702,2014,Group Stage,Belgium,Portugal,Estadio do Maracanã,Rio de Janeiro,Europe,Europe,South America,0.0,25,75,8990.0,7281.0,-0.1709,8,78838,7.88,1.0,0.6653
+703,2014,Group Stage,Belgium,Australia,Estadio do Maracanã,Rio de Janeiro,Europe,Oceania,South America,0.0,25,75,8990.0,14057.0,0.5067,8,78838,7.88,1.0,0.6149
+704,2014,Group Stage,Belgium,Germany,Estadio do Maracanã,Rio de Janeiro,Europe,Europe,South America,0.0,25,75,8990.0,9591.0,0.0601,8,78838,7.88,1.0,0.6819
+705,2014,Group Stage,Portugal,Australia,Estadio do Maracanã,Rio de Janeiro,Europe,Oceania,South America,0.0,25,75,7281.0,14057.0,0.6776,8,78838,7.88,1.0,0.5893
+706,2014,Group Stage,Portugal,Germany,Estadio do Maracanã,Rio de Janeiro,Europe,Europe,South America,0.0,25,75,7281.0,9591.0,0.231,8,78838,7.88,1.0,0.6563
+707,2014,Group Stage,Australia,Germany,Estadio do Maracanã,Rio de Janeiro,Oceania,Europe,South America,0.0,25,75,14057.0,9591.0,-0.4466,8,78838,7.88,1.0,0.6239
+708,2014,Group Stage,England,Japan,Estadio do Maracanã,Rio de Janeiro,Europe,Asia,South America,0.0,25,75,8794.0,17677.0,0.8883,8,78838,7.88,1.0,0.5577
+709,2014,Group Stage,England,Uruguay,Estadio do Maracanã,Rio de Janeiro,Europe,South America,South America,-1.0,25,75,8794.0,2279.0,-0.6515,8,78838,7.88,1.0,0.4432
+710,2014,Group Stage,England,Mexico,Estadio do Maracanã,Rio de Janeiro,Europe,North America,South America,0.0,25,75,8794.0,6831.0,-0.1963,8,78838,7.88,1.0,0.6615
+711,2014,Group Stage,Japan,Uruguay,Estadio do Maracanã,Rio de Janeiro,Asia,South America,South America,-1.0,25,75,17677.0,2279.0,-1.5398,8,78838,7.88,1.0,0.3909
+712,2014,Group Stage,Japan,Mexico,Estadio do Maracanã,Rio de Janeiro,Asia,North America,South America,0.0,25,75,17677.0,6831.0,-1.0846,8,78838,7.88,1.0,0.5409
+713,2014,Group Stage,Uruguay,Mexico,Estadio do Maracanã,Rio de Janeiro,South America,North America,South America,1.0,25,75,2279.0,6831.0,0.4552,8,78838,7.88,1.0,0.7727
+714,2014,Group Stage,Switzerland,Nigeria,Estadio do Maracanã,Rio de Janeiro,Europe,Africa,South America,0.0,25,75,8897.0,6167.0,-0.273,8,78838,7.88,1.0,0.65
+715,2014,Group Stage,Switzerland,Croatia,Estadio do Maracanã,Rio de Janeiro,Europe,Europe,South America,0.0,25,75,8897.0,9370.0,0.0473,8,78838,7.88,1.0,0.6838
+716,2014,Group Stage,Switzerland,Greece,Estadio do Maracanã,Rio de Janeiro,Europe,Europe,South America,0.0,25,75,8897.0,9550.0,0.0653,8,78838,7.88,1.0,0.6811
+717,2014,Group Stage,Nigeria,Croatia,Estadio do Maracanã,Rio de Janeiro,Africa,Europe,South America,0.0,25,75,6167.0,9370.0,0.3203,8,78838,7.88,1.0,0.6429
+718,2014,Group Stage,Nigeria,Greece,Estadio do Maracanã,Rio de Janeiro,Africa,Europe,South America,0.0,25,75,6167.0,9550.0,0.3383,8,78838,7.88,1.0,0.6402
+719,2014,Group Stage,Croatia,Greece,Estadio do Maracanã,Rio de Janeiro,Europe,Europe,South America,0.0,25,75,9370.0,9550.0,0.018,8,78838,7.88,1.0,0.6882
+720,2014,Round of 16,France,Netherlands,Estadio Nacional,Brasilia,Europe,Europe,South America,0.0,22,58,8727.0,9118.0,0.0391,1160,70000,7.0,0.8879,0.6882
+721,2014,Round of 16,South Korea,Switzerland,Estadio Nacional,Brasilia,Asia,Europe,South America,0.0,22,58,17540.0,8897.0,-0.8643,1160,70000,7.0,0.8879,0.5644
+722,2014,Round of 16,Croatia,Ghana,Estadio Nacional,Brasilia,Europe,Africa,South America,0.0,22,58,9370.0,5764.0,-0.3606,1160,70000,7.0,0.8879,0.64
+723,2014,Round of 16,Mexico,Cameroon,Estadio Nacional,Brasilia,North America,Africa,South America,0.0,22,58,6831.0,6885.0,0.0054,1160,70000,7.0,0.8879,0.6933
+724,2014,Round of 16,Belgium,Italy,Estadio Nacional,Brasilia,Europe,Europe,South America,0.0,22,58,8990.0,8907.0,-0.0083,1160,70000,7.0,0.8879,0.6928
+725,2014,Round of 16,Argentina,Brazil,Estadio Nacional,Brasilia,South America,South America,South America,0.0,22,58,2339.0,0.0,-0.2339,1160,70000,7.0,0.8879,0.659
+726,2014,Round of 16,Uruguay,Germany,Estadio Nacional,Brasilia,South America,Europe,South America,1.0,22,58,2279.0,9591.0,0.7312,1160,70000,7.0,0.8879,0.7344
+727,2014,Quarter-Final,France,Belgium,Arena Corinthians,Sao Paulo,Europe,Europe,South America,0.0,22,70,8727.0,8990.0,0.0263,760,68000,6.8,0.8625,0.668
+728,2014,Quarter-Final,Germany,Switzerland,Arena Corinthians,Sao Paulo,Europe,Europe,South America,0.0,22,70,9591.0,8897.0,-0.0694,760,68000,6.8,0.8625,0.6615
+729,2014,Quarter-Final,Mexico,Croatia,Arena Corinthians,Sao Paulo,North America,Europe,South America,0.0,22,70,6831.0,9370.0,0.2539,760,68000,6.8,0.8625,0.6338
+730,2014,Semi-Final,France,Mexico,Castelao,Fortaleza,Europe,North America,South America,0.0,27,74,8727.0,6831.0,-0.1896,16,64000,6.4,0.8118,0.6108
+731,2018,Group Stage,South Korea,Denmark,Luzhniki Stadium,Moscow,Asia,Europe,Europe,-1.0,18,68,6603.0,1556.0,-0.5047,151,81000,8.1,1.0,0.5158
+732,2018,Group Stage,South Korea,Japan,Luzhniki Stadium,Moscow,Asia,Asia,Europe,0.0,18,68,6603.0,7476.0,0.0873,151,81000,8.1,1.0,0.7284
+733,2018,Group Stage,South Korea,Belgium,Luzhniki Stadium,Moscow,Asia,Europe,Europe,-1.0,18,68,6603.0,2240.0,-0.4363,151,81000,8.1,1.0,0.5261
+734,2018,Group Stage,Denmark,Japan,Luzhniki Stadium,Moscow,Europe,Asia,Europe,1.0,18,68,1556.0,7476.0,0.592,151,81000,8.1,1.0,0.8027
+735,2018,Group Stage,Denmark,Belgium,Luzhniki Stadium,Moscow,Europe,Europe,Europe,0.0,18,68,1556.0,2240.0,0.0684,151,81000,8.1,1.0,0.7313
+736,2018,Group Stage,Japan,Belgium,Luzhniki Stadium,Moscow,Asia,Europe,Europe,-1.0,18,68,7476.0,2240.0,-0.5236,151,81000,8.1,1.0,0.513
+737,2018,Group Stage,Egypt,Germany,Luzhniki Stadium,Moscow,Africa,Europe,Europe,-1.0,18,68,2913.0,1609.0,-0.1304,151,81000,8.1,1.0,0.572
+738,2018,Group Stage,Egypt,Nigeria,Luzhniki Stadium,Moscow,Africa,Africa,Europe,0.0,18,68,2913.0,6255.0,0.3342,151,81000,8.1,1.0,0.6914
+739,2018,Group Stage,Egypt,Peru,Luzhniki Stadium,Moscow,Africa,South America,Europe,0.0,18,68,2913.0,12635.0,0.9722,151,81000,8.1,1.0,0.5957
+740,2018,Group Stage,Germany,Nigeria,Luzhniki Stadium,Moscow,Europe,Africa,Europe,1.0,18,68,1609.0,6255.0,0.4646,151,81000,8.1,1.0,0.8218
+741,2018,Group Stage,Germany,Peru,Luzhniki Stadium,Moscow,Europe,South America,Europe,1.0,18,68,1609.0,12635.0,1.1026,151,81000,8.1,1.0,0.7415
+742,2018,Group Stage,Nigeria,Peru,Luzhniki Stadium,Moscow,Africa,South America,Europe,0.0,18,68,6255.0,12635.0,0.638,151,81000,8.1,1.0,0.6458
+743,2018,Group Stage,Morocco,Portugal,Luzhniki Stadium,Moscow,Africa,Europe,Europe,-1.0,18,68,4148.0,3905.0,-0.0243,151,81000,8.1,1.0,0.5879
+744,2018,Group Stage,Morocco,Australia,Luzhniki Stadium,Moscow,Africa,Oceania,Europe,0.0,18,68,4148.0,14483.0,1.0335,151,81000,8.1,1.0,0.5915
+745,2018,Group Stage,Morocco,Sweden,Luzhniki Stadium,Moscow,Africa,Europe,Europe,-1.0,18,68,4148.0,1222.0,-0.2926,151,81000,8.1,1.0,0.5476
+746,2018,Group Stage,Portugal,Australia,Luzhniki Stadium,Moscow,Europe,Oceania,Europe,1.0,18,68,3905.0,14483.0,1.0578,151,81000,8.1,1.0,0.7415
+747,2018,Group Stage,Portugal,Sweden,Luzhniki Stadium,Moscow,Europe,Europe,Europe,0.0,18,68,3905.0,1222.0,-0.2683,151,81000,8.1,1.0,0.7013
+748,2018,Group Stage,Australia,Sweden,Luzhniki Stadium,Moscow,Oceania,Europe,Europe,-1.0,18,68,14483.0,1222.0,-1.3261,151,81000,8.1,1.0,0.4415
+749,2018,Group Stage,Panama,Iran,Luzhniki Stadium,Moscow,North America,Asia,Europe,0.0,18,68,10796.0,2468.0,-0.8328,151,81000,8.1,1.0,0.6166
+750,2018,Group Stage,Panama,Serbia,Luzhniki Stadium,Moscow,North America,Europe,Europe,-1.0,18,68,10796.0,1715.0,-0.9081,151,81000,8.1,1.0,0.4553
+751,2018,Group Stage,Panama,Poland,Luzhniki Stadium,Moscow,North America,Europe,Europe,-1.0,18,68,10796.0,1153.0,-0.9643,151,81000,8.1,1.0,0.4469
+752,2018,Group Stage,Iran,Serbia,Luzhniki Stadium,Moscow,Asia,Europe,Europe,-1.0,18,68,2468.0,1715.0,-0.0753,151,81000,8.1,1.0,0.5802
+753,2018,Group Stage,Iran,Poland,Luzhniki Stadium,Moscow,Asia,Europe,Europe,-1.0,18,68,2468.0,1153.0,-0.1315,151,81000,8.1,1.0,0.5718
+754,2018,Group Stage,Serbia,Poland,Luzhniki Stadium,Moscow,Europe,Europe,Europe,0.0,18,68,1715.0,1153.0,-0.0562,151,81000,8.1,1.0,0.7331
+755,2018,Group Stage,England,Russia,Luzhniki Stadium,Moscow,Europe,Europe,Europe,0.0,18,68,2498.0,0.0,-0.2498,151,81000,8.1,1.0,0.7041
+756,2018,Group Stage,England,Colombia,Luzhniki Stadium,Moscow,Europe,South America,Europe,1.0,18,68,2498.0,10898.0,0.84,151,81000,8.1,1.0,0.7655
+757,2018,Group Stage,England,Argentina,Luzhniki Stadium,Moscow,Europe,South America,Europe,1.0,18,68,2498.0,13477.0,1.0979,151,81000,8.1,1.0,0.7415
+758,2018,Group Stage,Russia,Colombia,Luzhniki Stadium,Moscow,Europe,South America,Europe,1.0,18,68,0.0,10898.0,1.0898,151,81000,8.1,1.0,0.7415
+759,2018,Group Stage,Russia,Argentina,Luzhniki Stadium,Moscow,Europe,South America,Europe,1.0,18,68,0.0,13477.0,1.3477,151,81000,8.1,1.0,0.7415
+760,2018,Group Stage,Colombia,Argentina,Luzhniki Stadium,Moscow,South America,South America,Europe,0.0,18,68,10898.0,13477.0,0.2579,151,81000,8.1,1.0,0.7028
+761,2018,Group Stage,Iceland,Croatia,Luzhniki Stadium,Moscow,Europe,Europe,Europe,0.0,18,68,3303.0,1869.0,-0.1434,151,81000,8.1,1.0,0.72
+762,2018,Group Stage,Iceland,Costa Rica,Luzhniki Stadium,Moscow,Europe,North America,Europe,1.0,18,68,3303.0,10959.0,0.7656,151,81000,8.1,1.0,0.7767
+763,2018,Group Stage,Iceland,Uruguay,Luzhniki Stadium,Moscow,Europe,South America,Europe,1.0,18,68,3303.0,13371.0,1.0068,151,81000,8.1,1.0,0.7415
+764,2018,Group Stage,Croatia,Costa Rica,Luzhniki Stadium,Moscow,Europe,North America,Europe,1.0,18,68,1869.0,10959.0,0.909,151,81000,8.1,1.0,0.7552
+765,2018,Group Stage,Croatia,Uruguay,Luzhniki Stadium,Moscow,Europe,South America,Europe,1.0,18,68,1869.0,13371.0,1.1502,151,81000,8.1,1.0,0.7415
+766,2018,Group Stage,Costa Rica,Uruguay,Luzhniki Stadium,Moscow,North America,South America,Europe,0.0,18,68,10959.0,13371.0,0.2412,151,81000,8.1,1.0,0.7053
+767,2018,Group Stage,Switzerland,Senegal,Luzhniki Stadium,Moscow,Europe,Africa,Europe,1.0,18,68,2282.0,6517.0,0.4235,151,81000,8.1,1.0,0.828
+768,2018,Group Stage,Switzerland,France,Luzhniki Stadium,Moscow,Europe,Europe,Europe,0.0,18,68,2282.0,2486.0,0.0204,151,81000,8.1,1.0,0.7385
+769,2018,Group Stage,Switzerland,Mexico,Luzhniki Stadium,Moscow,Europe,North America,Europe,1.0,18,68,2282.0,10717.0,0.8435,151,81000,8.1,1.0,0.765
+770,2018,Group Stage,Senegal,France,Luzhniki Stadium,Moscow,Africa,Europe,Europe,-1.0,18,68,6517.0,2486.0,-0.4031,151,81000,8.1,1.0,0.5311
+771,2018,Group Stage,Senegal,Mexico,Luzhniki Stadium,Moscow,Africa,North America,Europe,0.0,18,68,6517.0,10717.0,0.42,151,81000,8.1,1.0,0.6785
+772,2018,Group Stage,France,Mexico,Luzhniki Stadium,Moscow,Europe,North America,Europe,1.0,18,68,2486.0,10717.0,0.8231,151,81000,8.1,1.0,0.7681
+773,2018,Group Stage,Spain,Brazil,Luzhniki Stadium,Moscow,Europe,South America,Europe,1.0,18,68,3441.0,11179.0,0.7738,151,81000,8.1,1.0,0.7755
+774,2018,Group Stage,Spain,Tunisia,Luzhniki Stadium,Moscow,Europe,Africa,Europe,1.0,18,68,3441.0,2945.0,-0.0496,151,81000,8.1,1.0,0.8841
+775,2018,Group Stage,Spain,Saudi Arabia,Luzhniki Stadium,Moscow,Europe,Asia,Europe,1.0,18,68,3441.0,3537.0,0.0096,151,81000,8.1,1.0,0.8901
+776,2018,Group Stage,Brazil,Tunisia,Luzhniki Stadium,Moscow,South America,Africa,Europe,0.0,18,68,11179.0,2945.0,-0.8234,151,81000,8.1,1.0,0.618
+777,2018,Group Stage,Brazil,Saudi Arabia,Luzhniki Stadium,Moscow,South America,Asia,Europe,0.0,18,68,11179.0,3537.0,-0.7642,151,81000,8.1,1.0,0.6269
+778,2018,Group Stage,Tunisia,Saudi Arabia,Luzhniki Stadium,Moscow,Africa,Asia,Europe,0.0,18,68,2945.0,3537.0,0.0592,151,81000,8.1,1.0,0.7326
+779,2018,Round of 16,Japan,Peru,Krestovsky Stadium,Saint Petersburg,Asia,South America,Europe,0.0,17,72,7476.0,12635.0,0.5159,6,68000,6.8,0.8395,0.6196
+780,2018,Round of 16,Argentina,Spain,Krestovsky Stadium,Saint Petersburg,South America,Europe,Europe,-1.0,17,72,13477.0,3441.0,-1.0036,6,68000,6.8,0.8395,0.397
+781,2018,Round of 16,Morocco,Switzerland,Krestovsky Stadium,Saint Petersburg,Africa,Europe,Europe,-1.0,17,72,4148.0,2282.0,-0.1866,6,68000,6.8,0.8395,0.519
+782,2018,Round of 16,Germany,Poland,Krestovsky Stadium,Saint Petersburg,Europe,Europe,Europe,0.0,17,72,1609.0,1153.0,-0.0456,6,68000,6.8,0.8395,0.6901
+783,2018,Round of 16,Croatia,France,Krestovsky Stadium,Saint Petersburg,Europe,Europe,Europe,0.0,17,72,1869.0,2486.0,0.0617,6,68000,6.8,0.8395,0.6877
+784,2018,Round of 16,Uruguay,Brazil,Krestovsky Stadium,Saint Petersburg,South America,South America,Europe,0.0,17,72,13371.0,11179.0,-0.2192,6,68000,6.8,0.8395,0.6641
+785,2018,Round of 16,Serbia,Portugal,Krestovsky Stadium,Saint Petersburg,Europe,Europe,Europe,0.0,17,72,1715.0,3905.0,0.219,6,68000,6.8,0.8395,0.6641
+786,2018,Round of 16,Belgium,Colombia,Krestovsky Stadium,Saint Petersburg,Europe,South America,Europe,1.0,17,72,2240.0,10898.0,0.8658,6,68000,6.8,0.8395,0.7171
+787,2018,Quarter-Final,Serbia,Argentina,Fisht Olympic Stadium,Sochi,Europe,South America,Europe,1.0,23,74,1715.0,13477.0,1.1762,6,48000,4.8,0.5926,0.6463
+788,2018,Quarter-Final,France,Germany,Fisht Olympic Stadium,Sochi,Europe,Europe,Europe,0.0,23,74,2486.0,1609.0,-0.0877,6,48000,4.8,0.5926,0.6331
+789,2018,Quarter-Final,Peru,Switzerland,Fisht Olympic Stadium,Sochi,South America,Europe,Europe,-1.0,23,74,12635.0,2282.0,-1.0353,6,48000,4.8,0.5926,0.3463
+790,2018,Quarter-Final,Brazil,Belgium,Fisht Olympic Stadium,Sochi,South America,Europe,Europe,-1.0,23,74,11179.0,2240.0,-0.8939,6,48000,4.8,0.5926,0.3622
+791,2018,Semi-Final,Argentina,Germany,Kazan Arena,Kazan,South America,Europe,Europe,-1.0,19,65,13477.0,1609.0,-1.1868,55,45000,4.5,0.5556,0.3899
+792,2018,Semi-Final,Brazil,Switzerland,Kazan Arena,Kazan,South America,Europe,Europe,-1.0,19,65,11179.0,2282.0,-0.8897,55,45000,4.5,0.5556,0.4064
+793,2018,Third Place,Brazil,Argentina,Kazan Arena,Kazan,South America,South America,Europe,0.0,19,65,11179.0,13477.0,0.2298,55,45000,4.5,0.5556,0.6554
+794,2022,Group Stage,Iran,Mexico,Lusail Iconic Stadium,Lusail,Asia,North America,Asia,1.0,30,55,1156.0,14115.0,1.2959,5,88866,8.89,1.0,0.7158
+795,2022,Group Stage,Iran,South Korea,Lusail Iconic Stadium,Lusail,Asia,Asia,Asia,0.0,30,55,1156.0,7104.0,0.5948,5,88866,8.89,1.0,0.6265
+796,2022,Group Stage,Iran,Qatar,Lusail Iconic Stadium,Lusail,Asia,Asia,Asia,0.0,30,55,1156.0,0.0,-0.1156,5,88866,8.89,1.0,0.6984
+797,2022,Group Stage,Mexico,South Korea,Lusail Iconic Stadium,Lusail,North America,Asia,Asia,-1.0,30,55,14115.0,7104.0,-0.7011,5,88866,8.89,1.0,0.4606
+798,2022,Group Stage,Mexico,Qatar,Lusail Iconic Stadium,Lusail,North America,Asia,Asia,-1.0,30,55,14115.0,0.0,-1.4115,5,88866,8.89,1.0,0.4158
+799,2022,Group Stage,South Korea,Qatar,Lusail Iconic Stadium,Lusail,Asia,Asia,Asia,0.0,30,55,7104.0,0.0,-0.7104,5,88866,8.89,1.0,0.6092
+800,2022,Group Stage,Tunisia,Japan,Lusail Iconic Stadium,Lusail,Africa,Asia,Asia,-1.0,30,55,4101.0,8250.0,0.4149,5,88866,8.89,1.0,0.5035
+801,2022,Group Stage,Tunisia,England,Lusail Iconic Stadium,Lusail,Africa,Europe,Asia,0.0,30,55,4101.0,5208.0,0.1107,5,88866,8.89,1.0,0.6991
+802,2022,Group Stage,Tunisia,Netherlands,Lusail Iconic Stadium,Lusail,Africa,Europe,Asia,0.0,30,55,4101.0,4908.0,0.0807,5,88866,8.89,1.0,0.7036
+803,2022,Group Stage,Japan,England,Lusail Iconic Stadium,Lusail,Asia,Europe,Asia,1.0,30,55,8250.0,5208.0,-0.3042,5,88866,8.89,1.0,0.8201
+804,2022,Group Stage,Japan,Netherlands,Lusail Iconic Stadium,Lusail,Asia,Europe,Asia,1.0,30,55,8250.0,4908.0,-0.3342,5,88866,8.89,1.0,0.8156
+805,2022,Group Stage,England,Netherlands,Lusail Iconic Stadium,Lusail,Europe,Europe,Asia,0.0,30,55,5208.0,4908.0,-0.03,5,88866,8.89,1.0,0.7113
+806,2022,Group Stage,Ghana,USA,Lusail Iconic Stadium,Lusail,Africa,North America,Asia,0.0,30,55,5913.0,11094.0,0.5181,5,88866,8.89,1.0,0.638
+807,2022,Group Stage,Ghana,Ecuador,Lusail Iconic Stadium,Lusail,Africa,South America,Asia,0.0,30,55,5913.0,13970.0,0.8057,5,88866,8.89,1.0,0.5949
+808,2022,Group Stage,Ghana,Switzerland,Lusail Iconic Stadium,Lusail,Africa,Europe,Asia,0.0,30,55,5913.0,4546.0,-0.1367,5,88866,8.89,1.0,0.6952
+809,2022,Group Stage,USA,Ecuador,Lusail Iconic Stadium,Lusail,North America,South America,Asia,0.0,30,55,11094.0,13970.0,0.2876,5,88866,8.89,1.0,0.6726
+810,2022,Group Stage,USA,Switzerland,Lusail Iconic Stadium,Lusail,North America,Europe,Asia,0.0,30,55,11094.0,4546.0,-0.6548,5,88866,8.89,1.0,0.6175
+811,2022,Group Stage,Ecuador,Switzerland,Lusail Iconic Stadium,Lusail,South America,Europe,Asia,0.0,30,55,13970.0,4546.0,-0.9424,5,88866,8.89,1.0,0.5744
+812,2022,Group Stage,Germany,Cameroon,Lusail Iconic Stadium,Lusail,Europe,Africa,Asia,0.0,30,55,4387.0,4892.0,0.0505,5,88866,8.89,1.0,0.7082
+813,2022,Group Stage,Germany,Belgium,Lusail Iconic Stadium,Lusail,Europe,Europe,Asia,0.0,30,55,4387.0,4882.0,0.0495,5,88866,8.89,1.0,0.7083
+814,2022,Group Stage,Germany,Poland,Lusail Iconic Stadium,Lusail,Europe,Europe,Asia,0.0,30,55,4387.0,3936.0,-0.0451,5,88866,8.89,1.0,0.709
+815,2022,Group Stage,Cameroon,Belgium,Lusail Iconic Stadium,Lusail,Africa,Europe,Asia,0.0,30,55,4892.0,4882.0,-0.001,5,88866,8.89,1.0,0.7156
+816,2022,Group Stage,Cameroon,Poland,Lusail Iconic Stadium,Lusail,Africa,Europe,Asia,0.0,30,55,4892.0,3936.0,-0.0956,5,88866,8.89,1.0,0.7014
+817,2022,Group Stage,Belgium,Poland,Lusail Iconic Stadium,Lusail,Europe,Europe,Asia,0.0,30,55,4882.0,3936.0,-0.0946,5,88866,8.89,1.0,0.7016
+818,2022,Group Stage,France,Argentina,Lusail Iconic Stadium,Lusail,Europe,South America,Asia,0.0,30,55,4974.0,13314.0,0.834,5,88866,8.89,1.0,0.5907
+819,2022,Group Stage,France,Portugal,Lusail Iconic Stadium,Lusail,Europe,Europe,Asia,0.0,30,55,4974.0,5799.0,0.0825,5,88866,8.89,1.0,0.7034
+820,2022,Group Stage,France,Wales,Lusail Iconic Stadium,Lusail,Europe,Europe,Asia,0.0,30,55,4974.0,5418.0,0.0444,5,88866,8.89,1.0,0.7091
+821,2022,Group Stage,Argentina,Portugal,Lusail Iconic Stadium,Lusail,South America,Europe,Asia,0.0,30,55,13314.0,5799.0,-0.7515,5,88866,8.89,1.0,0.603
+822,2022,Group Stage,Argentina,Wales,Lusail Iconic Stadium,Lusail,South America,Europe,Asia,0.0,30,55,13314.0,5418.0,-0.7896,5,88866,8.89,1.0,0.5973
+823,2022,Group Stage,Portugal,Wales,Lusail Iconic Stadium,Lusail,Europe,Europe,Asia,0.0,30,55,5799.0,5418.0,-0.0381,5,88866,8.89,1.0,0.71
+824,2022,Group Stage,Serbia,Croatia,Lusail Iconic Stadium,Lusail,Europe,Europe,Asia,0.0,30,55,3522.0,3888.0,0.0366,5,88866,8.89,1.0,0.7103
+825,2022,Group Stage,Serbia,Australia,Lusail Iconic Stadium,Lusail,Europe,Oceania,Asia,0.0,30,55,3522.0,12249.0,0.8727,5,88866,8.89,1.0,0.5848
+826,2022,Group Stage,Serbia,Morocco,Lusail Iconic Stadium,Lusail,Europe,Africa,Asia,0.0,30,55,3522.0,5642.0,0.212,5,88866,8.89,1.0,0.684
+827,2022,Group Stage,Croatia,Australia,Lusail Iconic Stadium,Lusail,Europe,Oceania,Asia,0.0,30,55,3888.0,12249.0,0.8361,5,88866,8.89,1.0,0.5903
+828,2022,Group Stage,Croatia,Morocco,Lusail Iconic Stadium,Lusail,Europe,Africa,Asia,0.0,30,55,3888.0,5642.0,0.1754,5,88866,8.89,1.0,0.6894
+829,2022,Group Stage,Australia,Morocco,Lusail Iconic Stadium,Lusail,Oceania,Africa,Asia,0.0,30,55,12249.0,5642.0,-0.6607,5,88866,8.89,1.0,0.6166
+830,2022,Group Stage,Uruguay,Denmark,Lusail Iconic Stadium,Lusail,South America,Europe,Asia,0.0,30,55,13124.0,4609.0,-0.8515,5,88866,8.89,1.0,0.588
+831,2022,Group Stage,Uruguay,Saudi Arabia,Lusail Iconic Stadium,Lusail,South America,Asia,Asia,-1.0,30,55,13124.0,488.0,-1.2636,5,88866,8.89,1.0,0.4158
+832,2022,Group Stage,Uruguay,Spain,Lusail Iconic Stadium,Lusail,South America,Europe,Asia,0.0,30,55,13124.0,5331.0,-0.7793,5,88866,8.89,1.0,0.5989
+833,2022,Group Stage,Denmark,Saudi Arabia,Lusail Iconic Stadium,Lusail,Europe,Asia,Asia,-1.0,30,55,4609.0,488.0,-0.4121,5,88866,8.89,1.0,0.5039
+834,2022,Group Stage,Denmark,Spain,Lusail Iconic Stadium,Lusail,Europe,Europe,Asia,0.0,30,55,4609.0,5331.0,0.0722,5,88866,8.89,1.0,0.7049
+835,2022,Group Stage,Saudi Arabia,Spain,Lusail Iconic Stadium,Lusail,Asia,Europe,Asia,1.0,30,55,488.0,5331.0,0.4843,5,88866,8.89,1.0,0.7931
+836,2022,Group Stage,Brazil,Canada,Lusail Iconic Stadium,Lusail,South America,North America,Asia,0.0,30,55,11673.0,10515.0,-0.1158,5,88866,8.89,1.0,0.6984
+837,2022,Group Stage,Brazil,Costa Rica,Lusail Iconic Stadium,Lusail,South America,North America,Asia,0.0,30,55,11673.0,13816.0,0.2143,5,88866,8.89,1.0,0.6836
+838,2022,Group Stage,Brazil,Senegal,Lusail Iconic Stadium,Lusail,South America,Africa,Asia,0.0,30,55,11673.0,7233.0,-0.444,5,88866,8.89,1.0,0.6492
+839,2022,Group Stage,Canada,Costa Rica,Lusail Iconic Stadium,Lusail,North America,North America,Asia,0.0,30,55,10515.0,13816.0,0.3301,5,88866,8.89,1.0,0.6662
+840,2022,Group Stage,Canada,Senegal,Lusail Iconic Stadium,Lusail,North America,Africa,Asia,0.0,30,55,10515.0,7233.0,-0.3282,5,88866,8.89,1.0,0.6665
+841,2022,Group Stage,Costa Rica,Senegal,Lusail Iconic Stadium,Lusail,North America,Africa,Asia,0.0,30,55,13816.0,7233.0,-0.6583,5,88866,8.89,1.0,0.617
+842,2022,Round of 16,England,Spain,Al Bayt Stadium,Al Khor,Europe,Europe,Asia,0.0,29,56,5208.0,5331.0,0.0123,5,68895,6.89,0.7753,0.6798
+843,2022,Round of 16,Australia,Denmark,Al Bayt Stadium,Al Khor,Oceania,Europe,Asia,0.0,29,56,12249.0,4609.0,-0.764,5,68895,6.89,0.7753,0.5671
+844,2022,Round of 16,Netherlands,Croatia,Al Bayt Stadium,Al Khor,Europe,Europe,Asia,0.0,29,56,4908.0,3888.0,-0.102,5,68895,6.89,0.7753,0.6664
+845,2022,Round of 16,Mexico,France,Al Bayt Stadium,Al Khor,North America,Europe,Asia,0.0,29,56,14115.0,4974.0,-0.9141,5,68895,6.89,0.7753,0.5446
+846,2022,Round of 16,Belgium,Portugal,Al Bayt Stadium,Al Khor,Europe,Europe,Asia,0.0,29,56,4882.0,5799.0,0.0917,5,68895,6.89,0.7753,0.6679
+847,2022,Round of 16,Brazil,South Korea,Al Bayt Stadium,Al Khor,South America,Asia,Asia,-1.0,29,56,11673.0,7104.0,-0.4569,5,68895,6.89,0.7753,0.4631
+848,2022,Round of 16,Canada,Ecuador,Al Bayt Stadium,Al Khor,North America,South America,Asia,0.0,29,56,10515.0,13970.0,0.3455,5,68895,6.89,0.7753,0.6298
+849,2022,Round of 16,Germany,Ghana,Al Bayt Stadium,Al Khor,Europe,Africa,Asia,0.0,29,56,4387.0,5913.0,0.1526,5,68895,6.89,0.7753,0.6588
+850,2022,Quarter-Final,Ecuador,Brazil,Stadium 974,Doha,South America,South America,Asia,0.0,31,54,13970.0,11673.0,-0.2297,5,44089,4.41,0.4961,0.5739
+851,2022,Quarter-Final,France,Netherlands,Stadium 974,Doha,Europe,Europe,Asia,0.0,31,54,4974.0,4908.0,-0.0066,5,44089,4.41,0.4961,0.6073
+852,2022,Quarter-Final,Australia,Portugal,Stadium 974,Doha,Oceania,Europe,Asia,0.0,31,54,12249.0,5799.0,-0.645,5,44089,4.41,0.4961,0.5116
+853,2022,Quarter-Final,Spain,Germany,Stadium 974,Doha,Europe,Europe,Asia,0.0,31,54,5331.0,4387.0,-0.0944,5,44089,4.41,0.4961,0.5941
+854,2022,Semi-Final,Netherlands,Brazil,Al Thumama Stadium,Doha,Europe,South America,Asia,0.0,31,54,4908.0,11673.0,0.6765,5,44132,4.41,0.4966,0.5069
+855,2022,Semi-Final,Germany,Australia,Al Thumama Stadium,Doha,Europe,Oceania,Asia,0.0,31,54,4387.0,12249.0,0.7862,5,44132,4.41,0.4966,0.4904
+856,2022,Third Place,Brazil,Australia,Al Thumama Stadium,Doha,South America,Oceania,Asia,0.0,31,54,11673.0,12249.0,0.0576,5,44132,4.41,0.4966,0.5997

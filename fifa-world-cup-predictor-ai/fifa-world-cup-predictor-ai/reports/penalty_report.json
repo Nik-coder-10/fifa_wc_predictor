@@ -1,0 +1,443 @@
+{
+  "model": "Penalty shootout predictor",
+  "validation": {
+    "n_matches": 40,
+    "accuracy": 0.65,
+    "brier_score": 0.1948,
+    "avg_pred_home_win": 0.3756,
+    "avg_actual_home_win": 0.25
+  },
+  "sample_tree": [
+    {
+      "rounds": 3,
+      "home_score": 0,
+      "away_score": 3,
+      "winner": "away",
+      "probability": 0.014655,
+      "history": [
+        [
+          1,
+          0,
+          1,
+          0.613,
+          0.622
+        ],
+        [
+          2,
+          0,
+          1,
+          0.597,
+          0.616
+        ],
+        [
+          3,
+          0,
+          1,
+          0.596,
+          0.613
+        ]
+      ],
+      "early_termination": true
+    },
+    {
+      "rounds": 3,
+      "home_score": 3,
+      "away_score": 0,
+      "winner": "home",
+      "probability": 0.012178,
+      "history": [
+        [
+          1,
+          1,
+          0,
+          0.613,
+          0.622
+        ],
+        [
+          2,
+          1,
+          0,
+          0.597,
+          0.616
+        ],
+        [
+          3,
+          1,
+          0,
+          0.596,
+          0.613
+        ]
+      ],
+      "early_termination": true
+    },
+    {
+      "rounds": 4,
+      "home_score": 2,
+      "away_score": 4,
+      "winner": "away",
+      "probability": 0.010287,
+      "history": [
+        [
+          1,
+          0,
+          1,
+          0.613,
+          0.622
+        ],
+        [
+          2,
+          0,
+          1,
+          0.597,
+          0.616
+        ],
+        [
+          3,
+          1,
+          1,
+          0.596,
+          0.613
+        ],
+        [
+          4,
+          1,
+          1,
+          0.594,
+          0.605
+        ]
+      ],
+      "early_termination": true
+    },
+    {
+      "rounds": 4,
+      "home_score": 2,
+      "away_score": 4,
+      "winner": "away",
+      "probability": 0.009731,
+      "history": [
+        [
+          1,
+          1,
+          1,
+          0.613,
+          0.622
+        ],
+        [
+          2,
+          0,
+          1,
+          0.597,
+          0.616
+        ],
+        [
+          3,
+          0,
+          1,
+          0.596,
+          0.613
+        ],
+        [
+          4,
+          1,
+          1,
+          0.594,
+          0.605
+        ]
+      ],
+      "early_termination": true
+    },
+    {
+      "rounds": 4,
+      "home_score": 4,
+      "away_score": 2,
+      "winner": "home",
+      "probability": 0.009241,
+      "history": [
+        [
+          1,
+          1,
+          0,
+          0.613,
+          0.622
+        ],
+        [
+          2,
+          1,
+          0,
+          0.597,
+          0.616
+        ],
+        [
+          3,
+          1,
+          1,
+          0.596,
+          0.613
+        ],
+        [
+          4,
+          1,
+          1,
+          0.594,
+          0.605
+        ]
+      ],
+      "early_termination": true
+    },
+    {
+      "rounds": 4,
+      "home_score": 2,
+      "away_score": 4,
+      "winner": "away",
+      "probability": 0.009106,
+      "history": [
+        [
+          1,
+          1,
+          1,
+          0.613,
+          0.622
+        ],
+        [
+          2,
+          0,
+          1,
+          0.597,
+          0.616
+        ],
+        [
+          3,
+          1,
+          1,
+          0.596,
+          0.613
+        ],
+        [
+          4,
+          0,
+          1,
+          0.594,
+          0.605
+        ]
+      ],
+      "early_termination": true
+    },
+    {
+      "rounds": 4,
+      "home_score": 4,
+      "away_score": 2,
+      "winner": "home",
+      "probability": 0.008385,
+      "history": [
+        [
+          1,
+          1,
+          1,
+          0.613,
+          0.622
+        ],
+        [
+          2,
+          1,
+          0,
+          0.597,
+          0.616
+        ],
+        [
+          3,
+          1,
+          0,
+          0.596,
+          0.613
+        ],
+        [
+          4,
+          1,
+          1,
+          0.594,
+          0.605
+        ]
+      ],
+      "early_termination": true
+    },
+    {
+      "rounds": 4,
+      "home_score": 2,
+      "away_score": 4,
+      "winner": "away",
+      "probability": 0.00806,
+      "history": [
+        [
+          1,
+          0,
+          1,
+          0.613,
+          0.622
+        ],
+        [
+          2,
+          1,
+          1,
+          0.597,
+          0.616
+        ],
+        [
+          3,
+          0,
+          1,
+          0.596,
+          0.613
+        ],
+        [
+          4,
+          1,
+          1,
+          0.594,
+          0.605
+        ]
+      ],
+      "early_termination": true
+    },
+    {
+      "rounds": 4,
+      "home_score": 4,
+      "away_score": 2,
+      "winner": "home",
+      "probability": 0.008047,
+      "history": [
+        [
+          1,
+          1,
+          1,
+          0.613,
+          0.622
+        ],
+        [
+          2,
+          1,
+          0,
+          0.597,
+          0.616
+        ],
+        [
+          3,
+          1,
+          1,
+          0.596,
+          0.613
+        ],
+        [
+          4,
+          1,
+          0,
+          0.594,
+          0.605
+        ]
+      ],
+      "early_termination": true
+    },
+    {
+      "rounds": 4,
+      "home_score": 2,
+      "away_score": 4,
+      "winner": "away",
+      "probability": 0.007543,
+      "history": [
+        [
+          1,
+          0,
+          1,
+          0.613,
+          0.622
+        ],
+        [
+          2,
+          1,
+          1,
+          0.597,
+          0.616
+        ],
+        [
+          3,
+          1,
+          1,
+          0.596,
+          0.613
+        ],
+        [
+          4,
+          0,
+          1,
+          0.594,
+          0.605
+        ]
+      ],
+      "early_termination": true
+    }
+  ],
+  "sample_taker_skills": {
+    "home": [
+      {
+        "player_id": 285,
+        "skill": 0.613
+      },
+      {
+        "player_id": 282,
+        "skill": 0.5973
+      },
+      {
+        "player_id": 280,
+        "skill": 0.5963
+      },
+      {
+        "player_id": 281,
+        "skill": 0.594
+      },
+      {
+        "player_id": 291,
+        "skill": 0.5874
+      }
+    ],
+    "away": [
+      {
+        "player_id": 147,
+        "skill": 0.6216
+      },
+      {
+        "player_id": 145,
+        "skill": 0.6155
+      },
+      {
+        "player_id": 149,
+        "skill": 0.6135
+      },
+      {
+        "player_id": 143,
+        "skill": 0.6051
+      },
+      {
+        "player_id": 141,
+        "skill": 0.5839
+      }
+    ]
+  },
+  "sample_keeper_skills": {
+    "home": {
+      "player_id": 277,
+      "save_skill": 0.147
+    },
+    "away": {
+      "player_id": 139,
+      "save_skill": 0.1109
+    }
+  },
+  "hypothetical": {
+    "home_team": "Brazil",
+    "away_team": "Argentina",
+    "win_probabilities": {
+      "home": 0.3541,
+      "away": 0.3937,
+      "draw_after_5_rounds": 0.2522
+    }
+  }
+}

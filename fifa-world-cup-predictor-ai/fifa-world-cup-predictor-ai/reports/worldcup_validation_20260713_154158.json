@@ -1,0 +1,337 @@
+{
+  "report_time": "2026-07-13T15:41:58.181457",
+  "tournament_integrity": {
+    "valid_tournaments": 19,
+    "invalid_tournaments": 3,
+    "details": [
+      {
+        "year": 1930,
+        "host": "Uruguay",
+        "winner": "Uruguay",
+        "runner_up": "Argentina",
+        "matches_generated": 9,
+        "matches_expected": 18,
+        "errors": [
+          "Only 9 matches generated (expected ~18)"
+        ],
+        "valid": false
+      },
+      {
+        "year": 1934,
+        "host": "Italy",
+        "winner": "Italy",
+        "runner_up": "Czechoslovakia",
+        "matches_generated": 31,
+        "matches_expected": 17,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1938,
+        "host": "France",
+        "winner": "Italy",
+        "runner_up": "Hungary",
+        "matches_generated": 11,
+        "matches_expected": 18,
+        "errors": [
+          "Only 11 matches generated (expected ~18)"
+        ],
+        "valid": false
+      },
+      {
+        "year": 1950,
+        "host": "Brazil",
+        "winner": "Uruguay",
+        "runner_up": "Brazil",
+        "matches_generated": 11,
+        "matches_expected": 22,
+        "errors": [
+          "Only 11 matches generated (expected ~22)"
+        ],
+        "valid": false
+      },
+      {
+        "year": 1954,
+        "host": "Switzerland",
+        "winner": "West Germany",
+        "runner_up": "Hungary",
+        "matches_generated": 31,
+        "matches_expected": 26,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1958,
+        "host": "Sweden",
+        "winner": "Brazil",
+        "runner_up": "Sweden",
+        "matches_generated": 31,
+        "matches_expected": 35,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1962,
+        "host": "Chile",
+        "winner": "Brazil",
+        "runner_up": "Czechoslovakia",
+        "matches_generated": 31,
+        "matches_expected": 32,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1966,
+        "host": "England",
+        "winner": "England",
+        "runner_up": "West Germany",
+        "matches_generated": 31,
+        "matches_expected": 32,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1970,
+        "host": "Mexico",
+        "winner": "Brazil",
+        "runner_up": "Italy",
+        "matches_generated": 31,
+        "matches_expected": 32,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1974,
+        "host": "West Germany",
+        "winner": "West Germany",
+        "runner_up": "Netherlands",
+        "matches_generated": 31,
+        "matches_expected": 38,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1978,
+        "host": "Argentina",
+        "winner": "Argentina",
+        "runner_up": "Netherlands",
+        "matches_generated": 31,
+        "matches_expected": 38,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1982,
+        "host": "Spain",
+        "winner": "Italy",
+        "runner_up": "West Germany",
+        "matches_generated": 46,
+        "matches_expected": 52,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1986,
+        "host": "Mexico",
+        "winner": "Argentina",
+        "runner_up": "West Germany",
+        "matches_generated": 46,
+        "matches_expected": 52,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1990,
+        "host": "Italy",
+        "winner": "West Germany",
+        "runner_up": "Argentina",
+        "matches_generated": 46,
+        "matches_expected": 52,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1994,
+        "host": "USA",
+        "winner": "Brazil",
+        "runner_up": "Italy",
+        "matches_generated": 38,
+        "matches_expected": 52,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 1998,
+        "host": "France",
+        "winner": "France",
+        "runner_up": "Brazil",
+        "matches_generated": 63,
+        "matches_expected": 64,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 2002,
+        "host": "South Korea/Japan",
+        "winner": "Brazil",
+        "runner_up": "Germany",
+        "matches_generated": 53,
+        "matches_expected": 64,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 2006,
+        "host": "Germany",
+        "winner": "Italy",
+        "runner_up": "France",
+        "matches_generated": 53,
+        "matches_expected": 64,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 2010,
+        "host": "South Africa",
+        "winner": "Spain",
+        "runner_up": "Netherlands",
+        "matches_generated": 53,
+        "matches_expected": 64,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 2014,
+        "host": "Brazil",
+        "winner": "Germany",
+        "runner_up": "Argentina",
+        "matches_generated": 53,
+        "matches_expected": 64,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 2018,
+        "host": "Russia",
+        "winner": "France",
+        "runner_up": "Croatia",
+        "matches_generated": 63,
+        "matches_expected": 64,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "year": 2022,
+        "host": "Qatar",
+        "winner": "Argentina",
+        "runner_up": "France",
+        "matches_generated": 63,
+        "matches_expected": 64,
+        "errors": [],
+        "valid": true
+      }
+    ]
+  },
+  "row_counts": [
+    {
+      "table": "matches",
+      "row_count": 856,
+      "column_count": 9
+    },
+    {
+      "table": "lineups",
+      "row_count": 18832,
+      "column_count": 7
+    },
+    {
+      "table": "goals",
+      "row_count": 2099,
+      "column_count": 8
+    },
+    {
+      "table": "cards",
+      "row_count": 2957,
+      "column_count": 6
+    },
+    {
+      "table": "substitutions",
+      "row_count": 5136,
+      "column_count": 7
+    },
+    {
+      "table": "penalties",
+      "row_count": 518,
+      "column_count": 7
+    },
+    {
+      "table": "ratings",
+      "row_count": 23968,
+      "column_count": 9
+    },
+    {
+      "table": "formations",
+      "row_count": 1712,
+      "column_count": 4
+    },
+    {
+      "table": "match_details",
+      "row_count": 856,
+      "column_count": 12
+    }
+  ],
+  "summary_statistics": {
+    "total_matches": 856,
+    "total_tournaments": 22,
+    "total_teams_participated": 76,
+    "total_goals_scored": 2103,
+    "total_players": 6552,
+    "total_lineup_entries": 18832,
+    "total_goal_events": 2099,
+    "total_card_events": 2957,
+    "total_cards": 2957,
+    "total_substitutions": 5136,
+    "total_penalty_events": 518,
+    "total_formations": 1712,
+    "total_player_ratings": 23968,
+    "avg_goals_per_match": 2.46,
+    "avg_home_score": 1.23,
+    "avg_away_score": 1.23,
+    "home_win_pct": 37.9,
+    "away_win_pct": 40.2,
+    "draw_pct": 22.0,
+    "highest_scoring_match": 8,
+    "tournaments": [
+      1930,
+      1934,
+      1938,
+      1950,
+      1954,
+      1958,
+      1962,
+      1966,
+      1970,
+      1974,
+      1978,
+      1982,
+      1986,
+      1990,
+      1994,
+      1998,
+      2002,
+      2006,
+      2010,
+      2014,
+      2018,
+      2022
+    ],
+    "avg_player_rating": 7.29,
+    "max_player_rating": 10.0,
+    "min_player_rating": 5.01
+  },
+  "summary": {
+    "total_tournaments": 22,
+    "valid_tournaments": 19,
+    "invalid_tournaments": 3,
+    "overall": "PARTIAL"
+  }
+}

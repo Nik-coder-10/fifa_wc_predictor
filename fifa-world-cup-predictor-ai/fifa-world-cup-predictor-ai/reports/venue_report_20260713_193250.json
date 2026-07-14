@@ -1,0 +1,95 @@
+{
+  "report_time": "2026-07-13T19:32:50.465038",
+  "total_matches": 856,
+  "tournaments_covered": [
+    1930,
+    1934,
+    1938,
+    1950,
+    1954,
+    1958,
+    1962,
+    1966,
+    1970,
+    1974,
+    1978,
+    1982,
+    1986,
+    1990,
+    1994,
+    1998,
+    2002,
+    2006,
+    2010,
+    2014,
+    2018,
+    2022
+  ],
+  "total_stadiums_used": 75,
+  "feature_summary": {
+    "home_continent_advantage": {
+      "mean": 0.0456,
+      "std": 0.6091,
+      "min": -1.0,
+      "max": 1.0,
+      "null_count": 0
+    },
+    "temperature": {
+      "mean": 20.3143,
+      "std": 3.9636,
+      "min": 14.0,
+      "max": 31.0,
+      "null_count": 0
+    },
+    "humidity": {
+      "mean": 64.3154,
+      "std": 6.5304,
+      "min": 50.0,
+      "max": 78.0,
+      "null_count": 0
+    },
+    "travel_fatigue": {
+      "mean": 0.0404,
+      "std": 0.5669,
+      "min": -1.7882,
+      "max": 1.8042,
+      "null_count": 0
+    },
+    "altitude": {
+      "mean": 394.639,
+      "std": 675.8397,
+      "min": 2.0,
+      "max": 2200.0,
+      "null_count": 0
+    },
+    "stadium_size": {
+      "mean": 7.4768,
+      "std": 2.1797,
+      "min": 1.0,
+      "max": 11.5,
+      "null_count": 0
+    },
+    "crowd_capacity": {
+      "mean": 0.8971,
+      "std": 0.189,
+      "min": 0.075,
+      "max": 1.0,
+      "null_count": 0
+    },
+    "venue_influence_score": {
+      "mean": 0.6553,
+      "std": 0.1122,
+      "min": 0.258,
+      "max": 0.9188,
+      "null_count": 0
+    }
+  },
+  "venue_influence_distribution": {
+    "High": 506,
+    "Average": 169,
+    "Below Avg": 75,
+    "Low": 62,
+    "Very High": 41,
+    "Very Low": 3
+  }
+}

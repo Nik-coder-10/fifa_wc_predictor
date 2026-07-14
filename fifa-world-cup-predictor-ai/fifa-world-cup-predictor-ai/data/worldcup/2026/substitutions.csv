@@ -1,0 +1,625 @@
+match_id,team,player_off_id,player_off_name,player_on_id,player_on_name,minute
+1,home,1009,Canada_9,1011,Canada_11,81
+1,home,1007,Canada_7,1013,Canada_13,66
+1,home,1008,Canada_8,1014,Canada_14,73
+1,away,1027,Gundogan,1034,Hummels,76
+1,away,1024,Neuer,1036,Hofmann,60
+1,away,1030,Havertz,1037,Musiala,59
+2,home,1003,Canada_3,1011,Canada_11,71
+2,home,1006,Canada_6,1013,Canada_13,59
+2,home,1005,Canada_5,1014,Canada_14,72
+2,away,1054,Madu,1057,Al-Aqidi,78
+2,away,1047,Al-Faraj,1059,Kanno,56
+2,away,1059,Kanno,1060,Al-Ghannam,81
+3,home,1006,Canada_6,1011,Canada_11,67
+3,home,1001,Canada_1,1013,Canada_13,84
+3,home,1008,Canada_8,1014,Canada_14,64
+3,away,1073,Ekambi,1080,Mokwui,63
+3,away,1072,Nkoudou,1082,N'Jie,65
+3,away,1076,Ebosse,1083,Bassogog,70
+4,home,1026,Kimmich,1034,Hummels,84
+4,home,1029,Gnabry,1036,Hofmann,85
+4,home,1031,Werner,1037,Musiala,83
+4,away,1048,Otayf,1057,Al-Aqidi,81
+4,away,1049,Al-Muwallad,1059,Kanno,85
+4,away,1059,Kanno,1060,Al-Ghannam,74
+5,home,1031,Werner,1034,Hummels,67
+5,home,1030,Havertz,1036,Hofmann,65
+5,home,1028,Sane,1037,Musiala,85
+5,away,1078,Moumbou,1080,Mokwui,68
+5,away,1076,Ebosse,1082,N'Jie,62
+5,away,1082,N'Jie,1083,Bassogog,58
+6,home,1054,Madu,1057,Al-Aqidi,67
+6,home,1049,Al-Muwallad,1059,Kanno,74
+6,home,1055,Al-Shahrani,1060,Al-Ghannam,65
+6,away,1077,Fai,1080,Mokwui,73
+6,away,1078,Moumbou,1082,N'Jie,78
+6,away,1070,Choupo-Moting,1083,Bassogog,59
+7,home,1100,Aaronson,1103,Johnson,79
+7,home,1096,Reyna,1105,Zimmerman,59
+7,home,1098,Weah,1106,Long,84
+7,away,1120,Rice,1126,Alexander-Arnold,69
+7,away,1116,Sterling,1128,Shaw,77
+7,away,1123,Walker,1129,Henderson,80
+8,home,1099,Musah,1103,Johnson,81
+8,home,1101,Sargent,1105,Zimmerman,77
+8,home,1096,Reyna,1106,Long,59
+8,away,1139,Iran_1,1149,Iran_11,65
+8,away,1143,Iran_5,1151,Iran_13,83
+8,away,1148,Iran_10,1152,Iran_14,84
+9,home,1101,Sargent,1103,Johnson,85
+9,home,1093,McKennie,1105,Zimmerman,72
+9,home,1094,Adams,1106,Long,58
+9,away,1165,Kouyate,1172,Gomis,78
+9,away,1168,Ndiaye,1174,Ngom,70
+9,away,1174,Ngom,1175,Ouattara,72
+10,home,1122,Stones,1126,Alexander-Arnold,77
+10,home,1118,Saka,1128,Shaw,82
+10,home,1128,Shaw,1129,Henderson,79
+10,away,1143,Iran_5,1149,Iran_11,85
+10,away,1145,Iran_7,1151,Iran_13,56
+10,away,1148,Iran_10,1152,Iran_14,57
+11,home,1118,Saka,1126,Alexander-Arnold,80
+11,home,1120,Rice,1128,Shaw,68
+11,home,1128,Shaw,1129,Henderson,84
+11,away,1163,Sarr,1172,Gomis,63
+11,away,1171,Mendy,1174,Ngom,69
+11,away,1168,Ndiaye,1175,Ouattara,69
+12,home,1148,Iran_10,1149,Iran_11,75
+12,home,1140,Iran_2,1151,Iran_13,59
+12,home,1151,Iran_13,1152,Iran_14,79
+12,away,1163,Sarr,1172,Gomis,58
+12,away,1162,Koulibaly,1174,Ngom,78
+12,away,1166,Cisse,1175,Ouattara,70
+13,home,1186,Ochoa,1195,Funes Mori,77
+13,home,1195,Funes Mori,1197,Gallardo,55
+13,home,1189,Moreno,1198,Sanchez,80
+13,away,1217,Rabiot,1218,Tchouameni,80
+13,away,1214,Hernandez,1220,Dembele,65
+13,away,1210,Kante,1221,Coman,72
+14,home,1193,Vega,1195,Funes Mori,69
+14,home,1194,Martin,1197,Gallardo,71
+14,home,1188,Guardado,1198,Sanchez,63
+14,away,1238,Asano,1241,Itakura,84
+14,away,1233,Endo,1243,Nagatomo,78
+14,away,1235,Mitoma,1244,Sakai,56
+15,home,1186,Ochoa,1195,Funes Mori,76
+15,home,1194,Martin,1197,Gallardo,77
+15,home,1193,Vega,1198,Sanchez,57
+15,away,1262,Ekong,1264,Omeruo,80
+15,away,1260,Onyeka,1266,Ebuehi,60
+15,away,1263,Awaziem,1267,Sanusi,78
+16,home,1209,Pogba,1218,Tchouameni,70
+16,home,1216,Kounde,1220,Dembele,78
+16,home,1220,Dembele,1221,Coman,55
+16,away,1233,Endo,1241,Itakura,56
+16,away,1237,Maeda,1243,Nagatomo,82
+16,away,1234,Tanaka,1244,Sakai,74
+17,home,1209,Pogba,1218,Tchouameni,75
+17,home,1211,Benzema,1220,Dembele,72
+17,home,1210,Kante,1221,Coman,62
+17,away,1256,Ndidi,1264,Omeruo,58
+17,away,1258,Simon,1266,Ebuehi,67
+17,away,1266,Ebuehi,1267,Sanusi,60
+18,home,1237,Maeda,1241,Itakura,83
+18,home,1231,Kamada,1243,Nagatomo,71
+18,home,1234,Tanaka,1244,Sakai,57
+18,away,1254,Iwobi,1264,Omeruo,59
+18,away,1258,Simon,1266,Ebuehi,61
+18,away,1256,Ndidi,1267,Sanusi,65
+19,home,1279,Richarlison,1287,Alisson,73
+19,home,1281,Marquinhos,1289,Alex Sandro,61
+19,home,1285,Militao,1290,Fred,66
+19,away,1309,Unai Simon,1310,De Gea,57
+19,away,1310,De Gea,1312,Pau Torres,73
+19,away,1300,Gavi,1313,Eric Garcia,59
+20,home,1284,Paqueta,1287,Alisson,71
+20,home,1280,Casemiro,1289,Alex Sandro,75
+20,home,1287,Alisson,1290,Fred,84
+20,away,1330,Jung,1333,Jo Hyeon-woo,77
+20,away,1332,Kim Seung-gyu,1335,Kwon Kyung-won,61
+20,away,1326,Kangin,1336,Kim Moon-hwan,55
+21,home,1282,Thiago,1287,Alisson,65
+21,home,1280,Casemiro,1289,Alex Sandro,63
+21,home,1277,Vinicius,1290,Fred,67
+21,away,1350,Tunisia_5,1356,Tunisia_11,61
+21,away,1356,Tunisia_11,1358,Tunisia_13,74
+21,away,1353,Tunisia_8,1359,Tunisia_14,67
+22,home,1302,Busquets,1310,De Gea,56
+22,home,1308,Carvajal,1312,Pau Torres,61
+22,home,1300,Gavi,1313,Eric Garcia,85
+22,away,1327,Cho,1333,Jo Hyeon-woo,75
+22,away,1331,Seung,1335,Kwon Kyung-won,63
+22,away,1330,Jung,1336,Kim Moon-hwan,72
+23,home,1300,Gavi,1310,De Gea,76
+23,home,1309,Unai Simon,1312,Pau Torres,63
+23,home,1305,Morata,1313,Eric Garcia,75
+23,away,1348,Tunisia_3,1356,Tunisia_11,66
+23,away,1346,Tunisia_1,1358,Tunisia_13,55
+23,away,1351,Tunisia_6,1359,Tunisia_14,60
+24,home,1328,Uijo,1333,Jo Hyeon-woo,61
+24,home,1332,Kim Seung-gyu,1335,Kwon Kyung-won,73
+24,home,1330,Jung,1336,Kim Moon-hwan,73
+24,away,1355,Tunisia_10,1356,Tunisia_11,61
+24,away,1351,Tunisia_6,1358,Tunisia_13,68
+24,away,1356,Tunisia_11,1359,Tunisia_14,70
+25,home,1372,De Paul,1379,Tagliafico,68
+25,home,1376,Romero,1381,Martinez,80
+25,home,1375,Enzo,1382,Rulli,78
+25,away,1394,Depay,1402,Flekken,82
+25,away,1398,Ake,1404,Koopmeiners,66
+25,away,1401,Cillessen,1405,Weghorst,64
+26,home,1371,Alvarez,1379,Tagliafico,63
+26,home,1374,Mac Allister,1381,Martinez,85
+26,home,1369,Di Maria,1382,Rulli,56
+26,away,1415,Australia_1,1425,Australia_11,63
+26,away,1423,Australia_9,1427,Australia_13,83
+26,away,1419,Australia_5,1428,Australia_14,83
+27,home,1376,Romero,1379,Tagliafico,81
+27,home,1370,Lautaro,1381,Martinez,76
+27,home,1379,Tagliafico,1382,Rulli,72
+27,away,1439,Kudus,1448,Wolacott,69
+27,away,1441,Salisu,1450,Lamptey,74
+27,away,1448,Wolacott,1451,Buchanan,71
+28,home,1397,Blind,1402,Flekken,59
+28,home,1393,de Jong,1404,Koopmeiners,66
+28,home,1404,Koopmeiners,1405,Weghorst,78
+28,away,1418,Australia_4,1425,Australia_11,75
+28,away,1425,Australia_11,1427,Australia_13,78
+28,away,1423,Australia_9,1428,Australia_14,71
+29,home,1393,de Jong,1402,Flekken,58
+29,home,1394,Depay,1404,Koopmeiners,62
+29,home,1397,Blind,1405,Weghorst,81
+29,away,1447,Semedo,1448,Wolacott,59
+29,away,1442,Djiku,1450,Lamptey,64
+29,away,1446,Odoi,1451,Buchanan,78
+30,home,1417,Australia_3,1425,Australia_11,63
+30,home,1418,Australia_4,1427,Australia_13,65
+30,home,1425,Australia_11,1428,Australia_14,64
+30,away,1446,Odoi,1448,Wolacott,74
+30,away,1445,Baba,1450,Lamptey,78
+30,away,1450,Lamptey,1451,Buchanan,84
+31,home,1468,Carvalho,1471,Costa,80
+31,home,1464,Cancelo,1473,Dalot,77
+31,home,1467,Neves,1474,Mendes,80
+31,away,1491,Juranovic,1494,Grbic,58
+31,away,1489,Caleta-Car,1496,Pasalic,80
+31,away,1496,Pasalic,1497,Orsic,60
+32,home,1469,Palhinha,1471,Costa,73
+32,home,1462,Silva,1473,Dalot,64
+32,home,1461,Fernandes,1474,Mendes,77
+32,away,1511,Saiss,1517,En-Nesyri,78
+32,away,1514,Bounou,1519,El Khanouss,79
+32,away,1509,Amrabat,1520,Harit,78
+33,home,1463,Dias,1471,Costa,61
+33,home,1469,Palhinha,1473,Dalot,81
+33,home,1473,Dalot,1474,Mendes,63
+33,away,1539,Jamaica_10,1540,Jamaica_11,78
+33,away,1538,Jamaica_9,1542,Jamaica_13,66
+33,away,1537,Jamaica_8,1543,Jamaica_14,66
+34,home,1485,Kovacic,1494,Grbic,76
+34,home,1489,Caleta-Car,1496,Pasalic,61
+34,home,1486,Brozovic,1497,Orsic,68
+34,away,1509,Amrabat,1517,En-Nesyri,63
+34,away,1517,En-Nesyri,1519,El Khanouss,84
+34,away,1507,Ziyech,1520,Harit,73
+35,home,1492,Barisic,1494,Grbic,74
+35,home,1486,Brozovic,1496,Pasalic,72
+35,home,1494,Grbic,1497,Orsic,76
+35,away,1530,Jamaica_1,1540,Jamaica_11,55
+35,away,1531,Jamaica_2,1542,Jamaica_13,71
+35,away,1542,Jamaica_13,1543,Jamaica_14,83
+36,home,1511,Saiss,1517,En-Nesyri,59
+36,home,1508,Mazraoui,1519,El Khanouss,57
+36,home,1516,Cheddira,1520,Harit,69
+36,away,1533,Jamaica_4,1540,Jamaica_11,69
+36,away,1538,Jamaica_9,1542,Jamaica_13,61
+36,away,1531,Jamaica_2,1543,Jamaica_14,82
+37,home,1558,Witsel,1563,Batshuayi,62
+37,home,1562,Mertens,1565,Castagne,61
+37,home,1559,Tielemans,1566,Dendoncker,74
+37,away,1583,Torreira,1586,Pellistri,84
+37,away,1582,Vecino,1588,Vina,57
+37,away,1581,Bentancur,1589,Caceres,80
+38,home,1561,Meunier,1563,Batshuayi,65
+38,home,1557,Lukaku,1565,Castagne,76
+38,home,1554,Courtois,1566,Dendoncker,56
+38,away,1599,Iraq_1,1609,Iraq_11,71
+38,away,1604,Iraq_6,1611,Iraq_13,79
+38,away,1601,Iraq_3,1612,Iraq_14,66
+39,home,1556,Alderweireld,1563,Batshuayi,58
+39,home,1560,Carrasco,1565,Castagne,61
+39,home,1565,Castagne,1566,Dendoncker,69
+39,away,1626,Algeria_5,1632,Algeria_11,73
+39,away,1625,Algeria_4,1634,Algeria_13,61
+39,away,1629,Algeria_8,1635,Algeria_14,71
+40,home,1578,Godin,1586,Pellistri,71
+40,home,1579,Gimenez,1588,Vina,63
+40,home,1586,Pellistri,1589,Caceres,58
+40,away,1599,Iraq_1,1609,Iraq_11,83
+40,away,1601,Iraq_3,1611,Iraq_13,60
+40,away,1607,Iraq_9,1612,Iraq_14,73
+41,home,1581,Bentancur,1586,Pellistri,74
+41,home,1576,Cavani,1588,Vina,59
+41,home,1586,Pellistri,1589,Caceres,77
+41,away,1630,Algeria_9,1632,Algeria_11,77
+41,away,1628,Algeria_7,1634,Algeria_13,61
+41,away,1626,Algeria_5,1635,Algeria_14,84
+42,home,1606,Iraq_8,1609,Iraq_11,69
+42,home,1602,Iraq_4,1611,Iraq_13,59
+42,home,1609,Iraq_11,1612,Iraq_14,70
+42,away,1629,Algeria_8,1632,Algeria_11,65
+42,away,1632,Algeria_11,1634,Algeria_13,56
+42,away,1630,Algeria_9,1635,Algeria_14,56
+43,home,1651,Immobile,1655,Spinazzola,69
+43,home,1654,Di Lorenzo,1657,Locatelli,70
+43,home,1645,Chiellini,1658,Tonali,83
+43,away,1673,Arias,1678,Uribe,57
+43,away,1676,Lerma,1680,Borja,62
+43,away,1674,Muriel,1681,Diaz,83
+44,home,1651,Immobile,1655,Spinazzola,70
+44,home,1646,Bonucci,1657,Locatelli,73
+44,home,1652,Chiesa,1658,Tonali,72
+44,away,1694,Qatar_4,1701,Qatar_11,81
+44,away,1699,Qatar_9,1703,Qatar_13,84
+44,away,1700,Qatar_10,1704,Qatar_14,59
+45,home,1650,Insigne,1655,Spinazzola,55
+45,home,1655,Spinazzola,1657,Locatelli,78
+45,home,1645,Chiellini,1658,Tonali,72
+45,away,1714,Zaha,1724,Gradel,83
+45,away,1716,Sangare,1726,I. Sangaré,67
+45,away,1715,Kessie,1727,Kossounou,72
+46,home,1675,Zapata,1678,Uribe,73
+46,home,1677,Barrios,1680,Borja,78
+46,home,1674,Muriel,1681,Diaz,68
+46,away,1694,Qatar_4,1701,Qatar_11,79
+46,away,1699,Qatar_9,1703,Qatar_13,59
+46,away,1698,Qatar_8,1704,Qatar_14,63
+47,home,1673,Arias,1678,Uribe,65
+47,home,1668,Falcao,1680,Borja,57
+47,home,1669,Cuadrado,1681,Diaz,55
+47,away,1721,Konan,1724,Gradel,56
+47,away,1716,Sangare,1726,I. Sangaré,79
+47,away,1720,Aurier,1727,Kossounou,81
+48,home,1693,Qatar_3,1701,Qatar_11,56
+48,home,1700,Qatar_10,1703,Qatar_13,79
+48,home,1691,Qatar_1,1704,Qatar_14,70
+48,away,1719,Koulibaly,1724,Gradel,72
+48,away,1723,Bailey,1726,I. Sangaré,55
+48,away,1715,Kessie,1727,Kossounou,58
+49,home,1743,Olsen,1747,Ronnow,77
+49,home,1745,Dolberg,1749,Andersen,85
+49,home,1747,Ronnow,1750,Kristensen,66
+49,away,1763,Sommer,1770,Schär,68
+49,away,1770,Schär,1772,Mbabu,62
+49,away,1764,Freuler,1773,Sow,67
+50,home,1740,Christensen,1747,Ronnow,75
+50,home,1738,Delaney,1749,Andersen,63
+50,home,1737,Hojlund,1750,Kristensen,79
+50,away,1788,Egypt_6,1793,Egypt_11,69
+50,away,1783,Egypt_1,1795,Egypt_13,76
+50,away,1791,Egypt_9,1796,Egypt_14,79
+51,home,1742,Wass,1747,Ronnow,73
+51,home,1743,Olsen,1749,Andersen,60
+51,home,1749,Andersen,1750,Kristensen,70
+51,away,1812,Panama_7,1816,Panama_11,82
+51,away,1807,Panama_2,1818,Panama_13,57
+51,away,1818,Panama_13,1819,Panama_14,64
+52,home,1760,Shaqiri,1770,Schär,83
+52,home,1766,Seferovic,1772,Mbabu,63
+52,home,1765,Zakaria,1773,Sow,65
+52,away,1784,Egypt_2,1793,Egypt_11,84
+52,away,1785,Egypt_3,1795,Egypt_13,59
+52,away,1788,Egypt_6,1796,Egypt_14,74
+53,home,1766,Seferovic,1770,Schär,58
+53,home,1762,Akanji,1772,Mbabu,80
+53,home,1764,Freuler,1773,Sow,62
+53,away,1807,Panama_2,1816,Panama_11,69
+53,away,1810,Panama_5,1818,Panama_13,57
+53,away,1818,Panama_13,1819,Panama_14,62
+54,home,1791,Egypt_9,1793,Egypt_11,82
+54,home,1790,Egypt_8,1795,Egypt_13,71
+54,home,1786,Egypt_4,1796,Egypt_14,84
+54,away,1813,Panama_8,1816,Panama_11,60
+54,away,1811,Panama_6,1818,Panama_13,66
+54,away,1816,Panama_11,1819,Panama_14,67
+55,home,1834,Austria_6,1839,Austria_11,82
+55,home,1832,Austria_4,1841,Austria_13,65
+55,home,1830,Austria_2,1842,Austria_14,57
+55,away,1857,Norway_6,1862,Norway_11,56
+55,away,1853,Norway_2,1864,Norway_13,78
+55,away,1862,Norway_11,1865,Norway_14,71
+56,home,1838,Austria_10,1839,Austria_11,79
+56,home,1836,Austria_8,1841,Austria_13,65
+56,home,1835,Austria_7,1842,Austria_14,81
+56,away,1881,Arzamendia,1885,Bobadilla,71
+56,away,1882,Escobar,1887,Perez,74
+56,away,1887,Perez,1888,Ojeda,69
+57,home,1832,Austria_4,1839,Austria_11,75
+57,home,1836,Austria_8,1841,Austria_13,85
+57,home,1834,Austria_6,1842,Austria_14,81
+57,away,1907,Costa Rica_10,1908,Costa Rica_11,57
+57,away,1898,Costa Rica_1,1910,Costa Rica_13,84
+57,away,1902,Costa Rica_5,1911,Costa Rica_14,81
+58,home,1856,Norway_5,1862,Norway_11,67
+58,home,1858,Norway_7,1864,Norway_13,84
+58,home,1853,Norway_2,1865,Norway_14,72
+58,away,1880,Davila,1885,Bobadilla,64
+58,away,1875,Caceres,1887,Perez,71
+58,away,1884,Alborno,1888,Ojeda,83
+59,home,1855,Norway_4,1862,Norway_11,76
+59,home,1852,Norway_1,1864,Norway_13,82
+59,home,1860,Norway_9,1865,Norway_14,64
+59,away,1900,Costa Rica_3,1908,Costa Rica_11,58
+59,away,1906,Costa Rica_9,1910,Costa Rica_13,70
+59,away,1901,Costa Rica_4,1911,Costa Rica_14,70
+60,home,1884,Alborno,1885,Bobadilla,64
+60,home,1880,Davila,1887,Perez,81
+60,home,1885,Bobadilla,1888,Ojeda,64
+60,away,1900,Costa Rica_3,1908,Costa Rica_11,81
+60,away,1902,Costa Rica_5,1910,Costa Rica_13,70
+60,away,1898,Costa Rica_1,1911,Costa Rica_14,82
+61,home,1925,Ukraine_5,1931,Ukraine_11,67
+61,home,1924,Ukraine_4,1933,Ukraine_13,71
+61,home,1933,Ukraine_13,1934,Ukraine_14,58
+61,away,1953,Ecuador_10,1954,Ecuador_11,70
+61,away,1948,Ecuador_5,1956,Ecuador_13,63
+61,away,1945,Ecuador_2,1957,Ecuador_14,60
+62,home,1925,Ukraine_5,1931,Ukraine_11,75
+62,home,1928,Ukraine_8,1933,Ukraine_13,72
+62,home,1926,Ukraine_6,1934,Ukraine_14,77
+62,away,1976,Arias,1977,Diaz,76
+62,away,1975,Beausejour,1979,Maripan,68
+62,away,1969,Medel,1980,Roco,66
+63,home,1926,Ukraine_6,1931,Ukraine_11,66
+63,home,1928,Ukraine_8,1933,Ukraine_13,81
+63,home,1921,Ukraine_1,1934,Ukraine_14,72
+63,away,1991,Uzbekistan_2,2000,Uzbekistan_11,61
+63,away,1994,Uzbekistan_5,2002,Uzbekistan_13,71
+63,away,1993,Uzbekistan_4,2003,Uzbekistan_14,61
+64,home,1953,Ecuador_10,1954,Ecuador_11,85
+64,home,1952,Ecuador_9,1956,Ecuador_13,67
+64,home,1948,Ecuador_5,1957,Ecuador_14,56
+64,away,1968,Bravo,1977,Diaz,81
+64,away,1971,Aranguiz,1979,Maripan,57
+64,away,1977,Diaz,1980,Roco,81
+65,home,1947,Ecuador_4,1954,Ecuador_11,83
+65,home,1953,Ecuador_10,1956,Ecuador_13,75
+65,home,1954,Ecuador_11,1957,Ecuador_14,66
+65,away,1992,Uzbekistan_3,2000,Uzbekistan_11,83
+65,away,1997,Uzbekistan_8,2002,Uzbekistan_13,73
+65,away,1994,Uzbekistan_5,2003,Uzbekistan_14,79
+66,home,1974,Fuenzalida,1977,Diaz,84
+66,home,1975,Beausejour,1979,Maripan,74
+66,home,1969,Medel,1980,Roco,83
+66,away,1998,Uzbekistan_9,2000,Uzbekistan_11,81
+66,away,1999,Uzbekistan_10,2002,Uzbekistan_13,72
+66,away,2002,Uzbekistan_13,2003,Uzbekistan_14,62
+67,home,2017,Tapia,2023,Caceda,84
+67,home,2013,Guerrero,2025,Ramos,79
+67,home,2021,Ruidiaz,2026,Santamaria,62
+67,away,2038,Kostic,2046,Jovic,80
+67,away,2036,Vlahovic,2048,Milovanovic,57
+67,away,2042,Milinkovic,2049,Gacinovic,73
+68,home,2018,Carrillo,2023,Caceda,74
+68,home,2020,Lapadula,2025,Ramos,65
+68,home,2019,Flores,2026,Santamaria,78
+68,away,2059,Zielinski,2069,Linetty,64
+68,away,2061,Glik,2071,Puchacz,84
+68,away,2063,Krychowiak,2072,Zurkowski,64
+69,home,2020,Lapadula,2023,Caceda,73
+69,home,2014,Farfan,2025,Ramos,77
+69,home,2017,Tapia,2026,Santamaria,58
+69,away,2087,Scotland_6,2092,Scotland_11,84
+69,away,2085,Scotland_4,2094,Scotland_13,56
+69,away,2086,Scotland_5,2095,Scotland_14,63
+70,home,2040,Lukic,2046,Jovic,78
+70,home,2046,Jovic,2048,Milovanovic,81
+70,home,2041,Pavlovic,2049,Gacinovic,60
+70,away,2059,Zielinski,2069,Linetty,83
+70,away,2060,Szczesny,2071,Puchacz,59
+70,away,2071,Puchacz,2072,Zurkowski,58
+71,home,2042,Milinkovic,2046,Jovic,83
+71,home,2039,Milinkovic-Savic,2048,Milovanovic,76
+71,home,2048,Milovanovic,2049,Gacinovic,56
+71,away,2087,Scotland_6,2092,Scotland_11,74
+71,away,2082,Scotland_1,2094,Scotland_13,67
+71,away,2084,Scotland_3,2095,Scotland_14,81
+72,home,2061,Glik,2069,Linetty,68
+72,home,2060,Szczesny,2071,Puchacz,77
+72,home,2071,Puchacz,2072,Zurkowski,65
+72,away,2082,Scotland_1,2092,Scotland_11,74
+72,away,2089,Scotland_8,2094,Scotland_13,60
+72,away,2092,Scotland_11,2095,Scotland_14,78
+73,home,1693,Qatar_3,1701,Qatar_11,78
+73,home,1691,Qatar_1,1703,Qatar_13,80
+73,home,1692,Qatar_2,1704,Qatar_14,58
+73,away,1929,Ukraine_9,1931,Ukraine_11,84
+73,away,1926,Ukraine_6,1933,Ukraine_13,65
+73,away,1922,Ukraine_2,1934,Ukraine_14,85
+74,home,1285,Militao,1287,Alisson,67
+74,home,1284,Paqueta,1289,Alex Sandro,67
+74,home,1278,Raphinha,1290,Fred,62
+74,away,1489,Caleta-Car,1494,Grbic,84
+74,away,1493,Livakovic,1496,Pasalic,61
+74,away,1494,Grbic,1497,Orsic,63
+75,home,1212,Varane,1218,Tchouameni,58
+75,home,1215,Pavard,1220,Dembele,84
+75,home,1220,Dembele,1221,Coman,81
+75,away,1677,Barrios,1678,Uribe,79
+75,away,1670,Ospina,1680,Borja,66
+75,away,1674,Muriel,1681,Diaz,62
+76,home,1375,Enzo,1379,Tagliafico,72
+76,home,1377,Otamendi,1381,Martinez,82
+76,home,1376,Romero,1382,Rulli,67
+76,away,1945,Ecuador_2,1954,Ecuador_11,79
+76,away,1953,Ecuador_10,1956,Ecuador_13,75
+76,away,1954,Ecuador_11,1957,Ecuador_14,63
+77,home,1764,Freuler,1770,Schär,82
+77,home,1770,Schär,1772,Mbabu,60
+77,home,1768,Rodriguez,1773,Sow,77
+77,away,1534,Jamaica_5,1540,Jamaica_11,80
+77,away,1537,Jamaica_8,1542,Jamaica_13,82
+77,away,1542,Jamaica_13,1543,Jamaica_14,76
+78,home,1815,Panama_10,1816,Panama_11,78
+78,home,1807,Panama_2,1818,Panama_13,62
+78,home,1811,Panama_6,1819,Panama_14,81
+78,away,1029,Gnabry,1034,Hummels,74
+78,away,1024,Neuer,1036,Hofmann,70
+78,away,1025,Kroos,1037,Musiala,73
+79,home,2068,Kamiński,2069,Linetty,66
+79,home,2061,Glik,2071,Puchacz,56
+79,home,2066,Rybus,2072,Zurkowski,82
+79,away,1645,Chiellini,1655,Spinazzola,61
+79,away,1648,Jorginho,1657,Locatelli,60
+79,away,1657,Locatelli,1658,Tonali,81
+80,home,1056,Al-Owais,1057,Al-Aqidi,78
+80,home,1054,Madu,1059,Kanno,85
+80,home,1051,Bahebri,1060,Al-Ghannam,74
+80,away,1190,Araujo,1195,Funes Mori,62
+80,away,1186,Ochoa,1197,Gallardo,84
+80,away,1188,Guardado,1198,Sanchez,63
+81,home,1465,Felix,1471,Costa,77
+81,home,1471,Costa,1473,Dalot,59
+81,home,1466,Leao,1474,Mendes,68
+81,away,1791,Egypt_9,1793,Egypt_11,82
+81,away,1793,Egypt_11,1795,Egypt_13,81
+81,away,1795,Egypt_13,1796,Egypt_14,78
+82,home,1303,Olmo,1310,De Gea,79
+82,home,1300,Gavi,1312,Pau Torres,82
+82,home,1308,Carvajal,1313,Eric Garcia,69
+82,away,1148,Iran_10,1149,Iran_11,79
+82,away,1142,Iran_4,1151,Iran_13,58
+82,away,1140,Iran_2,1152,Iran_14,81
+83,home,1584,de Arrascaeta,1586,Pellistri,85
+83,home,1585,Nunez,1588,Vina,81
+83,home,1578,Godin,1589,Caceres,68
+83,away,2013,Guerrero,2023,Caceda,60
+83,away,2021,Ruidiaz,2025,Ramos,67
+83,away,2015,Trauco,2026,Santamaria,57
+84,home,1101,Sargent,1103,Johnson,75
+84,home,1093,McKennie,1105,Zimmerman,66
+84,home,1105,Zimmerman,1106,Long,76
+84,away,1078,Moumbou,1080,Mokwui,62
+84,away,1074,Onguene,1082,N'Jie,76
+84,away,1079,Hassan,1083,Bassogog,59
+85,home,1853,Norway_2,1862,Norway_11,71
+85,home,1861,Norway_10,1864,Norway_13,61
+85,home,1862,Norway_11,1865,Norway_14,62
+85,away,2038,Kostic,2046,Jovic,85
+85,away,2044,Maksimovic,2048,Milovanovic,83
+85,away,2036,Vlahovic,2049,Gacinovic,55
+86,home,1263,Awaziem,1264,Omeruo,76
+86,home,1259,Iheanacho,1266,Ebuehi,55
+86,home,1262,Ekong,1267,Sanusi,83
+86,away,1836,Austria_8,1839,Austria_11,85
+86,away,1839,Austria_11,1841,Austria_13,83
+86,away,1833,Austria_5,1842,Austria_14,66
+87,home,1123,Walker,1126,Alexander-Arnold,75
+87,home,1126,Alexander-Arnold,1128,Shaw,77
+87,home,1121,Maguire,1129,Henderson,76
+87,away,1393,de Jong,1402,Flekken,78
+87,away,1397,Blind,1404,Koopmeiners,80
+87,away,1394,Depay,1405,Weghorst,75
+88,home,1558,Witsel,1563,Batshuayi,58
+88,home,1561,Meunier,1565,Castagne,67
+88,home,1563,Batshuayi,1566,Dendoncker,65
+88,away,1424,Australia_10,1425,Australia_11,56
+88,away,1416,Australia_2,1427,Australia_13,63
+88,away,1423,Australia_9,1428,Australia_14,76
+89,home,1925,Ukraine_5,1931,Ukraine_11,64
+89,home,1928,Ukraine_8,1933,Ukraine_13,75
+89,home,1927,Ukraine_7,1934,Ukraine_14,77
+89,away,1554,Courtois,1563,Batshuayi,85
+89,away,1561,Meunier,1565,Castagne,60
+89,away,1565,Castagne,1566,Dendoncker,64
+90,home,1282,Thiago,1287,Alisson,85
+90,home,1284,Paqueta,1289,Alex Sandro,79
+90,home,1278,Raphinha,1290,Fred,81
+90,away,1117,Foden,1126,Alexander-Arnold,64
+90,away,1119,Bellingham,1128,Shaw,61
+90,away,1120,Rice,1129,Henderson,69
+91,home,1208,Griezmann,1218,Tchouameni,56
+91,home,1213,Lloris,1220,Dembele,60
+91,home,1209,Pogba,1221,Coman,64
+91,away,1255,Chukwueze,1264,Omeruo,62
+91,away,1256,Ndidi,1266,Ebuehi,75
+91,away,1259,Iheanacho,1267,Sanusi,79
+92,home,1378,Molina,1379,Tagliafico,63
+92,home,1376,Romero,1381,Martinez,83
+92,home,1369,Di Maria,1382,Rulli,77
+92,away,1856,Norway_5,1862,Norway_11,66
+92,away,1862,Norway_11,1864,Norway_13,58
+92,away,1859,Norway_8,1865,Norway_14,80
+93,home,1769,Elvedi,1770,Schär,60
+93,home,1763,Sommer,1772,Mbabu,79
+93,home,1766,Seferovic,1773,Sow,61
+93,away,1098,Weah,1103,Johnson,74
+93,away,1103,Johnson,1105,Zimmerman,80
+93,away,1097,Balogun,1106,Long,70
+94,home,1031,Werner,1034,Hummels,73
+94,home,1030,Havertz,1036,Hofmann,70
+94,home,1024,Neuer,1037,Musiala,82
+94,away,1584,de Arrascaeta,1586,Pellistri,60
+94,away,1582,Vecino,1588,Vina,78
+94,away,1588,Vina,1589,Caceres,74
+95,home,1651,Immobile,1655,Spinazzola,78
+95,home,1646,Bonucci,1657,Locatelli,78
+95,home,1650,Insigne,1658,Tonali,76
+95,away,1304,Torres,1310,De Gea,83
+95,away,1310,De Gea,1312,Pau Torres,78
+95,away,1301,Rodri,1313,Eric Garcia,79
+96,home,1192,Alvarez,1195,Funes Mori,84
+96,home,1186,Ochoa,1197,Gallardo,77
+96,home,1185,Jimenez,1198,Sanchez,77
+96,away,1463,Dias,1471,Costa,68
+96,away,1466,Leao,1473,Dalot,68
+96,away,1467,Neves,1474,Mendes,83
+97,home,1553,De Bruyne,1563,Batshuayi,70
+97,home,1555,Vertonghen,1565,Castagne,62
+97,home,1558,Witsel,1566,Dendoncker,62
+97,away,1461,Fernandes,1471,Costa,85
+97,away,1471,Costa,1473,Dalot,84
+97,away,1463,Dias,1474,Mendes,76
+98,home,1280,Casemiro,1287,Alisson,55
+98,home,1279,Richarlison,1289,Alex Sandro,66
+98,home,1278,Raphinha,1290,Fred,72
+98,away,1647,Verratti,1655,Spinazzola,64
+98,away,1652,Chiesa,1657,Locatelli,68
+98,away,1650,Insigne,1658,Tonali,79
+99,home,1256,Ndidi,1264,Omeruo,84
+99,home,1264,Omeruo,1266,Ebuehi,81
+99,home,1257,Aribo,1267,Sanusi,68
+99,away,1032,Rudiger,1034,Hummels,61
+99,away,1024,Neuer,1036,Hofmann,68
+99,away,1028,Sane,1037,Musiala,57
+100,home,1371,Alvarez,1379,Tagliafico,83
+100,home,1375,Enzo,1381,Martinez,81
+100,home,1378,Molina,1382,Rulli,72
+100,away,1096,Reyna,1103,Johnson,70
+100,away,1102,Turner,1105,Zimmerman,70
+100,away,1094,Adams,1106,Long,62
+101,home,1470,Patricio,1471,Costa,84
+101,home,1462,Silva,1473,Dalot,63
+101,home,1465,Felix,1474,Mendes,66
+101,away,1371,Alvarez,1379,Tagliafico,75
+101,away,1375,Enzo,1381,Martinez,60
+101,away,1369,Di Maria,1382,Rulli,61
+102,home,1646,Bonucci,1655,Spinazzola,61
+102,home,1649,Barella,1657,Locatelli,79
+102,home,1652,Chiesa,1658,Tonali,82
+102,away,1029,Gnabry,1034,Hummels,56
+102,away,1032,Rudiger,1036,Hofmann,77
+102,away,1024,Neuer,1037,Musiala,75
+103,home,1370,Lautaro,1379,Tagliafico,72
+103,home,1377,Otamendi,1381,Martinez,67
+103,home,1376,Romero,1382,Rulli,56
+103,away,1024,Neuer,1034,Hummels,60
+103,away,1028,Sane,1036,Hofmann,56
+103,away,1030,Havertz,1037,Musiala,70
+104,home,1463,Dias,1471,Costa,84
+104,home,1468,Carvalho,1473,Dalot,59
+104,home,1464,Cancelo,1474,Mendes,61
+104,away,1652,Chiesa,1655,Spinazzola,64
+104,away,1646,Bonucci,1657,Locatelli,82
+104,away,1649,Barella,1658,Tonali,74

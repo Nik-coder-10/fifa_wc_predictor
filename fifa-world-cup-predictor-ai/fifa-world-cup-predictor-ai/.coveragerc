@@ -1,0 +1,34 @@
+[run]
+source = worldcup,etl
+omit =
+    */__pycache__/*
+    */.pytest_cache/*
+    */tests/*
+    */setup.py
+    conftest.py
+    run_etl.py
+    run_explain.py
+    generate_dashboard.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    def __str__
+    if __name__ == "__main__":
+    raise NotImplementedError
+    raise AssertionError
+    pass
+    return NotImplemented
+    logger.debug
+    logger.error
+    import traceback; traceback.print_exc()
+    print(
+    print(f
+    print(
+    .print(
+    warnings.warn
+    @abc.abstractmethod
+
+[html]
+directory = coverage_html

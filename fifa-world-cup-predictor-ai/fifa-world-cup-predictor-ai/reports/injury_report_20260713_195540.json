@@ -1,0 +1,599 @@
+{
+  "report_time": "2026-07-13T19:55:40.813090",
+  "dataset": {
+    "total_players": 6552,
+    "total_rows": 6552,
+    "tournaments_covered": [
+      1930,
+      1934,
+      1938,
+      1950,
+      1954,
+      1958,
+      1962,
+      1966,
+      1970,
+      1974,
+      1978,
+      1982,
+      1986,
+      1990,
+      1994,
+      1998,
+      2002,
+      2006,
+      2010,
+      2014,
+      2018,
+      2022
+    ],
+    "total_injury_events": 3482,
+    "players_with_previous_injuries": 4881,
+    "players_with_reinjury": 2017
+  },
+  "availability_model": {
+    "test_metrics": {
+      "rmse": 0.336,
+      "mae": 0.2738,
+      "r2": -0.0281
+    },
+    "feature_importance": [
+      {
+        "feature": "injury_history_score",
+        "importance": 0.2835
+      },
+      {
+        "feature": "avg_recovery_days",
+        "importance": 0.2021
+      },
+      {
+        "feature": "age",
+        "importance": 0.1515
+      },
+      {
+        "feature": "minutes_played",
+        "importance": 0.1068
+      },
+      {
+        "feature": "previous_injuries",
+        "importance": 0.0818
+      },
+      {
+        "feature": "days_since_last_injury",
+        "importance": 0.0706
+      },
+      {
+        "feature": "previous_muscle_injuries",
+        "importance": 0.0668
+      },
+      {
+        "feature": "fixture_congestion",
+        "importance": 0.0247
+      },
+      {
+        "feature": "max_previous_severity",
+        "importance": 0.0122
+      }
+    ],
+    "top_features": [
+      "injury_history_score",
+      "avg_recovery_days",
+      "age",
+      "minutes_played",
+      "previous_injuries"
+    ]
+  },
+  "reinjury_model": {
+    "test_metrics": {
+      "accuracy": 0.5896,
+      "precision": 0.4232,
+      "recall": 0.9134,
+      "f1": 0.5784,
+      "roc_auc": 0.6909
+    },
+    "feature_importance": [
+      {
+        "feature": "avg_recovery_days",
+        "importance": 0.1985
+      },
+      {
+        "feature": "previous_injuries",
+        "importance": 0.1942
+      },
+      {
+        "feature": "max_previous_severity",
+        "importance": 0.1793
+      },
+      {
+        "feature": "days_since_last_injury",
+        "importance": 0.1725
+      },
+      {
+        "feature": "injury_history_score",
+        "importance": 0.0842
+      },
+      {
+        "feature": "previous_muscle_injuries",
+        "importance": 0.0608
+      },
+      {
+        "feature": "minutes_played",
+        "importance": 0.0508
+      },
+      {
+        "feature": "age",
+        "importance": 0.0465
+      },
+      {
+        "feature": "fixture_congestion",
+        "importance": 0.0132
+      }
+    ],
+    "top_features": [
+      "avg_recovery_days",
+      "previous_injuries",
+      "max_previous_severity",
+      "days_since_last_injury",
+      "injury_history_score"
+    ]
+  },
+  "backtest": {
+    "n_folds": 20,
+    "years_tested": [
+      "1938",
+      "1950",
+      "1954",
+      "1958",
+      "1962",
+      "1966",
+      "1970",
+      "1974",
+      "1978",
+      "1982",
+      "1986",
+      "1990",
+      "1994",
+      "1998",
+      "2002",
+      "2006",
+      "2010",
+      "2014",
+      "2018",
+      "2022"
+    ],
+    "availability": {
+      "avg_rmse": 0.3414,
+      "avg_mae": 0.2804,
+      "avg_r2": -0.0484,
+      "std_rmse": 0.0197
+    },
+    "reinjury": {
+      "avg_accuracy": 0.5696,
+      "avg_precision": 0.4158,
+      "avg_recall": 0.9392,
+      "avg_f1": 0.5741,
+      "std_f1": 0.042
+    },
+    "folds": [
+      {
+        "fold": 1,
+        "test_year": "1938",
+        "train_size": 392,
+        "test_size": 196,
+        "availability": {
+          "rmse": 0.3142,
+          "mae": 0.2345,
+          "r2": -0.0987
+        },
+        "reinjury": {
+          "accuracy": 0.6531,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5
+        }
+      },
+      {
+        "fold": 2,
+        "test_year": "1950",
+        "train_size": 588,
+        "test_size": 196,
+        "availability": {
+          "rmse": 0.3636,
+          "mae": 0.2888,
+          "r2": -0.1276
+        },
+        "reinjury": {
+          "accuracy": 0.6276,
+          "precision": 0.3423,
+          "recall": 1.0,
+          "f1": 0.5101
+        }
+      },
+      {
+        "fold": 3,
+        "test_year": "1954",
+        "train_size": 784,
+        "test_size": 224,
+        "availability": {
+          "rmse": 0.3897,
+          "mae": 0.3197,
+          "r2": -0.1449
+        },
+        "reinjury": {
+          "accuracy": 0.6696,
+          "precision": 0.4336,
+          "recall": 0.8305,
+          "f1": 0.5698
+        }
+      },
+      {
+        "fold": 4,
+        "test_year": "1958",
+        "train_size": 1008,
+        "test_size": 224,
+        "availability": {
+          "rmse": 0.3476,
+          "mae": 0.2952,
+          "r2": -0.0239
+        },
+        "reinjury": {
+          "accuracy": 0.6741,
+          "precision": 0.4627,
+          "recall": 0.9841,
+          "f1": 0.6294
+        }
+      },
+      {
+        "fold": 5,
+        "test_year": "1962",
+        "train_size": 1232,
+        "test_size": 224,
+        "availability": {
+          "rmse": 0.3484,
+          "mae": 0.2955,
+          "r2": -0.0487
+        },
+        "reinjury": {
+          "accuracy": 0.5536,
+          "precision": 0.4049,
+          "recall": 0.9565,
+          "f1": 0.569
+        }
+      },
+      {
+        "fold": 6,
+        "test_year": "1966",
+        "train_size": 1456,
+        "test_size": 224,
+        "availability": {
+          "rmse": 0.3589,
+          "mae": 0.2965,
+          "r2": -0.0714
+        },
+        "reinjury": {
+          "accuracy": 0.5312,
+          "precision": 0.3918,
+          "recall": 0.9853,
+          "f1": 0.5607
+        }
+      },
+      {
+        "fold": 7,
+        "test_year": "1970",
+        "train_size": 1680,
+        "test_size": 224,
+        "availability": {
+          "rmse": 0.3381,
+          "mae": 0.2847,
+          "r2": -0.0013
+        },
+        "reinjury": {
+          "accuracy": 0.5759,
+          "precision": 0.4331,
+          "recall": 0.9189,
+          "f1": 0.5887
+        }
+      },
+      {
+        "fold": 8,
+        "test_year": "1974",
+        "train_size": 1904,
+        "test_size": 224,
+        "availability": {
+          "rmse": 0.349,
+          "mae": 0.2919,
+          "r2": 0.005
+        },
+        "reinjury": {
+          "accuracy": 0.6205,
+          "precision": 0.451,
+          "recall": 0.9857,
+          "f1": 0.6188
+        }
+      },
+      {
+        "fold": 9,
+        "test_year": "1978",
+        "train_size": 2128,
+        "test_size": 224,
+        "availability": {
+          "rmse": 0.3737,
+          "mae": 0.314,
+          "r2": -0.0316
+        },
+        "reinjury": {
+          "accuracy": 0.5491,
+          "precision": 0.4565,
+          "recall": 0.9882,
+          "f1": 0.6245
+        }
+      },
+      {
+        "fold": 10,
+        "test_year": "1982",
+        "train_size": 2352,
+        "test_size": 336,
+        "availability": {
+          "rmse": 0.3163,
+          "mae": 0.2657,
+          "r2": -0.0821
+        },
+        "reinjury": {
+          "accuracy": 0.5357,
+          "precision": 0.3621,
+          "recall": 0.9888,
+          "f1": 0.5301
+        }
+      },
+      {
+        "fold": 11,
+        "test_year": "1986",
+        "train_size": 2688,
+        "test_size": 336,
+        "availability": {
+          "rmse": 0.3496,
+          "mae": 0.2811,
+          "r2": -0.0537
+        },
+        "reinjury": {
+          "accuracy": 0.6161,
+          "precision": 0.4976,
+          "recall": 0.8203,
+          "f1": 0.6195
+        }
+      },
+      {
+        "fold": 12,
+        "test_year": "1990",
+        "train_size": 3024,
+        "test_size": 336,
+        "availability": {
+          "rmse": 0.3261,
+          "mae": 0.2706,
+          "r2": 0.0025
+        },
+        "reinjury": {
+          "accuracy": 0.5268,
+          "precision": 0.4238,
+          "recall": 0.9661,
+          "f1": 0.5891
+        }
+      },
+      {
+        "fold": 13,
+        "test_year": "1994",
+        "train_size": 3360,
+        "test_size": 280,
+        "availability": {
+          "rmse": 0.3265,
+          "mae": 0.2713,
+          "r2": -0.0035
+        },
+        "reinjury": {
+          "accuracy": 0.5679,
+          "precision": 0.43,
+          "recall": 0.9247,
+          "f1": 0.587
+        }
+      },
+      {
+        "fold": 14,
+        "test_year": "1998",
+        "train_size": 3640,
+        "test_size": 448,
+        "availability": {
+          "rmse": 0.3328,
+          "mae": 0.2742,
+          "r2": -0.0419
+        },
+        "reinjury": {
+          "accuracy": 0.5446,
+          "precision": 0.4127,
+          "recall": 0.9384,
+          "f1": 0.5732
+        }
+      },
+      {
+        "fold": 15,
+        "test_year": "2002",
+        "train_size": 4088,
+        "test_size": 392,
+        "availability": {
+          "rmse": 0.3073,
+          "mae": 0.2526,
+          "r2": -0.0737
+        },
+        "reinjury": {
+          "accuracy": 0.5612,
+          "precision": 0.4021,
+          "recall": 0.9658,
+          "f1": 0.5678
+        }
+      },
+      {
+        "fold": 16,
+        "test_year": "2006",
+        "train_size": 4480,
+        "test_size": 392,
+        "availability": {
+          "rmse": 0.3266,
+          "mae": 0.2627,
+          "r2": -0.0333
+        },
+        "reinjury": {
+          "accuracy": 0.5306,
+          "precision": 0.3387,
+          "recall": 0.8077,
+          "f1": 0.4773
+        }
+      },
+      {
+        "fold": 17,
+        "test_year": "2010",
+        "train_size": 4872,
+        "test_size": 392,
+        "availability": {
+          "rmse": 0.3389,
+          "mae": 0.2793,
+          "r2": 0.0009
+        },
+        "reinjury": {
+          "accuracy": 0.5153,
+          "precision": 0.3947,
+          "recall": 0.9524,
+          "f1": 0.5581
+        }
+      },
+      {
+        "fold": 18,
+        "test_year": "2014",
+        "train_size": 5264,
+        "test_size": 392,
+        "availability": {
+          "rmse": 0.3457,
+          "mae": 0.2775,
+          "r2": -0.0488
+        },
+        "reinjury": {
+          "accuracy": 0.5102,
+          "precision": 0.4503,
+          "recall": 0.9062,
+          "f1": 0.6017
+        }
+      },
+      {
+        "fold": 19,
+        "test_year": "2018",
+        "train_size": 5656,
+        "test_size": 448,
+        "availability": {
+          "rmse": 0.3383,
+          "mae": 0.2772,
+          "r2": -0.0591
+        },
+        "reinjury": {
+          "accuracy": 0.5513,
+          "precision": 0.4734,
+          "recall": 0.9286,
+          "f1": 0.6271
+        }
+      },
+      {
+        "fold": 20,
+        "test_year": "2022",
+        "train_size": 6104,
+        "test_size": 448,
+        "availability": {
+          "rmse": 0.3358,
+          "mae": 0.2757,
+          "r2": -0.0329
+        },
+        "reinjury": {
+          "accuracy": 0.4777,
+          "precision": 0.4208,
+          "recall": 0.9364,
+          "f1": 0.5806
+        }
+      }
+    ]
+  },
+  "feature_summary": {
+    "age": {
+      "mean": 28.4774,
+      "std": 3.4499,
+      "min": 22.0,
+      "max": 38.0,
+      "nulls": 0
+    },
+    "minutes_played": {
+      "mean": 280.2338,
+      "std": 135.4528,
+      "min": 15.0,
+      "max": 630.0,
+      "nulls": 0
+    },
+    "injury_history_score": {
+      "mean": 0.4121,
+      "std": 0.2576,
+      "min": 0.01,
+      "max": 1.96,
+      "nulls": 0
+    },
+    "fixture_congestion": {
+      "mean": 1.172,
+      "std": 0.3679,
+      "min": 0.33,
+      "max": 2.33,
+      "nulls": 0
+    },
+    "previous_injuries": {
+      "mean": 61.0368,
+      "std": 136.3263,
+      "min": 0.0,
+      "max": 553.0,
+      "nulls": 0
+    },
+    "previous_muscle_injuries": {
+      "mean": 37.286,
+      "std": 82.5144,
+      "min": 0.0,
+      "max": 319.0,
+      "nulls": 0
+    },
+    "avg_recovery_days": {
+      "mean": 15.5796,
+      "std": 15.1601,
+      "min": 0.0,
+      "max": 106.0,
+      "nulls": 0
+    },
+    "max_previous_severity": {
+      "mean": 1.8719,
+      "std": 1.2579,
+      "min": 0.0,
+      "max": 3.0,
+      "nulls": 0
+    },
+    "days_since_last_injury": {
+      "mean": 2973.4799,
+      "std": 3930.1131,
+      "min": 0.0,
+      "max": 32120.0,
+      "nulls": 0
+    },
+    "availability_probability": {
+      "mean": 0.7908,
+      "std": 0.3326,
+      "min": 0.0833,
+      "max": 1.0,
+      "nulls": 0
+    },
+    "reinjury_risk": {
+      "mean": 0.3078,
+      "std": 0.4616,
+      "min": 0.0,
+      "max": 1.0,
+      "nulls": 0
+    }
+  }
+}

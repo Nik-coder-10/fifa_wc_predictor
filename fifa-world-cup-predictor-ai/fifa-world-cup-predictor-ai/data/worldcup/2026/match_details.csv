@@ -1,0 +1,105 @@
+match_id,home_formation,away_formation,total_goals,total_cards,total_subs,extra_time,penalty_shootout,home_penalty_score,away_penalty_score,tournament_year,stage
+1,4-4-2,4-2-3-1,0,3,6,False,False,,,2026,Group Stage
+2,5-3-2,4-4-2,2,2,6,False,False,,,2026,Group Stage
+3,4-2-3-1,3-5-2,4,3,6,False,False,,,2026,Group Stage
+4,4-3-3,4-1-4-1,1,2,6,False,False,,,2026,Group Stage
+5,4-4-2,5-3-2,4,3,6,False,False,,,2026,Group Stage
+6,4-2-3-1,4-4-2,2,2,6,False,False,,,2026,Group Stage
+7,4-2-3-1,3-5-2,2,3,6,False,False,,,2026,Group Stage
+8,5-3-2,4-3-2-1,2,2,6,False,False,,,2026,Group Stage
+9,3-5-2,4-2-3-1,1,3,6,False,False,,,2026,Group Stage
+10,4-4-2,4-4-2,3,7,6,False,False,,,2026,Group Stage
+11,4-4-2,3-4-3,1,2,6,False,False,,,2026,Group Stage
+12,4-1-4-1,3-4-3,1,5,6,False,False,,,2026,Group Stage
+13,3-4-3,4-1-4-1,2,2,6,False,False,,,2026,Group Stage
+14,4-2-3-1,4-3-3,2,4,6,False,False,,,2026,Group Stage
+15,4-1-4-1,3-5-2,2,5,6,False,False,,,2026,Group Stage
+16,4-3-2-1,4-3-2-1,1,4,6,False,False,,,2026,Group Stage
+17,4-2-3-1,3-4-3,1,3,6,False,False,,,2026,Group Stage
+18,4-3-3,4-4-2,0,7,6,False,False,,,2026,Group Stage
+19,3-4-3,3-4-3,3,5,6,False,False,,,2026,Group Stage
+20,5-3-2,5-3-2,3,2,6,False,False,,,2026,Group Stage
+21,4-2-3-1,3-4-3,5,4,6,False,False,,,2026,Group Stage
+22,3-4-3,3-4-3,3,1,6,False,False,,,2026,Group Stage
+23,3-4-3,4-2-3-1,2,4,6,False,False,,,2026,Group Stage
+24,3-4-3,4-1-4-1,2,4,6,False,False,,,2026,Group Stage
+25,4-3-2-1,3-5-2,4,2,6,False,False,,,2026,Group Stage
+26,3-4-3,4-4-2,3,3,6,False,False,,,2026,Group Stage
+27,4-2-3-1,3-4-3,0,4,6,False,False,,,2026,Group Stage
+28,3-5-2,4-2-3-1,3,4,6,False,False,,,2026,Group Stage
+29,4-3-2-1,4-3-3,2,4,6,False,False,,,2026,Group Stage
+30,4-2-3-1,3-5-2,0,1,6,False,False,,,2026,Group Stage
+31,4-1-4-1,4-3-2-1,6,0,6,False,False,,,2026,Group Stage
+32,3-4-3,4-4-2,6,2,6,False,False,,,2026,Group Stage
+33,4-3-2-1,3-4-3,3,5,6,False,False,,,2026,Group Stage
+34,3-4-3,4-4-2,4,2,6,False,False,,,2026,Group Stage
+35,4-3-3,3-5-2,2,4,6,False,False,,,2026,Group Stage
+36,4-1-4-1,4-3-3,0,2,6,False,False,,,2026,Group Stage
+37,4-3-3,5-3-2,3,2,6,False,False,,,2026,Group Stage
+38,3-4-3,4-3-3,4,2,6,False,False,,,2026,Group Stage
+39,4-1-4-1,4-4-2,1,3,6,False,False,,,2026,Group Stage
+40,4-2-3-1,4-2-3-1,3,0,6,False,False,,,2026,Group Stage
+41,4-3-3,5-3-2,1,4,6,False,False,,,2026,Group Stage
+42,4-4-2,4-3-3,0,5,6,False,False,,,2026,Group Stage
+43,4-2-3-1,4-3-3,5,4,6,False,False,,,2026,Group Stage
+44,4-1-4-1,3-5-2,2,3,6,False,False,,,2026,Group Stage
+45,3-5-2,5-3-2,5,2,6,False,False,,,2026,Group Stage
+46,3-5-2,5-3-2,4,4,6,False,False,,,2026,Group Stage
+47,4-2-3-1,3-5-2,3,1,6,False,False,,,2026,Group Stage
+48,4-1-4-1,3-4-3,1,8,6,False,False,,,2026,Group Stage
+49,4-1-4-1,5-3-2,2,7,6,False,False,,,2026,Group Stage
+50,4-3-2-1,4-1-4-1,0,4,6,False,False,,,2026,Group Stage
+51,4-1-4-1,4-1-4-1,4,4,6,False,False,,,2026,Group Stage
+52,4-3-2-1,4-4-2,0,0,6,False,False,,,2026,Group Stage
+53,5-3-2,4-2-3-1,2,2,6,False,False,,,2026,Group Stage
+54,3-4-3,4-3-3,3,2,6,False,False,,,2026,Group Stage
+55,4-3-3,5-3-2,2,3,6,False,False,,,2026,Group Stage
+56,4-3-2-1,4-4-2,4,3,6,False,False,,,2026,Group Stage
+57,3-5-2,4-2-3-1,3,2,6,False,False,,,2026,Group Stage
+58,4-3-3,3-5-2,2,5,6,False,False,,,2026,Group Stage
+59,3-4-3,4-3-3,4,1,6,False,False,,,2026,Group Stage
+60,4-1-4-1,4-2-3-1,4,4,6,False,False,,,2026,Group Stage
+61,4-3-3,3-5-2,4,1,6,False,False,,,2026,Group Stage
+62,3-5-2,4-4-2,1,4,6,False,False,,,2026,Group Stage
+63,4-2-3-1,4-2-3-1,1,6,6,False,False,,,2026,Group Stage
+64,4-4-2,5-3-2,3,4,6,False,False,,,2026,Group Stage
+65,4-4-2,4-4-2,4,2,6,False,False,,,2026,Group Stage
+66,4-1-4-1,5-3-2,4,6,6,False,False,,,2026,Group Stage
+67,3-4-3,3-4-3,5,4,6,False,False,,,2026,Group Stage
+68,4-4-2,3-5-2,4,6,6,False,False,,,2026,Group Stage
+69,4-4-2,3-5-2,2,3,6,False,False,,,2026,Group Stage
+70,4-2-3-1,4-2-3-1,3,4,6,False,False,,,2026,Group Stage
+71,4-4-2,3-5-2,2,1,6,False,False,,,2026,Group Stage
+72,3-4-3,4-1-4-1,3,1,6,False,False,,,2026,Group Stage
+73,4-3-3,4-3-3,2,2,6,True,True,3.0,4.0,2026,Round of 32
+74,4-3-2-1,5-3-2,2,4,6,False,False,,,2026,Round of 32
+75,4-1-4-1,3-5-2,1,7,6,False,False,,,2026,Round of 32
+76,3-5-2,4-1-4-1,1,4,6,False,False,,,2026,Round of 32
+77,3-4-3,4-4-2,3,5,6,False,False,,,2026,Round of 32
+78,4-4-2,4-2-3-1,0,3,6,True,True,3.0,5.0,2026,Round of 32
+79,5-3-2,4-1-4-1,3,9,6,False,False,,,2026,Round of 32
+80,3-4-3,5-3-2,1,0,6,False,False,,,2026,Round of 32
+81,4-3-3,5-3-2,1,5,6,False,False,,,2026,Round of 32
+82,4-2-3-1,4-3-2-1,3,5,6,False,False,,,2026,Round of 32
+83,5-3-2,5-3-2,2,2,6,False,False,,,2026,Round of 32
+84,4-4-2,5-3-2,3,4,6,False,False,,,2026,Round of 32
+85,4-4-2,4-3-3,3,2,6,False,False,,,2026,Round of 32
+86,4-3-2-1,4-2-3-1,2,4,6,False,False,,,2026,Round of 32
+87,4-3-3,4-1-4-1,3,4,6,False,False,,,2026,Round of 32
+88,4-2-3-1,3-5-2,1,4,6,False,False,,,2026,Round of 32
+89,4-3-2-1,3-4-3,2,4,6,False,False,,,2026,Round of 16
+90,3-4-3,3-5-2,0,0,6,True,True,3.0,2.0,2026,Round of 16
+91,5-3-2,3-5-2,1,2,6,False,False,,,2026,Round of 16
+92,4-2-3-1,3-4-3,2,6,6,False,False,,,2026,Round of 16
+93,4-3-3,3-4-3,1,3,6,False,False,,,2026,Round of 16
+94,5-3-2,4-3-2-1,2,1,6,False,False,,,2026,Round of 16
+95,4-2-3-1,4-4-2,1,3,6,False,False,,,2026,Round of 16
+96,4-3-2-1,4-4-2,3,3,6,False,False,,,2026,Round of 16
+97,4-2-3-1,4-3-3,1,6,6,False,False,,,2026,Quarter-Final
+98,3-5-2,3-5-2,3,4,6,True,False,,,2026,Quarter-Final
+99,4-3-2-1,4-3-2-1,6,5,6,False,False,,,2026,Quarter-Final
+100,5-3-2,3-5-2,3,4,6,False,False,,,2026,Quarter-Final
+101,4-4-2,4-4-2,4,6,6,True,True,3.0,4.0,2026,Semi-Final
+102,4-2-3-1,4-2-3-1,3,4,6,False,False,,,2026,Semi-Final
+103,3-4-3,5-3-2,5,5,6,False,False,,,2026,Final
+104,4-2-3-1,3-5-2,2,5,6,False,False,,,2026,Third Place

@@ -1,0 +1,235 @@
+{
+  "model": "XGBoost substitution predictor",
+  "timing_features": [
+    "sub_number",
+    "sub_team_is_home",
+    "is_knockout",
+    "team_strength",
+    "opp_strength",
+    "player_off_fatigue",
+    "player_off_has_card",
+    "player_off_age",
+    "match_importance",
+    "year_norm"
+  ],
+  "n_subs": 5136,
+  "timing_backtest": {
+    "per_tournament": [
+      {
+        "tournament_year": 1930,
+        "n_subs": 54,
+        "mae_minutes": 8.43,
+        "rmse_minutes": 9.74
+      },
+      {
+        "tournament_year": 1934,
+        "n_subs": 186,
+        "mae_minutes": 6.92,
+        "rmse_minutes": 8.38
+      },
+      {
+        "tournament_year": 1938,
+        "n_subs": 66,
+        "mae_minutes": 8.24,
+        "rmse_minutes": 9.7
+      },
+      {
+        "tournament_year": 1950,
+        "n_subs": 66,
+        "mae_minutes": 8.82,
+        "rmse_minutes": 9.94
+      },
+      {
+        "tournament_year": 1954,
+        "n_subs": 186,
+        "mae_minutes": 7.88,
+        "rmse_minutes": 9.14
+      },
+      {
+        "tournament_year": 1958,
+        "n_subs": 186,
+        "mae_minutes": 8.44,
+        "rmse_minutes": 9.69
+      },
+      {
+        "tournament_year": 1962,
+        "n_subs": 186,
+        "mae_minutes": 7.67,
+        "rmse_minutes": 9.03
+      },
+      {
+        "tournament_year": 1966,
+        "n_subs": 186,
+        "mae_minutes": 8.17,
+        "rmse_minutes": 9.39
+      },
+      {
+        "tournament_year": 1970,
+        "n_subs": 186,
+        "mae_minutes": 7.92,
+        "rmse_minutes": 9.2
+      },
+      {
+        "tournament_year": 1974,
+        "n_subs": 186,
+        "mae_minutes": 7.92,
+        "rmse_minutes": 8.99
+      },
+      {
+        "tournament_year": 1978,
+        "n_subs": 186,
+        "mae_minutes": 7.96,
+        "rmse_minutes": 9.24
+      },
+      {
+        "tournament_year": 1982,
+        "n_subs": 276,
+        "mae_minutes": 7.66,
+        "rmse_minutes": 9.02
+      },
+      {
+        "tournament_year": 1986,
+        "n_subs": 276,
+        "mae_minutes": 7.99,
+        "rmse_minutes": 9.24
+      },
+      {
+        "tournament_year": 1990,
+        "n_subs": 276,
+        "mae_minutes": 7.81,
+        "rmse_minutes": 9.02
+      },
+      {
+        "tournament_year": 1994,
+        "n_subs": 228,
+        "mae_minutes": 7.8,
+        "rmse_minutes": 8.91
+      },
+      {
+        "tournament_year": 1998,
+        "n_subs": 378,
+        "mae_minutes": 7.88,
+        "rmse_minutes": 9.12
+      },
+      {
+        "tournament_year": 2002,
+        "n_subs": 318,
+        "mae_minutes": 7.81,
+        "rmse_minutes": 9.28
+      },
+      {
+        "tournament_year": 2006,
+        "n_subs": 318,
+        "mae_minutes": 7.9,
+        "rmse_minutes": 9.13
+      },
+      {
+        "tournament_year": 2010,
+        "n_subs": 318,
+        "mae_minutes": 8.03,
+        "rmse_minutes": 9.3
+      },
+      {
+        "tournament_year": 2014,
+        "n_subs": 318,
+        "mae_minutes": 8.3,
+        "rmse_minutes": 9.52
+      },
+      {
+        "tournament_year": 2018,
+        "n_subs": 378,
+        "mae_minutes": 7.78,
+        "rmse_minutes": 9.06
+      },
+      {
+        "tournament_year": 2022,
+        "n_subs": 378,
+        "mae_minutes": 8.11,
+        "rmse_minutes": 9.49
+      }
+    ],
+    "overall": {
+      "mae_minutes": 7.92,
+      "rmse_minutes": 9.21,
+      "n_subs": 5136,
+      "n_tournaments": 22
+    },
+    "status": "ok"
+  },
+  "feature_importance_timing": {
+    "player_off_has_card": 0.1066,
+    "player_off_age": 0.1065,
+    "match_importance": 0.104,
+    "year_norm": 0.1038,
+    "sub_team_is_home": 0.1015,
+    "opp_strength": 0.1002,
+    "player_off_fatigue": 0.0986,
+    "team_strength": 0.0981,
+    "sub_number": 0.0924,
+    "is_knockout": 0.0884
+  },
+  "tactical_reason_distribution": {
+    "attacking_shift": 1790,
+    "fresh_legs": 1187,
+    "like_for_like": 801,
+    "disciplinary_protection": 619,
+    "injury_precaution": 455,
+    "tactical_rest": 284
+  },
+  "substitution_patterns": [
+    {
+      "sub_number": 1,
+      "off_position": "DEF",
+      "on_position": "MID",
+      "count": 708
+    },
+    {
+      "sub_number": 1,
+      "off_position": "MID",
+      "on_position": "MID",
+      "count": 670
+    },
+    {
+      "sub_number": 1,
+      "off_position": "FWD",
+      "on_position": "MID",
+      "count": 334
+    },
+    {
+      "sub_number": 2,
+      "off_position": "MID",
+      "on_position": "MID",
+      "count": 783
+    },
+    {
+      "sub_number": 2,
+      "off_position": "DEF",
+      "on_position": "MID",
+      "count": 600
+    },
+    {
+      "sub_number": 2,
+      "off_position": "FWD",
+      "on_position": "MID",
+      "count": 329
+    },
+    {
+      "sub_number": 3,
+      "off_position": "MID",
+      "on_position": "MID",
+      "count": 871
+    },
+    {
+      "sub_number": 3,
+      "off_position": "DEF",
+      "on_position": "MID",
+      "count": 551
+    },
+    {
+      "sub_number": 3,
+      "off_position": "FWD",
+      "on_position": "MID",
+      "count": 290
+    }
+  ]
+}
