@@ -55,7 +55,33 @@ An end-to-end machine learning system that predicts FIFA World Cup outcomes — 
 
 ```bash
 # Clone the repository
+# Clone the repository
 git clone https://github.com/Nik-coder-10/fifa_wc_predictor/tree/main
+cd fifa-world-cup-predictor-ai
+
+# Create and activate a virtual environment
+python -m venv .venv
+
+# Windows
+.venv\Scripts\activate
+
+# macOS / Linux
+# source .venv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Generate training datasets
+python -m worldcup.training
+
+# Run the 2026 World Cup simulation
+python -m worldcup.simulator
+
+# Generate the interactive dashboard
+python generate_dashboard.py
+
+# Open dashboard.html in your browser
+start dashboard.html
 cd fifa-world-cup-predictor-ai
 
 # Create and activate a virtual environment
